@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Awesome Fable 5.2：两款单文件游戏的源码
+
+- [[2026-11-29/2026-11-29-fable-single-file-games|一座太空地牢，一辆菲亚特：拆开 Fable 5.2 目录里的两款单文件游戏]]
+- [[2026-11-29/2026-11-29-fable-single-file-games-en|A Space Dungeon and a Fiat: Inside Two Single-File Games from Awesome Fable 5.2]]
+
 ## Sprite Turntable：角色环绕与透明帧校准
 
 - [[2026-11-27/2026-11-27-sprite-turntable|Sprite Turntable：拖动角色转一圈，为什么侧面是第 19 帧？]]
