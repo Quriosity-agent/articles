@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-11-29
+
+| 文章 | 主题 |
+|------|------|
+| [一座太空地牢，一辆菲亚特：拆开 Fable 5.2 目录里的两款单文件游戏](2026-11-29/2026-11-29-fable-single-file-games.md) | 程序化地牢 / 引擎声合成 / 单文件游戏 |
+| [A Space Dungeon and a Fiat: Inside Two Single-File Games from Awesome Fable 5.2](2026-11-29/2026-11-29-fable-single-file-games-en.md) | procedural levels / synthesized audio / single-file builds |
+
+---
+
 ## 📅 2026-11-27
 
 | 文章 | 主题 |
