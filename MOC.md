@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## GLSL Studies：仓库使用指南与玻璃界面验证
+
+- [[2026-12-01/2026-12-01-glsl-studies-repo-guide|半杯水要几个着色器？GLSL Studies 仓库使用指南]]
+- [[2026-12-01/2026-12-01-glsl-studies-repo-guide-en|How Many Shaders Does Half a Glass of Water Take? A Guide to GLSL Studies]]
+
 ## GLSL Studies：程序化纺织与脱针对照
 
 - [[2026-12-01/2026-12-01-glsl-studies|一块针织物怎样脱针？拆开 GLSL Studies 的一段着色器]]
