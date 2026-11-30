@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 格密码论文传闻：标题哈希与标准安全性
+
+- [[2026-12-01/2026-12-01-lattice-paper-title-hashes|两个哈希都对上了：一篇格密码论文的标题能证明什么？]]
+- [[2026-12-01/2026-12-01-lattice-paper-title-hashes-en|Two Hashes Match. What Does That Tell Us About a Lattice Paper?]]
+
 ## GLSL Studies：仓库使用指南与玻璃界面验证
 
 - [[2026-12-01/2026-12-01-glsl-studies-repo-guide|半杯水要几个着色器？GLSL Studies 仓库使用指南]]

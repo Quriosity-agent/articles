@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [两个哈希都对上了：一篇格密码论文的标题能证明什么？](2026-12-01/2026-12-01-lattice-paper-title-hashes.md) | 标题哈希复算 / 模格 / 后量子密码 / 证据核查 |
+| [Two Hashes Match. What Does That Tell Us About a Lattice Paper?](2026-12-01/2026-12-01-lattice-paper-title-hashes-en.md) | hash verification / lattice cryptography / post-quantum standards |
 | [半杯水要几个着色器？GLSL Studies 仓库使用指南](2026-12-01/2026-12-01-glsl-studies-repo-guide.md) | 仓库指南 / 函数模块 / 折射与焦散 / GPU 数值验证 |
 | [How Many Shaders Does Half a Glass of Water Take? A Guide to GLSL Studies](2026-12-01/2026-12-01-glsl-studies-repo-guide-en.md) | integration guide / function modules / refraction / GPU checks |
 | [一块针织物怎样脱针？拆开 GLSL Studies 的一段着色器](2026-12-01/2026-12-01-glsl-studies.md) | GLSL / WebGL 2 / 程序化针织物 / 对照渲染 |
