@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-01
+
+| 文章 | 主题 |
+|------|------|
+| [一块针织物怎样脱针？拆开 GLSL Studies 的一段着色器](2026-12-01/2026-12-01-glsl-studies.md) | GLSL / WebGL 2 / 程序化针织物 / 对照渲染 |
+| [How to Drop a Stitch in GLSL: Inside a Procedural Shader](2026-12-01/2026-12-01-glsl-studies-en.md) | procedural textiles / fragment shaders / comparative rendering |
+
+---
+
 ## 📅 2026-11-29
 
 | 文章 | 主题 |

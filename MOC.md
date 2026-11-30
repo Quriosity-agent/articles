@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## GLSL Studies：程序化纺织与脱针对照
+
+- [[2026-12-01/2026-12-01-glsl-studies|一块针织物怎样脱针？拆开 GLSL Studies 的一段着色器]]
+- [[2026-12-01/2026-12-01-glsl-studies-en|How to Drop a Stitch in GLSL: Inside a Procedural Shader]]
+
 ## RSA-2048：密码学传言与 TLS
 
 - [[2026-11-29/2026-11-29-rsa-2048-rumor|AI 破解了 RSA-2048？一张证书不能告诉你昨天的流量是否安全]]
