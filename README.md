@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 破解了 RSA-2048？一张证书不能告诉你昨天的流量是否安全](2026-11-29/2026-11-29-rsa-2048-rumor.md) | RSA-2048 / 传言核查 / TLS 前向保密 / 证书透明度 |
+| [Did AI Break RSA-2048? A Certificate Can’t Tell You Whether Yesterday’s Traffic Is Safe](2026-11-29/2026-11-29-rsa-2048-rumor-en.md) | RSA-2048 / TLS authentication / forward secrecy / certificate statistics |
 | [一座太空地牢，一辆菲亚特：拆开 Fable 5.2 目录里的两款单文件游戏](2026-11-29/2026-11-29-fable-single-file-games.md) | 程序化地牢 / 引擎声合成 / 单文件游戏 |
 | [A Space Dungeon and a Fiat: Inside Two Single-File Games from Awesome Fable 5.2](2026-11-29/2026-11-29-fable-single-file-games-en.md) | procedural levels / synthesized audio / single-file builds |
 
