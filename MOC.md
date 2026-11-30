@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## RSA-2048：密码学传言与 TLS
+
+- [[2026-11-29/2026-11-29-rsa-2048-rumor|AI 破解了 RSA-2048？一张证书不能告诉你昨天的流量是否安全]]
+- [[2026-11-29/2026-11-29-rsa-2048-rumor-en|Did AI Break RSA-2048? A Certificate Can’t Tell You Whether Yesterday’s Traffic Is Safe]]
+
 ## Awesome Fable 5.2：两款单文件游戏的源码
 
 - [[2026-11-29/2026-11-29-fable-single-file-games|一座太空地牢，一辆菲亚特：拆开 Fable 5.2 目录里的两款单文件游戏]]
