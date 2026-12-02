@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Tacit：无声输入与可穿戴感测
+
+- [[2026-12-01/2026-12-01-tacit-silent-speech|Tacit 的无声输入耳机：从一把不能动的椅子，到耳罩里的无线电]]
+- [[2026-12-01/2026-12-01-tacit-silent-speech-en|From a Chair Taped to the Floor to a Radio in the Earcup: How Tacit Reads Silent Speech]]
+
 ## 格密码论文传闻：标题哈希与标准安全性
 
 - [[2026-12-01/2026-12-01-lattice-paper-title-hashes|两个哈希都对上了：一篇格密码论文的标题能证明什么？]]

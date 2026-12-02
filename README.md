@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Tacit 的无声输入耳机：从一把不能动的椅子，到耳罩里的无线电](2026-12-01/2026-12-01-tacit-silent-speech.md) | 无声输入 / 射频感测 / 词错误率 / 数据隐私 |
+| [From a Chair Taped to the Floor to a Radio in the Earcup: How Tacit Reads Silent Speech](2026-12-01/2026-12-01-tacit-silent-speech-en.md) | silent speech / radio sensing / word error rate / privacy |
 | [两个哈希都对上了：一篇格密码论文的标题能证明什么？](2026-12-01/2026-12-01-lattice-paper-title-hashes.md) | 标题哈希复算 / 模格 / 后量子密码 / 证据核查 |
 | [Two Hashes Match. What Does That Tell Us About a Lattice Paper?](2026-12-01/2026-12-01-lattice-paper-title-hashes-en.md) | hash verification / lattice cryptography / post-quantum standards |
 | [半杯水要几个着色器？GLSL Studies 仓库使用指南](2026-12-01/2026-12-01-glsl-studies-repo-guide.md) | 仓库指南 / 函数模块 / 折射与焦散 / GPU 数值验证 |
