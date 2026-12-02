@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-02
+
+| 文章 | 主题 |
+|------|------|
+| [单图变雕塑：一张标成 30° 的侧视图，其实转了多少？](2026-12-02/2026-12-02-image-to-sculpt.md) | 单图雕塑 / 相机配准 / 轮廓验证 |
+| [From One Photo to a Sculpt: What If the 30° View Is Really 72°?](2026-12-02/2026-12-02-image-to-sculpt-en.md) | single-image reconstruction / camera registration / silhouette checks |
+
+---
+
 ## 📅 2026-12-01
 
 | 文章 | 主题 |

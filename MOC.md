@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Image 2 Sculpt：单图雕塑与多视角验证
+
+- [[2026-12-02/2026-12-02-image-to-sculpt|单图变雕塑：一张标成 30° 的侧视图，其实转了多少？]]
+- [[2026-12-02/2026-12-02-image-to-sculpt-en|From One Photo to a Sculpt: What If the 30° View Is Really 72°?]]
+
 ## Tacit：无声输入与可穿戴感测
 
 - [[2026-12-01/2026-12-01-tacit-silent-speech|Tacit 的无声输入耳机：从一把不能动的椅子，到耳罩里的无线电]]
