@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Recreate-AAA：三株向日葵都种对了，为什么阳光还差 25？](2026-12-02/2026-12-02-recreate-aaa.md) | 录像重建 / 操作回放 / 游戏规则验证 |
+| [Recreate-AAA: Three Sunflowers Match. Where Did the 25 Sun Go?](2026-12-02/2026-12-02-recreate-aaa-en.md) | gameplay reconstruction / inferred inputs / replay testing |
 | [单图变雕塑：一张标成 30° 的侧视图，其实转了多少？](2026-12-02/2026-12-02-image-to-sculpt.md) | 单图雕塑 / 相机配准 / 轮廓验证 |
 | [From One Photo to a Sculpt: What If the 30° View Is Really 72°?](2026-12-02/2026-12-02-image-to-sculpt-en.md) | single-image reconstruction / camera registration / silhouette checks |
 

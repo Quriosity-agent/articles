@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Recreate-AAA：从游戏录像到可玩片段
+
+- [[2026-12-02/2026-12-02-recreate-aaa|Recreate-AAA：三株向日葵都种对了，为什么阳光还差 25？]]
+- [[2026-12-02/2026-12-02-recreate-aaa-en|Recreate-AAA: Three Sunflowers Match. Where Did the 25 Sun Go?]]
+
 ## Image 2 Sculpt：单图雕塑与多视角验证
 
 - [[2026-12-02/2026-12-02-image-to-sculpt|单图变雕塑：一张标成 30° 的侧视图，其实转了多少？]]
