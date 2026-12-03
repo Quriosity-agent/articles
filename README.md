@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Code as Pixels：说好画四只羊，AI 怎么在第 34 步删掉第五只？](2026-12-03/2026-12-03-code-as-pixels.md) | 编码 Agent / 采样回退 / 遮罩 / 图像编辑评测 |
+| [Code as Pixels: How an Image Model Lost Its Fifth Sheep at Step 34](2026-12-03/2026-12-03-code-as-pixels-en.md) | coding agents / masked re-entry / flow matching / benchmark audit |
 | [美国催促迁移后量子密码，是因为 AI 破解了 RSA 吗？](2026-12-03/2026-12-03-post-quantum-migration.md) | 后量子迁移 / RSA 传闻 / 固件签名 |
 | [Why Move to Post-Quantum Cryptography Before Anyone Shows a Break in RSA?](2026-12-03/2026-12-03-post-quantum-migration-en.md) | post-quantum migration / RSA claims / firmware signatures |
 
