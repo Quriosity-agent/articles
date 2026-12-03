@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-03
+
+| 文章 | 主题 |
+|------|------|
+| [美国催促迁移后量子密码，是因为 AI 破解了 RSA 吗？](2026-12-03/2026-12-03-post-quantum-migration.md) | 后量子迁移 / RSA 传闻 / 固件签名 |
+| [Why Move to Post-Quantum Cryptography Before Anyone Shows a Break in RSA?](2026-12-03/2026-12-03-post-quantum-migration-en.md) | post-quantum migration / RSA claims / firmware signatures |
+
+---
+
 ## 📅 2026-12-02
 
 | 文章 | 主题 |

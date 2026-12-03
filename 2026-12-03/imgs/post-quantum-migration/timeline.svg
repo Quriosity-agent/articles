@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" role="img" aria-labelledby="t">
+  <title id="t">Migration changes new connections, not previously retained ciphertext</title>
+  <rect width="860" height="176" fill="#f4f7fa"/>
+  <g font-family="sans-serif" fill="#172c39" font-size="17">
+    <text x="24" y="36">Today · 今天</text><text x="394" y="36">Upgrade · 升级</text><text x="662" y="36">Later · 以后</text>
+    <path d="M28 65H828" stroke="#a65629" stroke-width="5"/><text x="24" y="95">Retained ciphertext stays unchanged · 已保存的密文不变</text>
+    <path d="M399 117H828" stroke="#137569" stroke-width="5"/><text x="394" y="147">New connections can use PQC · 新连接可用新算法</text>
+  </g>
+</svg>

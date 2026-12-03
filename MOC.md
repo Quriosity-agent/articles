@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 后量子迁移：政府通告与密码学证据
+
+- [[2026-12-03/2026-12-03-post-quantum-migration|美国催促迁移后量子密码，是因为 AI 破解了 RSA 吗？]]
+- [[2026-12-03/2026-12-03-post-quantum-migration-en|Why Move to Post-Quantum Cryptography Before Anyone Shows a Break in RSA?]]
+
 ## Recreate-AAA：从游戏录像到可玩片段
 
 - [[2026-12-02/2026-12-02-recreate-aaa|Recreate-AAA：三株向日葵都种对了，为什么阳光还差 25？]]
