@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Code as Pixels：用代码干预图像采样
+
+- [[2026-12-03/2026-12-03-code-as-pixels|Code as Pixels：说好画四只羊，AI 怎么在第 34 步删掉第五只？]]
+- [[2026-12-03/2026-12-03-code-as-pixels-en|Code as Pixels: How an Image Model Lost Its Fifth Sheep at Step 34]]
+
 ## 后量子迁移：政府通告与密码学证据
 
 - [[2026-12-03/2026-12-03-post-quantum-migration|美国催促迁移后量子密码，是因为 AI 破解了 RSA 吗？]]
