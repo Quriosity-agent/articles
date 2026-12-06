@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-06
+
+| 文章 | 主题 |
+|------|------|
+| [Emberwick 试玩：从一根断梁，到一张只亮了一格的地图](2026-12-06/2026-12-06-emberwick.md) | WebGL2 / 像素关卡 / 本地试玩 |
+| [Playing Emberwick: From a Broken Girder to the First Square on the Map](2026-12-06/2026-12-06-emberwick-en.md) | WebGL2 / pixel level design / local playtest |
+
+---
+
 ## 📅 2026-12-03
 
 | 文章 | 主题 |

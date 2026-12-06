@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Emberwick：可玩的 WebGL2 像素关卡
+
+- [[2026-12-06/2026-12-06-emberwick|Emberwick 试玩：从一根断梁，到一张只亮了一格的地图]]
+- [[2026-12-06/2026-12-06-emberwick-en|Playing Emberwick: From a Broken Girder to the First Square on the Map]]
+
 ## Code as Pixels：用代码干预图像采样
 
 - [[2026-12-03/2026-12-03-code-as-pixels|Code as Pixels：说好画四只羊，AI 怎么在第 34 步删掉第五只？]]
