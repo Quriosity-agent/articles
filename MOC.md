@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## MFlashKV：长上下文推理与 SSD 缓存
+
+- [[2026-12-06/2026-12-06-mflashkv|SSD 比显存慢，为什么 MiniMax-M4 仍能做到每个输出 token 14.2 毫秒？]]
+- [[2026-12-06/2026-12-06-mflashkv-en|How MiniMax-M4 Kept Its 14.2 ms Token Time with KV History on SSD]]
+
 ## 水月观音：数字重建与文物证据
 
 - [[2026-11-04/2026-11-04-tripo-guanyin|水月观音的手指是谁补的？从 Tripo 灰模到 UE5 雪中禅院]]

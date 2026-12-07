@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [SSD 比显存慢，为什么 MiniMax-M4 仍能做到每个输出 token 14.2 毫秒？](2026-12-06/2026-12-06-mflashkv.md) | KV 缓存 / 稀疏注意力 / NVMe |
+| [How MiniMax-M4 Kept Its 14.2 ms Token Time with KV History on SSD](2026-12-06/2026-12-06-mflashkv-en.md) | KV offload / sparse attention / serving latency |
 | [Emberwick 试玩：从一根断梁，到一张只亮了一格的地图](2026-12-06/2026-12-06-emberwick.md) | WebGL2 / 像素关卡 / 本地试玩 |
 | [Playing Emberwick: From a Broken Girder to the First Square on the Map](2026-12-06/2026-12-06-emberwick-en.md) | WebGL2 / pixel level design / local playtest |
 
