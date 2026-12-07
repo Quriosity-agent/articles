@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="188" viewBox="0 0 800 188" role="img" aria-labelledby="title">
+  <title id="title">Two validation experiments on the rooftop shot plan</title>
+  <rect width="800" height="188" fill="#f2f3ed"/>
+  <g font-family="sans-serif" fill="#202a30">
+    <text x="26" y="35" font-size="20" font-weight="bold">ROOFTOP / Two edits to a shot plan</text>
+    <path d="M26 52H774 M26 112H774" stroke="#b6c4bc"/>
+    <g font-size="18">
+      <text x="26" y="89">01   Shot duration</text><text x="295" y="89">3.5 s → 0 s</text><text x="618" y="89" fill="#943a21">REJECTED</text>
+      <text x="26" y="152">02   Phone continuity</text><text x="295" y="152">Right hand → left hand</text><text x="618" y="152" fill="#22614b">PASSED</text>
+    </g>
+  </g>
+</svg>

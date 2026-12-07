@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-07
+
+| 文章 | 主题 |
+|------|------|
+| [零秒镜头过不了，手机换手却能过：实测 AI Film Crew 的天台对手戏](2026-12-07/2026-12-07-ai-film-crew.md) | AI 短剧 / 分镜提示词 / 连戏校验 |
+| [A Zero-Second Shot Failed. A Phone That Switched Hands Passed: Testing AI Film Crew](2026-12-07/2026-12-07-ai-film-crew-en.md) | filmmaking agents / shot compilation / continuity |
+
+---
+
 ## 📅 2026-12-06
 
 | 文章 | 主题 |

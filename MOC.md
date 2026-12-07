@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI Film Crew：双引擎分镜与连戏检查
+
+- [[2026-12-07/2026-12-07-ai-film-crew|零秒镜头过不了，手机换手却能过：实测 AI Film Crew 的天台对手戏]]
+- [[2026-12-07/2026-12-07-ai-film-crew-en|A Zero-Second Shot Failed. A Phone That Switched Hands Passed: Testing AI Film Crew]]
+
 ## MFlashKV：长上下文推理与 SSD 缓存
 
 - [[2026-12-06/2026-12-06-mflashkv|SSD 比显存慢，为什么 MiniMax-M4 仍能做到每个输出 token 14.2 毫秒？]]
