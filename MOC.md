@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 水月观音：数字重建与文物证据
+
+- [[2026-11-04/2026-11-04-tripo-guanyin|水月观音的手指是谁补的？从 Tripo 灰模到 UE5 雪中禅院]]
+- [[2026-11-04/2026-11-04-tripo-guanyin-en|Who Finished Guanyin’s Fingers? From a Tripo Mesh to a Snowy Temple in UE5]]
+
 ## Emberwick：可玩的 WebGL2 像素关卡
 
 - [[2026-12-06/2026-12-06-emberwick|Emberwick 试玩：从一根断梁，到一张只亮了一格的地图]]
