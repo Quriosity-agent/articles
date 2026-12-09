@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## FormalGen：物理机制与证明复用
+
+- [[2026-12-08/2026-12-08-formalgen|FormalGen 的 59,653 条证明链，离一根会自己变硬的茎有多远？]]
+- [[2026-12-08/2026-12-08-formalgen-en|FormalGen Certified 59,653 Chains. Would the Stem Actually Stiffen?]]
+
 ## AI Film Crew：双引擎分镜与连戏检查
 
 - [[2026-12-07/2026-12-07-ai-film-crew|零秒镜头过不了，手机换手却能过：实测 AI Film Crew 的天台对手戏]]

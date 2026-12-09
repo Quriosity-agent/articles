@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-08
+
+| 文章 | 主题 |
+|------|------|
+| [FormalGen 的 59,653 条证明链，离一根会自己变硬的茎有多远？](2026-12-08/2026-12-08-formalgen.md) | 形式化验证 / 材料设计 / 证明复用 |
+| [FormalGen Certified 59,653 Chains. Would the Stem Actually Stiffen?](2026-12-08/2026-12-08-formalgen-en.md) | physical modeling / proof reuse / materials design |
+
+---
+
 ## 📅 2026-12-07
 
 | 文章 | 主题 |
