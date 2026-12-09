@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [同一辆蓝卡车，三种车斗：Atlas 从哪里开始想象？](2026-12-08/2026-12-08-atlas-view-synthesis.md) | 新视角合成 / 相机编码 / 深度预测 |
+| [One Blue Truck, Three Truck Beds: Where Does Atlas Start Imagining?](2026-12-08/2026-12-08-atlas-view-synthesis-en.md) | view synthesis / camera encoding / depth estimation |
 | [FormalGen 的 59,653 条证明链，离一根会自己变硬的茎有多远？](2026-12-08/2026-12-08-formalgen.md) | 形式化验证 / 材料设计 / 证明复用 |
 | [FormalGen Certified 59,653 Chains. Would the Stem Actually Stiffen?](2026-12-08/2026-12-08-formalgen-en.md) | physical modeling / proof reuse / materials design |
 
