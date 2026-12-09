@@ -6,17 +6,35 @@ Start with the front wheel and the driver's door of the blue truck below. They s
 
 *Source: World Labs, [Atlas paper, Figure 10](https://worldlabs.ai/papers/atlas.pdf#page=8). Columns run from high to low overlap with the input views, not from earlier to later in time.*
 
-## One prediction task, two kinds of answer
+## From the driver's door to the tailgate
 
-[Our earlier look at Atlas](../2026-09-01/2026-09-01-worldlabs-atlas-spatial-intelligence-world-model-en.md) focused on camera control. The [technical report](https://worldlabs.ai/blog/atlas-paper) gets at a harder question: when the camera moves, what makes a detail persist?
+**Base Atlas takes a camera pose and synthesizes the view.** In a Three.js renderer, the truck already exists as geometry; moving the camera projects that geometry into a different image. Atlas doesn't need that intermediate truck model. It takes reference images and a target camera and predicts what the camera would see. That's what the camera controls in [our earlier article](../2026-09-01/2026-09-01-worldlabs-atlas-spatial-intelligence-world-model-en.md) specify.
 
-Atlas learns to synthesize a view from a requested camera given views it already has. It generates views autoregressively, so an output can condition later views; within each new view, diffusion produces the image by denoising. Several photos constrain where the driver's door belongs. Far fewer constrain the contents of the truck bed. Several completions can fit that evidence, leaving room for the text prompt. Reconstruction and generation share a prediction task here. That doesn't give the viewer a label saying which pixels were observed and which were invented.
+Suppose we have one photograph from the front left. We want a side view, then a view from behind.
 
-The camera encoding, **RICE** (Rigid Invariant Camera Encoding), gives an image patch a viewing ray and lets attention use the relative geometry of pairs of rays. Changing the world's coordinate origin or rotating its axes doesn't change where the camera stood relative to the truck. The encoding respects that distinction. Working with rays also lets a fisheye camera use its own pixel-to-ray mapping instead of pretending it has a pinhole lens. RICE specifies where to look; it carries no evidence that there were pumpkins there.
+1. **Place the side camera.** Its position, orientation and lens determine a viewing ray for each image patch. Atlas's camera encoding, **RICE**, lets attention use the relative positions and directions of rays to look for relevant patches in the photograph. A ray supplies a direction, not a depth. By itself it cannot say whether it hits the door or the seat behind it.
+2. **Generate the side view.** The reference photograph stays clean. The target starts as noise in the model's image representation. Atlas denoises it repeatedly, conditioned on the target camera and available views. The distilled model used for most paper results takes eight steps to produce **one image**, not eight frames of video. The photographed handle constrains the new door; the newly visible inside of the truck bed has to be inferred.
+3. **Keep that view when moving to the rear.** Once the side view is complete, it becomes a reference too. The model caches attention features from completed views (the KV cache), so it can use the photograph and the synthesized side view without processing them again from scratch. An invented detail can now persist: a later image inherited it, not because another camera independently observed it.
+
+![Atlas task sequences, with the first row showing a clean input, a finished view, a view being denoised and a view not yet generated](imgs/atlas-view-synthesis/view-blocks.webp)
+
+*Read the top row: teal is input, orange is output. Only the current view is noisy; the completed ones to its left remain available as references. Source: [World Labs technical report companion, corresponding to Figure 2](https://worldlabs.ai/blog/atlas-paper).*
+
+### Playback order is not generation order
+
+Side first, rear second is only one schedule. Consider seven cameras along a path from A to G, with a photograph at A. Atlas can generate B, C, D and so on. Or it can **generate key views D and G first**, then fill in B and C in one segment and E and F in another. When generating C, it can consult D: that view appears later in the movie but already exists in memory. “Autoregressive” refers to the order the model *makes* the views, not the order someone *watches* them. Shared key views help limit drift on long paths without eliminating it.
+
+![Sequential, bit-reversal and hierarchical generation schedules for the same seven cameras](imgs/atlas-view-synthesis/rollout-orders.webp)
+
+*Read the bottom row: after D and G are set, the two segments can be filled in parallel. The point cloud above is there to show the reader where the cameras are, not as an input required to generate each frame. Source: [World Labs technical report companion, corresponding to Figure 4](https://worldlabs.ai/blog/atlas-paper).*
+
+### When is there an actual 3D scene to render?
+
+**Atlas-3D** provides a separate route for a viewer that needs a freely navigable scene. Given posed views, it predicts depth for each pixel. That supplies the missing piece of the viewing ray: how far along it is the surface? Camera and depth together place the pixel in 3D. A second prediction branch supplies a position offset, color, opacity, scale and orientation to represent the surface with renderable Gaussian splats. Once that asset exists, a renderer can project the **same splats** from successive cameras without running diffusion again. A smooth orbit video, by itself, doesn't establish that you have such an asset. [Paper, §3.3.](https://worldlabs.ai/papers/atlas.pdf#page=4)
 
 ## Does learning to render help a model measure?
 
-The team further trained the generator to predict depth maps and renderable 3D Gaussian splats, calling the result **Atlas-3D**. Appendix Table G4 isolates an interesting comparison. Both models have 5B parameters and ultimately train on depth. Only the second goes through a novel-view synthesis stage after text-to-image pretraining. The metric is mean absolute relative depth error (AbsRel); lower is better.
+Depth error gives us a way to test what the model learned about spatial relationships. Appendix Table G4 compares two 5B models: both ultimately train on depth, but only the second goes through novel-view synthesis after text-to-image pretraining. The metric is mean absolute relative depth error (AbsRel); lower is better.
 
 | Pretraining before depth prediction | Five-dataset mean | ETH3D | KITTI |
 |---|---:|---:|---:|
