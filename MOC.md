@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Agent 工程：工具调用与验收成本
+
+- [[2026-12-08/2026-12-08-agent-harness-audit|客服 Agent 多查一次订单，为什么贵了 23%？]]
+- [[2026-12-08/2026-12-08-agent-harness-audit-en|Why Did One Extra Order Lookup Raise Agent Costs by 23%?]]
+
 ## FormalGen：物理机制与证明复用
 
 - [[2026-12-08/2026-12-08-formalgen|FormalGen 的 59,653 条证明链，离一根会自己变硬的茎有多远？]]
