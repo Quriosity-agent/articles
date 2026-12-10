@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-10
+
+| 文章 | 主题 |
+|------|------|
+| [Qwen-SVG：改掉茶杯旁的字幕，为什么配音还在说柠檬？](2026-12-10/2026-12-10-qwen-svg.md) | SVG 动画 / 语音编码 / 多语言交付 |
+| [Qwen-SVG: Change the Subtitle. Why Does the Voice Still Say Lemon?](2026-12-10/2026-12-10-qwen-svg-en.md) | SVG animation / audio coding / localization |
+
+---
+
 ## 📅 2026-12-08
 
 | 文章 | 主题 |

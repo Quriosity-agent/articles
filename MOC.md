@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Qwen-SVG：可编辑动画与声音编码
+
+- [[2026-12-10/2026-12-10-qwen-svg|Qwen-SVG：改掉茶杯旁的字幕，为什么配音还在说柠檬？]]
+- [[2026-12-10/2026-12-10-qwen-svg-en|Qwen-SVG: Change the Subtitle. Why Does the Voice Still Say Lemon?]]
+
 ## Agent 工程：工具调用与验收成本
 
 - [[2026-12-08/2026-12-08-agent-harness-audit|客服 Agent 多查一次订单，为什么贵了 23%？]]
