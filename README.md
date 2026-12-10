@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Terrabanana：你画的是河流走向，不是河岸线](2026-12-10/2026-12-10-terrabanana.md) | 地形生成 / 高度场 / 水体遮罩 |
+| [Terrabanana: The Blue Stroke Is a River Route, Not a Shoreline](2026-12-10/2026-12-10-terrabanana-en.md) | terrain generation / height fields / water masks |
 | [Qwen-SVG：改掉茶杯旁的字幕，为什么配音还在说柠檬？](2026-12-10/2026-12-10-qwen-svg.md) | SVG 动画 / 语音编码 / 多语言交付 |
 | [Qwen-SVG: Change the Subtitle. Why Does the Voice Still Say Lemon?](2026-12-10/2026-12-10-qwen-svg-en.md) | SVG animation / audio coding / localization |
 

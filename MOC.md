@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Terrabanana：草图、水体与三维地形
+
+- [[2026-12-10/2026-12-10-terrabanana|Terrabanana：你画的是河流走向，不是河岸线]]
+- [[2026-12-10/2026-12-10-terrabanana-en|Terrabanana: The Blue Stroke Is a River Route, Not a Shoreline]]
+
 ## Qwen-SVG：可编辑动画与声音编码
 
 - [[2026-12-10/2026-12-10-qwen-svg|Qwen-SVG：改掉茶杯旁的字幕，为什么配音还在说柠檬？]]
