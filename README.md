@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-13
+
+| 文章 | 主题 |
+|------|------|
+| [EwokOS：同一块开发板，为什么复述快了 59%，解释蓝天只快了 1%？](2026-12-13/2026-12-13-ewokos.md) | 微内核 / 端侧推理 / 投机解码 |
+| [EwokOS: Why Repetition Got 59% Faster but Explaining the Blue Sky Gained Just 1%](2026-12-13/2026-12-13-ewokos-en.md) | microkernels / edge inference / speculative decoding |
+
+---
+
 ## 📅 2026-12-10
 
 | 文章 | 主题 |

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 514" width="1080" height="514" role="img" aria-labelledby="title desc">
+  <title id="title">EwokOS on Radxa Dragon Q8B: decode speed by prompt</title>
+  <desc id="desc">Prompt lookup barely changes prose speed, but substantially speeds up repetition for all three models. Values in tokens per second.</desc>
+  <rect width="1080" height="514" fill="#f7faf9"/>
+  <g font-family="Arial, sans-serif" fill="#152c32">
+    <text x="34" y="46" font-size="26" font-weight="bold">Q8B / Decode speed (tokens/s)</text>
+    <rect x="705" y="28" width="20" height="18" fill="#596882"/>
+    <text x="734" y="45" font-size="20">Off</text>
+    <rect x="807" y="28" width="20" height="18" fill="#007567"/>
+    <text x="836" y="45" font-size="20">Prompt lookup (k3)</text>
+    <path d="M34 71H1046 M34 223H1046 M34 335H1046 M34 447H1046" stroke="#c5d3d3"/>
+    <g font-weight="bold" font-size="21">
+      <text x="258" y="109">Explain the blue sky</text>
+      <text x="666" y="109">Repeat a sentence five times</text>
+    </g>
+    <text x="34" y="175" font-size="20" font-weight="bold">Llama 3.2 1B</text>
+    <rect x="258" y="136" width="187.04" height="24" fill="#596882"/>
+    <text x="455.04" y="155" font-size="20">54.69</text>
+    <rect x="258" y="172" width="188.85" height="24" fill="#007567"/>
+    <text x="456.85" y="191" font-size="20">55.22</text>
+    <rect x="666" y="136" width="187.66" height="24" fill="#596882"/>
+    <text x="863.66" y="155" font-size="20">54.87</text>
+    <rect x="666" y="172" width="299.25" height="24" fill="#007567"/>
+    <text x="975.25" y="191" font-size="20">87.50</text>
+    <text x="34" y="287" font-size="20" font-weight="bold">Qwen3 4B</text>
+    <rect x="258" y="248" width="58.69" height="24" fill="#596882"/>
+    <text x="326.69" y="267" font-size="20">17.16</text>
+    <rect x="258" y="284" width="59.64" height="24" fill="#007567"/>
+    <text x="327.64" y="303" font-size="20">17.44</text>
+    <rect x="666" y="248" width="59.06" height="24" fill="#596882"/>
+    <text x="735.06" y="267" font-size="20">17.27</text>
+    <rect x="666" y="284" width="92.37" height="24" fill="#007567"/>
+    <text x="768.37" y="303" font-size="20">27.01</text>
+    <text x="34" y="399" font-size="20" font-weight="bold">Gemma 4 E4B / Q4F2</text>
+    <rect x="258" y="360" width="48.5" height="24" fill="#596882"/>
+    <text x="316.50" y="379" font-size="20">14.18</text>
+    <rect x="258" y="396" width="48.05" height="24" fill="#007567"/>
+    <text x="316.05" y="415" font-size="20">14.05</text>
+    <rect x="666" y="360" width="48.87" height="24" fill="#596882"/>
+    <text x="724.87" y="379" font-size="20">14.29</text>
+    <rect x="666" y="396" width="83.52" height="24" fill="#007567"/>
+    <text x="759.52" y="415" font-size="20">24.42</text>
+    <text x="34" y="486" font-size="18" fill="#425761">Source: EwokOS Q8B three-model report, section 2. Greedy decoding, ctx 512. All bars start at zero.</text>
+  </g>
+</svg>

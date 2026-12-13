@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## EwokOS：微内核与端侧模型推理
+
+- [[2026-12-13/2026-12-13-ewokos|EwokOS：同一块开发板，为什么复述快了 59%，解释蓝天只快了 1%？]]
+- [[2026-12-13/2026-12-13-ewokos-en|EwokOS: Why Repetition Got 59% Faster but Explaining the Blue Sky Gained Just 1%]]
+
 ## Terrabanana：草图、水体与三维地形
 
 - [[2026-12-10/2026-12-10-terrabanana|Terrabanana：你画的是河流走向，不是河岸线]]
