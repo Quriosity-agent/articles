@@ -14,6 +14,27 @@ A [Dreaming Sarah discussion](https://github.com/boykopovar/AnyPS5/discussions/3
 
 [Animal Well reports](https://github.com/boykopovar/AnyPS5/discussions/966) document early rooms on Windows and entry into the first room on Linux. A few minutes of gameplay tells us more than a menu screenshot, but leaves save recovery, later levels and regressions untested. These are community reports, not fresh v0.1.6 tests performed for this article.
 
+## How is it different from an emulator?
+
+[The AnyPS5 relinker](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ARCHITECTURE.md) rewrites the executable and its imports **before launch**, producing a Linux ELF or a Windows PE. The host loader then brings the game and compatibility libraries into the process. A typical emulator loads the game itself and provides a guest environment at runtime. Since the PS5 and most PCs share x86-64, some PS5 emulators also execute much of the game's CPU code directly. That's not unique to AnyPS5. Both approaches still have to reproduce PS5 system interfaces and map GPU work to something the PC can execute.
+
+Moving conversion and linking ahead of launch can remove some work from runtime. It doesn't automatically shorten texture uploads, shader compilation or GPU waits. If the GPU is holding up the frame, less CPU overhead may not improve frame rate. A general speed claim needs a comparison on the same machine, game, scene and graphics settings.
+
+## AAA games have to clear two hurdles
+
+**Getting into a level is different from playing it smoothly.** An [early Astro Bot bring-up report](https://github.com/boykopovar/AnyPS5/issues/351) lists memory mapping, thread synchronization and system interfaces among the things that needed work before the first draw calls. Once a level loads, the GPU brings its own problems: when to upload a texture, when to free an old resource and when to submit the next draw. Too little synchronization can corrupt the picture or crash the game. Too much means each frame spends time waiting.
+
+In one [Windows Astro Bot report](https://github.com/boykopovar/AnyPS5/issues/18020), the first level fell from about 3 fps to 0.7 fps as the device-local memory heap filled. Changing the upload staging settings held it at about 3.3 fps. That's a community diagnosis of one build and setup, not a benchmark of the latest release. It shows why covering the tracked GPU instructions doesn't settle resource management or frame pacing. I'd assess AAA compatibility with complex levels, frame times during scene transitions and the ability to quit and resume a save, not a first-frame screenshot.
+
+## Can a Mac mini run it? Start with the two repositories
+
+| Project | What it provides on Mac |
+| --- | --- |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | The relinker-only build can run on Apple silicon. [Upstream v0.1.6](https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6) ships game runtime libraries for Windows and Linux. Running the converter on a Mac isn't the same as playing the result there. |
+| [AnyTogether/AnyPS5-ARM](https://github.com/AnyTogether/AnyPS5-ARM) | A community fork that builds on the relinker, system libraries and graphics code, adding Mach-O support and macOS graphics adaptations. [v0.2.43-arm](https://github.com/AnyTogether/AnyPS5-ARM/releases/tag/v0.2.43-arm) includes a Mac package. The documented path runs the game's x86-64 code through Rosetta 2 and maps Vulkan to Metal through MoltenVK. The fork's name doesn't mean the game itself runs as native arm64 code. |
+
+An Apple silicon Mac mini is worth trying on a title-by-title basis. The [fork's guide](https://github.com/AnyTogether/AnyPS5-ARM/blob/main/docs/user/GUIDE.md) reports around 60 fps in Dreaming Sarah and around 1 fps in gameplay in Stray on an M3 Pro MacBook Pro. The [public M4 Mac mini report](https://github.com/boykopovar/AnyPS5/issues/1) covers graphics tests, not a completed game. I didn't test your machine, so those frame rates don't transfer to it. The fork can pick up upstream fixes to saves or audio, while MoltenVK and Apple GPU issues still need Mac-specific work. **Upstream supplies the foundation; the community fork is the path to test for actual Mac gameplay.**
+
 ## What timeline would I plan around?
 
 | Goal | My estimate | Evidence I'd look for |

@@ -14,6 +14,27 @@
 
 [Animal Well 的记录](https://github.com/boykopovar/AnyPS5/discussions/966)又说明了“进到游戏”的边界。有人记录了 Windows 下的早期房间，也有人在 Linux 下进入第一间房。几分钟的操作测试比菜单截图强，却还不能证明存档可恢复、后半段场景不坏，或下一版无回归。这里引用的是社区测试报告，不是本文重新上机验证 v0.1.6 的结果。
 
+## 和模拟器到底差在哪？
+
+[AnyPS5 的重链接器](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ARCHITECTURE.md)在启动游戏**之前**改写可执行文件和导入关系，输出 Linux 的 ELF 或 Windows 的 PE，再让宿主系统的加载器把游戏和兼容库装进进程。常见模拟器则由自己的加载器装入游戏，在运行时提供主机环境。因为 PS5 和常见 PC 都是 x86-64，一些 PS5 模拟器也能直接执行大部分游戏 CPU 指令；“CPU 原生执行”不是 AnyPS5 独有的。两条路都要补齐 PS5 系统接口，并把 GPU 工作转到 PC 能执行的图形接口。
+
+把一部分转换和链接挪到启动前，可以减少相应的运行时工作。但这没有自动减少贴图上传、着色器编译或 GPU 等待的时间。如果一帧慢在 GPU，光给 CPU 减负也不一定涨帧。没有同机、同游戏、同场景和相同画质设置的对照，就不能说这条路线普遍比模拟器快。
+
+## 3A 游戏卡在两道门槛
+
+**先能进去，再能顺畅地玩下去。** 《Astro Bot》的[早期启动记录](https://github.com/boykopovar/AnyPS5/issues/351)里，首批绘制调用之前就要解决内存映射、线程同步和系统接口等多处兼容问题。进了关卡，瓶颈又可能转到 GPU：新贴图什么时候上传，旧资源什么时候可以释放，下一批绘制什么时候能开始。同步不够可能花屏或崩溃；同步过多则会让一帧不断停下来等。
+
+在一条[《Astro Bot》的 Windows 测试记录](https://github.com/boykopovar/AnyPS5/issues/18020)中，随着设备本地显存堆填满，首关从约 3 FPS 掉到 0.7 FPS；改用另一组上传暂存设置后约为 3.3 FPS。这是特定构建和配置下的社区诊断，不是最新版实测。它说明，认得所有已统计的 GPU 指令，并不能解决资源管理或帧时间问题。对 3A 的验收，应看复杂关卡、切场景时的帧时间和退出后读档，而不只是第一帧。
+
+## Mac mini 能跑吗？先分清两个仓库
+
+| 项目 | 在 Mac 上实际提供什么 |
+| --- | --- |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | Apple Silicon 能运行仅含重链接器的构建；[官方 v0.1.6](https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6)附带的游戏运行库面向 Windows 和 Linux。能在 Mac 上转换，不等于能在 Mac 上玩。 |
+| [AnyTogether/AnyPS5-ARM](https://github.com/AnyTogether/AnyPS5-ARM) | 社区分支，复用上游的重链接器、系统库和图形代码，再补 macOS 的 Mach-O 加载和图形适配。[v0.2.43-arm](https://github.com/AnyTogether/AnyPS5-ARM/releases/tag/v0.2.43-arm)提供 Mac 发布包。公开指南里的运行路径用 Rosetta 2 跑游戏的 x86-64 代码，用 MoltenVK 把 Vulkan 调用转到 Metal；名字里的 ARM 不等于游戏已原生转成 arm64。 |
+
+如果你的 Mac mini 是 Apple Silicon，可以按游戏尝试。社区[指南](https://github.com/AnyTogether/AnyPS5-ARM/blob/main/docs/user/GUIDE.md)报告 M3 Pro MacBook Pro 上《Dreaming Sarah》约 60 FPS，《Stray》进入游戏约 1 FPS；[M4 Mac mini 的公开记录](https://github.com/boykopovar/AnyPS5/issues/1)是图形测试，不是通关成绩。本文没有在你的机器上实测，不能把这些帧率搬过去。上游修好的存档或音频行为有机会随合并进入 Mac 分支；遇到 MoltenVK 或 Apple GPU 特有的问题，仍要在 Mac 上单独修和测。**原仓库是底座，Mac 分支才是目前值得逐游戏验证的运行路径。**
+
 ## 两边都能用，到底要等多久？
 
 | 目标 | 我的估计 | 需要看到的证据 |
