@@ -1,0 +1,92 @@
+{
+  "source": "https://portwatch-vi.xyz/data/community.json",
+  "updated": "2026-12-13T05:52:31.569Z",
+  "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
+  "totals": {
+    "testers": 4919,
+    "reports": 9001
+  },
+  "selection": "Selected fields from builds.vodka.modes. Site aggregates, not individual test reports.",
+  "builds": {
+    "vodka": {
+      "modes": {
+        "off": {
+          "testers": 292,
+          "reports": 292,
+          "withEvidence": 31,
+          "gta": {
+            "loads": 1,
+            "boots": 1,
+            "menu": 1,
+            "world": 1,
+            "playable": 1,
+            "render": 0.78,
+            "fps": 33.1,
+            "vramGb": 8,
+            "ramGb": 11
+          },
+          "lab": {
+            "score": 93.8,
+            "reached": "playable",
+            "tracks": {
+              "perf": 1,
+              "render": 0.78,
+              "renderCounted": 0.78,
+              "memory": 1
+            },
+            "playable": true
+          },
+          "crashesPerHour": 0.15,
+          "byVendor": {
+            "NVIDIA": {
+              "reports": 280,
+              "fps": 33.7
+            },
+            "AMD": {
+              "reports": 5,
+              "fps": 28.3
+            }
+          }
+        },
+        "on": {
+          "testers": 272,
+          "reports": 272,
+          "withEvidence": 62,
+          "gta": {
+            "loads": 1,
+            "boots": 1,
+            "menu": 1,
+            "world": 1,
+            "playable": 1,
+            "render": 0.88,
+            "fps": 27.1,
+            "vramGb": 11,
+            "ramGb": 12
+          },
+          "lab": {
+            "score": 91.4,
+            "reached": "playable",
+            "tracks": {
+              "perf": 0.9033333333333334,
+              "render": 0.88,
+              "renderCounted": 0.88,
+              "memory": 0.8200000000000001
+            },
+            "playable": true
+          },
+          "crashesPerHour": 0.05,
+          "byVendor": {
+            "NVIDIA": {
+              "reports": 259,
+              "fps": 26.8
+            },
+            "AMD": {
+              "reports": 5,
+              "fps": 29.4
+            }
+          }
+        }
+      }
+    }
+  }
+}

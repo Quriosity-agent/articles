@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## PortWatch VI：游戏移植与社区测试
+
+- [[2026-12-13/2026-12-13-portwatch-vi|PortWatch VI 的 93.8%：离在 PC 上玩通《GTA VI》还差多少？]]
+- [[2026-12-13/2026-12-13-portwatch-vi-en|PortWatch VI Says 93.8%. How Close Is GTA VI to a Full PC Playthrough?]]
+
 ## EwokOS：微内核与端侧模型推理
 
 - [[2026-12-13/2026-12-13-ewokos|EwokOS：同一块开发板，为什么复述快了 59%，解释蓝天只快了 1%？]]
