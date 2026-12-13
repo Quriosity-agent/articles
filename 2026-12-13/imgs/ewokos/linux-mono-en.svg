@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">Linux: monolithic kernel</title>
+  <desc id="desc">Applications and the user-mode Vulkan driver run outside the kernel. Filesystems, networking and many drivers share kernel privileges with the scheduler.</desc>
+  <rect width="900" height="480" fill="#fff"/>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="30" y="44" text-anchor="start" fill="#152c32" font-size="30" font-weight="700">Linux: monolithic kernel</text>
+    <path d="M635 35h46" stroke="#344755" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="868" y="42" text-anchor="end" fill="#344755" font-size="21" font-weight="500">Kernel boundary</text>
+    <rect x="28" y="66" width="844" height="86" fill="#ddf5ee"/>
+    <rect x="28" y="152" width="844" height="242" fill="#e5ecf8"/>
+    <path d="M28 152H872" stroke="#344755" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="109" y="117" text-anchor="middle" fill="#006751" font-size="22" font-weight="700">User space</text>
+    <text x="109" y="281" text-anchor="middle" fill="#304e81" font-size="22" font-weight="700">Kernel space</text>
+    <rect x="190" y="82" width="324" height="54" rx="6" fill="#fff" stroke="#98cfc2" stroke-width="1"/>
+    <text x="352" y="117" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Applications</text>
+    <rect x="526" y="82" width="324" height="54" rx="6" fill="#fff" stroke="#98cfc2" stroke-width="1"/>
+    <text x="688" y="117" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">User-mode Vulkan driver</text>
+    <rect x="190" y="168" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="296" y="203" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Filesystem</text>
+    <rect x="414" y="168" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="520" y="203" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Network stack</text>
+    <rect x="638" y="168" width="212" height="54" rx="6" fill="#fff" stroke="#bc5808" stroke-width="3"/>
+    <text x="744" y="203" text-anchor="middle" fill="#8d4005" font-size="22" font-weight="700">GPU driver: DRM</text>
+    <rect x="190" y="238" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="296" y="273" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Storage driver</text>
+    <rect x="414" y="238" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="520" y="273" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">USB driver</text>
+    <rect x="638" y="238" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="744" y="273" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Audio driver</text>
+    <rect x="190" y="324" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="296" y="359" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">CPU scheduling</text>
+    <rect x="414" y="324" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="520" y="359" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">Memory</text>
+    <rect x="638" y="324" width="212" height="54" rx="6" fill="#fff" stroke="#b2c2db" stroke-width="1"/>
+    <text x="744" y="359" text-anchor="middle" fill="#14313d" font-size="22" font-weight="500">IPC</text>
+    <rect x="28" y="406" width="844" height="54" rx="5" fill="#253e49"/>
+    <text x="109" y="441" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">Hardware</text>
+    <text x="520" y="441" text-anchor="middle" fill="#fff" font-size="22" font-weight="500">CPU   /   RAM   /   GPU   /   Peripherals</text>
+  </g>
+</svg>
