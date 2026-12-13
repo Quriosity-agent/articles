@@ -12,6 +12,8 @@
 |------|------|
 | [PortWatch VI 的 93.8%：离在 PC 上玩通《GTA VI》还差多少？](2026-12-13/2026-12-13-portwatch-vi.md) | GTA VI / PC 移植 / 社区测试与评分 |
 | [PortWatch VI Says 93.8%. How Close Is GTA VI to a Full PC Playthrough?](2026-12-13/2026-12-13-portwatch-vi-en.md) | GTA VI / PC ports / community benchmarks |
+| [AnyPS5 离全平台可玩还有多远？](2026-12-13/2026-12-13-anyps5-compatibility-timeline.md) | PS5 / 游戏兼容性 / Windows 与 Linux |
+| [AnyPS5: How Far Away Is Broad PS5 Compatibility on PC?](2026-12-13/2026-12-13-anyps5-compatibility-timeline-en.md) | PS5 / game compatibility / Windows and Linux |
 | [EwokOS：同一块开发板，为什么复述快了 59%，解释蓝天只快了 1%？](2026-12-13/2026-12-13-ewokos.md) | 微内核 / 端侧推理 / 投机解码 |
 | [EwokOS: Why Repetition Got 59% Faster but Explaining the Blue Sky Gained Just 1%](2026-12-13/2026-12-13-ewokos-en.md) | microkernels / edge inference / speculative decoding |
 

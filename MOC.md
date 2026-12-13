@@ -5,6 +5,11 @@
 - [[2026-12-13/2026-12-13-portwatch-vi|PortWatch VI 的 93.8%：离在 PC 上玩通《GTA VI》还差多少？]]
 - [[2026-12-13/2026-12-13-portwatch-vi-en|PortWatch VI Says 93.8%. How Close Is GTA VI to a Full PC Playthrough?]]
 
+## AnyPS5：跨平台兼容时间表
+
+- [[2026-12-13/2026-12-13-anyps5-compatibility-timeline|AnyPS5 离全平台可玩还有多远？]]
+- [[2026-12-13/2026-12-13-anyps5-compatibility-timeline-en|AnyPS5: How Far Away Is Broad PS5 Compatibility on PC?]]
+
 ## EwokOS：微内核与端侧模型推理
 
 - [[2026-12-13/2026-12-13-ewokos|EwokOS：同一块开发板，为什么复述快了 59%，解释蓝天只快了 1%？]]
