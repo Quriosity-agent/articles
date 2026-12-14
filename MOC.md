@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Dan Koe：职业探索与项目式学习
+
+- [[2026-12-13/2026-12-13-dan-koe-feeling-lost|Dan Koe 谈迷茫：先给一个人做件有用的东西]]
+- [[2026-12-13/2026-12-13-dan-koe-feeling-lost-en|Dan Koe on Feeling Lost: Build Something for One Person]]
+
 ## PortWatch VI：游戏移植与社区测试
 
 - [[2026-12-13/2026-12-13-portwatch-vi|PortWatch VI 的 93.8%：离在 PC 上玩通《GTA VI》还差多少？]]

@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Dan Koe 谈迷茫：先给一个人做件有用的东西](2026-12-13/2026-12-13-dan-koe-feeling-lost.md) | 职业探索 / 项目式学习 / 心流 |
+| [Dan Koe on Feeling Lost: Build Something for One Person](2026-12-13/2026-12-13-dan-koe-feeling-lost-en.md) | career exploration / project-based learning / flow |
 | [PortWatch VI 的 93.8%：离在 PC 上玩通《GTA VI》还差多少？](2026-12-13/2026-12-13-portwatch-vi.md) | GTA VI / PC 移植 / 社区测试与评分 |
 | [PortWatch VI Says 93.8%. How Close Is GTA VI to a Full PC Playthrough?](2026-12-13/2026-12-13-portwatch-vi-en.md) | GTA VI / PC ports / community benchmarks |
 | [AnyPS5 离全平台可玩还有多远？](2026-12-13/2026-12-13-anyps5-compatibility-timeline.md) | PS5 / 游戏兼容性 / Windows 与 Linux |
