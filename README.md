@@ -13,6 +13,13 @@
 | [想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局](2026-12-15/2026-12-15-open-source-moba.md) | 开源 MOBA / 三路 5v5 / 机器人对局实测 / 素材许可 |
 | [Looking for an Open-Source MOBA Like Dota 2 or League? I Ran Two 5v5 Bot Matches](2026-12-15/2026-12-15-open-source-moba-en.md) | Open-source MOBAs / three lanes / headless 5v5 / asset licenses |
 
+## 📅 2026-12-14
+
+| 文章 | 主题 |
+|------|------|
+| [可灵 4.5 Preview 上线 Higgsfield：45 秒的戏，预告片给我们看了几秒？](2026-12-14/2026-12-14-kling-45-preview.md) | 可灵 4.5 / 动画节奏 / 45 秒连戏 / 可用秒成本 |
+| [Kling 4.5 Preview on Higgsfield: How Much of the 45-Second Scene Do We See?](2026-12-14/2026-12-14-kling-45-preview-en.md) | Kling 4.5 / animation timing / shot continuity / cost per usable second |
+
 ## 📅 2026-12-13
 
 | 文章 | 主题 |

@@ -5,6 +5,11 @@
 - [[2026-12-15/2026-12-15-open-source-moba|想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局]]
 - [[2026-12-15/2026-12-15-open-source-moba-en|Looking for an Open-Source MOBA Like Dota 2 or League? I Ran Two 5v5 Bot Matches]]
 
+## 可灵 4.5 Preview：动画节奏与长镜头验收
+
+- [[2026-12-14/2026-12-14-kling-45-preview|可灵 4.5 Preview 上线 Higgsfield：45 秒的戏，预告片给我们看了几秒？]]
+- [[2026-12-14/2026-12-14-kling-45-preview-en|Kling 4.5 Preview on Higgsfield: How Much of the 45-Second Scene Do We See?]]
+
 ## Dan Koe：职业探索与项目式学习
 
 - [[2026-12-13/2026-12-13-dan-koe-feeling-lost|Dan Koe 谈迷茫：先给一个人做件有用的东西]]
