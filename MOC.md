@@ -57,6 +57,8 @@
 
 ## Code as Pixels：用代码干预图像采样
 
+- [[2026-12-03/2026-12-03-code-as-pixels-glass|Code as Pixels：把黄熊改成玻璃，为什么第三轮输给了第二轮？]]
+- [[2026-12-03/2026-12-03-code-as-pixels-glass-en|Code as Pixels: Why the Second Glass Bear Beat the Third]]
 - [[2026-12-03/2026-12-03-code-as-pixels|Code as Pixels：说好画四只羊，AI 怎么在第 34 步删掉第五只？]]
 - [[2026-12-03/2026-12-03-code-as-pixels-en|Code as Pixels: How an Image Model Lost Its Fifth Sheep at Step 34]]
 

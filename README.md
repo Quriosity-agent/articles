@@ -67,6 +67,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Code as Pixels：把黄熊改成玻璃，为什么第三轮输给了第二轮？](2026-12-03/2026-12-03-code-as-pixels-glass.md) | 玻璃材质 / 分支选图 / 镜头连续性 |
+| [Code as Pixels: Why the Second Glass Bear Beat the Third](2026-12-03/2026-12-03-code-as-pixels-glass-en.md) | glass edit / branch selection / shot continuity |
 | [Code as Pixels：说好画四只羊，AI 怎么在第 34 步删掉第五只？](2026-12-03/2026-12-03-code-as-pixels.md) | 编码 Agent / 采样回退 / 遮罩 / 图像编辑评测 |
 | [Code as Pixels: How an Image Model Lost Its Fifth Sheep at Step 34](2026-12-03/2026-12-03-code-as-pixels-en.md) | coding agents / masked re-entry / flow matching / benchmark audit |
 | [美国催促迁移后量子密码，是因为 AI 破解了 RSA 吗？](2026-12-03/2026-12-03-post-quantum-migration.md) | 后量子迁移 / RSA 传闻 / 固件签名 |
