@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-15
+
+| 文章 | 主题 |
+|------|------|
+| [想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局](2026-12-15/2026-12-15-open-source-moba.md) | 开源 MOBA / 三路 5v5 / 机器人对局实测 / 素材许可 |
+| [Looking for an Open-Source MOBA Like Dota 2 or League? I Ran Two 5v5 Bot Matches](2026-12-15/2026-12-15-open-source-moba-en.md) | Open-source MOBAs / three lanes / headless 5v5 / asset licenses |
+
 ## 📅 2026-12-13
 
 | 文章 | 主题 |

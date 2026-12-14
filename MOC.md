@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 开源 MOBA：对战模拟与机器人策略
+
+- [[2026-12-15/2026-12-15-open-source-moba|想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局]]
+- [[2026-12-15/2026-12-15-open-source-moba-en|Looking for an Open-Source MOBA Like Dota 2 or League? I Ran Two 5v5 Bot Matches]]
+
 ## Dan Koe：职业探索与项目式学习
 
 - [[2026-12-13/2026-12-13-dan-koe-feeling-lost|Dan Koe 谈迷茫：先给一个人做件有用的东西]]
