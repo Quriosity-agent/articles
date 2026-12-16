@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Talos Engine：AI 试玩与确定性回放
+
+- [[2026-12-15/2026-12-15-talos-engine|Talos Engine：AI 写完游戏，怎么证明它修好了那个 Bug？]]
+- [[2026-12-15/2026-12-15-talos-engine-en|Talos Engine: How Can an AI Agent Prove It Fixed a Game Bug?]]
+
 ## 开源 MOBA：对战模拟与机器人策略
 
 - [[2026-12-15/2026-12-15-open-source-moba|想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局]]
