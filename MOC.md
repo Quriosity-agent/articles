@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Skydive：Mac 桌面操作与人机接管
+
+- [[2026-12-15/2026-12-15-codex-skydive|Codex 里的 Skydive：AI 看对了按钮，为什么还会点错？]]
+- [[2026-12-15/2026-12-15-codex-skydive-en|Skydive in Codex: Why Can an AI Find the Right Button and Still Click the Wrong One?]]
+
 ## Talos Engine：AI 试玩与确定性回放
 
 - [[2026-12-15/2026-12-15-talos-engine|Talos Engine：AI 写完游戏，怎么证明它修好了那个 Bug？]]

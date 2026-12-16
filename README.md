@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Codex 里的 Skydive：AI 看对了按钮，为什么还会点错？](2026-12-15/2026-12-15-codex-skydive.md) | Computer Use / 实时视频 / 双屏坐标 / 人机接管 |
+| [Skydive in Codex: Why Can an AI Find the Right Button and Still Click the Wrong One?](2026-12-15/2026-12-15-codex-skydive-en.md) | Computer use / live video / multiple displays / handoff |
 | [Talos Engine：AI 写完游戏，怎么证明它修好了那个 Bug？](2026-12-15/2026-12-15-talos-engine.md) | Rust 游戏引擎 / Argus / 确定性回放 / 5,000 连接 |
 | [Talos Engine: How Can an AI Agent Prove It Fixed a Game Bug?](2026-12-15/2026-12-15-talos-engine-en.md) | Rust game engine / Argus / deterministic replay / 5,000 connections |
 | [想找《Dota 2》或《英雄联盟》那样的开源 MOBA？我让十个机器人打了两局](2026-12-15/2026-12-15-open-source-moba.md) | 开源 MOBA / 三路 5v5 / 机器人对局实测 / 素材许可 |
