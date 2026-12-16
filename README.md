@@ -65,6 +65,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [大模型能取代视频扩散吗？看 NVLabs 的《末班车》把半个橙子递给了谁](2026-12-07/2026-12-07-sana-video-code.md) | Fable 5.2 / Blender / MiniMax H3 / 动漫与连戏 |
+| [Can LLMs Replace Video Diffusion? Follow the Orange in NVLabs’ Last Train](2026-12-07/2026-12-07-sana-video-code-en.md) | Fable 5.2 / Blender / MiniMax H3 / shot continuity |
 | [零秒镜头过不了，手机换手却能过：实测 AI Film Crew 的天台对手戏](2026-12-07/2026-12-07-ai-film-crew.md) | AI 短剧 / 分镜提示词 / 连戏校验 |
 | [A Zero-Second Shot Failed. A Phone That Switched Hands Passed: Testing AI Film Crew](2026-12-07/2026-12-07-ai-film-crew-en.md) | filmmaking agents / shot compilation / continuity |
 

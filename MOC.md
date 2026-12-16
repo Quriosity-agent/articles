@@ -55,6 +55,11 @@
 - [[2026-12-08/2026-12-08-formalgen|FormalGen 的 59,653 条证明链，离一根会自己变硬的茎有多远？]]
 - [[2026-12-08/2026-12-08-formalgen-en|FormalGen Certified 59,653 Chains. Would the Stem Actually Stiffen?]]
 
+## NVLabs / Sana：代码生成与视频扩散
+
+- [[2026-12-07/2026-12-07-sana-video-code|大模型能取代视频扩散吗？看 NVLabs 的《末班车》把半个橙子递给了谁]]
+- [[2026-12-07/2026-12-07-sana-video-code-en|Can LLMs Replace Video Diffusion? Follow the Orange in NVLabs’ Last Train]]
+
 ## AI Film Crew：双引擎分镜与连戏检查
 
 - [[2026-12-07/2026-12-07-ai-film-crew|零秒镜头过不了，手机换手却能过：实测 AI Film Crew 的天台对手戏]]
