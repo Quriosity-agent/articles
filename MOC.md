@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## VAULT：音乐版本、审听与交付
+
+- [[2026-12-17/2026-12-17-vault-toolkit|VAULT by Toolkit：导演在 0:52 提的意见，说的是哪一版？]]
+- [[2026-12-17/2026-12-17-vault-toolkit-en|VAULT by Toolkit: Which Mix Did the Director Mean at 0:52?]]
+
 ## Gemini Decision 2：视频判分与批量决策
 
 - [[2026-12-15/2026-12-15-gemini-decision-2|Gemini Decision 2：数出 10 辆红车，为什么要做 2,330 次判断？]]
