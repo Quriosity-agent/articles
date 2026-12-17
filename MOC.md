@@ -32,6 +32,8 @@
 
 ## 可灵 4.5 Preview：动画节奏与长镜头验收
 
+- [[2026-12-15/2026-12-15-kling-45-arvin|可灵 4.5 的 45 秒怎么写？从 Arvin 的第 9 镜拆到第 10 镜]]
+- [[2026-12-15/2026-12-15-kling-45-arvin-en|Writing 45 Seconds for Kling 4.5: How Arvin Connects Shots 9 and 10]]
 - [[2026-12-14/2026-12-14-kling-45-preview|可灵 4.5 Preview 上线 Higgsfield：45 秒的戏，预告片给我们看了几秒？]]
 - [[2026-12-14/2026-12-14-kling-45-preview-en|Kling 4.5 Preview on Higgsfield: How Much of the 45-Second Scene Do We See?]]
 

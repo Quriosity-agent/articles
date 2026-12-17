@@ -19,6 +19,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [可灵 4.5 的 45 秒怎么写？从 Arvin 的第 9 镜拆到第 10 镜](2026-12-15/2026-12-15-kling-45-arvin.md) | 可灵 4.5 / 首帧构图 / 文戏 / 镜内动作链 |
+| [Writing 45 Seconds for Kling 4.5: How Arvin Connects Shots 9 and 10](2026-12-15/2026-12-15-kling-45-arvin-en.md) | Kling 4.5 / first-frame staging / acting / action continuity |
 | [Gemini Decision 2：数出 10 辆红车，为什么要做 2,330 次判断？](2026-12-15/2026-12-15-gemini-decision-2.md) | 多模态判分 / 共享输入 / 视频质检 |
 | [Gemini Decision 2: Why Make 2,330 Decisions to Count 10 Red Cars?](2026-12-15/2026-12-15-gemini-decision-2-en.md) | Multimodal scoring / shared input / video QA |
 | [Codex 里的 Skydive：AI 看对了按钮，为什么还会点错？](2026-12-15/2026-12-15-codex-skydive.md) | Computer Use / 实时视频 / 双屏坐标 / 人机接管 |
