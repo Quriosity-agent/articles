@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Sculta：程序化建模与几何验收
+
+- [[2026-12-17/2026-12-17-sculta|Sculta 实测：四个圆孔变成了缺口，为什么严格模式还会通过？]]
+- [[2026-12-17/2026-12-17-sculta-en|Testing Sculta: Why Did a Plate With Four Broken-Out Holes Pass Strict Mode?]]
+
 ## VAULT：音乐版本、审听与交付
 
 - [[2026-12-17/2026-12-17-vault-toolkit|VAULT by Toolkit：导演在 0:52 提的意见，说的是哪一版？]]

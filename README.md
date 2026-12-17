@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Sculta 实测：四个圆孔变成了缺口，为什么严格模式还会通过？](2026-12-17/2026-12-17-sculta.md) | Rust / WASM / 通孔与缺口 / STEP 实测 |
+| [Testing Sculta: Why Did a Plate With Four Broken-Out Holes Pass Strict Mode?](2026-12-17/2026-12-17-sculta-en.md) | Rust / WASM / holes vs. notches / STEP export |
 | [VAULT by Toolkit：导演在 0:52 提的意见，说的是哪一版？](2026-12-17/2026-12-17-vault-toolkit.md) | 配乐版本 / 时间码批注 / AI 数据去向 |
 | [VAULT by Toolkit: Which Mix Did the Director Mean at 0:52?](2026-12-17/2026-12-17-vault-toolkit-en.md) | Music versions / timestamped feedback / AI data flows |
 
