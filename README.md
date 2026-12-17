@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Gemini Decision 2：数出 10 辆红车，为什么要做 2,330 次判断？](2026-12-15/2026-12-15-gemini-decision-2.md) | 多模态判分 / 共享输入 / 视频质检 |
+| [Gemini Decision 2: Why Make 2,330 Decisions to Count 10 Red Cars?](2026-12-15/2026-12-15-gemini-decision-2-en.md) | Multimodal scoring / shared input / video QA |
 | [Codex 里的 Skydive：AI 看对了按钮，为什么还会点错？](2026-12-15/2026-12-15-codex-skydive.md) | Computer Use / 实时视频 / 双屏坐标 / 人机接管 |
 | [Skydive in Codex: Why Can an AI Find the Right Button and Still Click the Wrong One?](2026-12-15/2026-12-15-codex-skydive-en.md) | Computer use / live video / multiple displays / handoff |
 | [Talos Engine：AI 写完游戏，怎么证明它修好了那个 Bug？](2026-12-15/2026-12-15-talos-engine.md) | Rust 游戏引擎 / Argus / 确定性回放 / 5,000 连接 |

@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Gemini Decision 2：视频判分与批量决策
+
+- [[2026-12-15/2026-12-15-gemini-decision-2|Gemini Decision 2：数出 10 辆红车，为什么要做 2,330 次判断？]]
+- [[2026-12-15/2026-12-15-gemini-decision-2-en|Gemini Decision 2: Why Make 2,330 Decisions to Count 10 Red Cars?]]
+
 ## Skydive：Mac 桌面操作与人机接管
 
 - [[2026-12-15/2026-12-15-codex-skydive|Codex 里的 Skydive：AI 看对了按钮，为什么还会点错？]]
