@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-18
+
+| 文章 | 主题 |
+|------|------|
+| [2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注](2026-12-18/2026-12-18-ai-tenfold-2027.md) | Elad Gil / Anthropic 与 OpenAI / 数学证明 / 实验验证 / AI 影视 |
+| [Will AI Speed Up Tenfold in 2027? A 30-Hour Proof and a $100 Million Bet on Biology](2026-12-18/2026-12-18-ai-tenfold-2027-en.md) | Elad Gil / mathematical proofs / scientific grants / film production |
+
 ## 📅 2026-12-17
 
 | 文章 | 主题 |

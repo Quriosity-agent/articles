@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 十倍加速：数学、生物学与生产效率
+
+- [[2026-12-18/2026-12-18-ai-tenfold-2027|2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注]]
+- [[2026-12-18/2026-12-18-ai-tenfold-2027-en|Will AI Speed Up Tenfold in 2027? A 30-Hour Proof and a $100 Million Bet on Biology]]
+
 ## Claude Conjectures：从科学猜想到实验证据
 
 - [[2026-12-17/2026-12-17-claude-conjectures|Claude 提出 270 条生物学猜想，为什么不能拿 4 除以 270？]]
