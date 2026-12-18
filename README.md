@@ -21,6 +21,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Nightglass Afterstrike 实测：第 42 帧里的两个事件，为什么差了 21 毫秒？](2026-12-17/2026-12-17-nightglass-afterstrike.md) | Three.js / GLSL 水波 / 程序化钟声 / 命中事件实测 |
+| [Inside Nightglass Afterstrike: Two Events, One Frame, 21 Milliseconds Apart](2026-12-17/2026-12-17-nightglass-afterstrike-en.md) | Three.js / GLSL waves / bell synthesis / hit timing tests |
 | [Claude 提出 270 条生物学猜想，为什么不能拿 4 除以 270？](2026-12-17/2026-12-17-claude-conjectures.md) | Claude Conjectures / 鲨鱼嗅觉 / 线索评分与实验验证 |
 | [Claude Conjectures: Why Four Out of 270 Is the Wrong Calculation](2026-12-17/2026-12-17-claude-conjectures-en.md) | Shark olfaction / lead scoring / experimental evidence |
 | [Sculta 实测：四个圆孔变成了缺口，为什么严格模式还会通过？](2026-12-17/2026-12-17-sculta.md) | Rust / WASM / 通孔与缺口 / STEP 实测 |

@@ -154,6 +154,11 @@
 - [[2026-12-01/2026-12-01-lattice-paper-title-hashes|两个哈希都对上了：一篇格密码论文的标题能证明什么？]]
 - [[2026-12-01/2026-12-01-lattice-paper-title-hashes-en|Two Hashes Match. What Does That Tell Us About a Lattice Paper?]]
 
+## Nightglass Afterstrike：实时特效、合成音效与游戏判定
+
+- [[2026-12-17/2026-12-17-nightglass-afterstrike|Nightglass Afterstrike 实测：第 42 帧里的两个事件，为什么差了 21 毫秒？]]
+- [[2026-12-17/2026-12-17-nightglass-afterstrike-en|Inside Nightglass Afterstrike: Two Events, One Frame, 21 Milliseconds Apart]]
+
 ## GLSL Studies：仓库使用指南与玻璃界面验证
 
 - [[2026-12-01/2026-12-01-glsl-studies-repo-guide|半杯水要几个着色器？GLSL Studies 仓库使用指南]]
