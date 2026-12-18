@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 影视：内容质量、观众时间与成片成本
+
+- [[2026-12-18/2026-12-18-ai-video-attention|AI 让拍电影快了十倍，观众会看到更好的电影吗？]]
+- [[2026-12-18/2026-12-18-ai-video-attention-en|If AI Makes Filmmaking Ten Times Faster, Will We See Better Films?]]
+
 ## AI 十倍加速：数学、生物学与生产效率
 
 - [[2026-12-18/2026-12-18-ai-tenfold-2027|2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注]]

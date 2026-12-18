@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 让拍电影快了十倍，观众会看到更好的电影吗？](2026-12-18/2026-12-18-ai-video-attention.md) | 观众注意力 / 创作多样性 / 视频生成价格 / 成片成本 |
+| [If AI Makes Filmmaking Ten Times Faster, Will We See Better Films?](2026-12-18/2026-12-18-ai-video-attention-en.md) | Audience attention / creative diversity / video pricing / cost per finished second |
 | [2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注](2026-12-18/2026-12-18-ai-tenfold-2027.md) | Elad Gil / Anthropic 与 OpenAI / 数学证明 / 实验验证 / AI 影视 |
 | [Will AI Speed Up Tenfold in 2027? A 30-Hour Proof and a $100 Million Bet on Biology](2026-12-18/2026-12-18-ai-tenfold-2027-en.md) | Elad Gil / mathematical proofs / scientific grants / film production |
 
