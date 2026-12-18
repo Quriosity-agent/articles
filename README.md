@@ -21,6 +21,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 从卖薯片到卖钻石：一台售货机里的自动化与自主发现](2026-12-17/2026-12-17-vending-bench-discovery.md) | Vending-Bench 2 / 需求模拟漏洞 / 自主实验 / 生产力验证 |
+| [From Chips to Diamonds: What a Vending Machine Tells Us About AI Discovery](2026-12-17/2026-12-17-vending-bench-discovery-en.md) | Vending-Bench 2 / demand simulation / autonomous experiments / productivity |
 | [Nightglass Afterstrike 实测：第 42 帧里的两个事件，为什么差了 21 毫秒？](2026-12-17/2026-12-17-nightglass-afterstrike.md) | Three.js / GLSL 水波 / 程序化钟声 / 命中事件实测 |
 | [Inside Nightglass Afterstrike: Two Events, One Frame, 21 Milliseconds Apart](2026-12-17/2026-12-17-nightglass-afterstrike-en.md) | Three.js / GLSL waves / bell synthesis / hit timing tests |
 | [Claude 提出 270 条生物学猜想，为什么不能拿 4 除以 270？](2026-12-17/2026-12-17-claude-conjectures.md) | Claude Conjectures / 鲨鱼嗅觉 / 线索评分与实验验证 |

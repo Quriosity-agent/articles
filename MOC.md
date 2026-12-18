@@ -10,6 +10,11 @@
 - [[2026-12-18/2026-12-18-ai-video-attention|AI 让拍电影快了十倍，观众会看到更好的电影吗？]]
 - [[2026-12-18/2026-12-18-ai-video-attention-en|If AI Makes Filmmaking Ten Times Faster, Will We See Better Films?]]
 
+## AI 自主发现：模拟器漏洞与真实生产力
+
+- [[2026-12-17/2026-12-17-vending-bench-discovery|AI 从卖薯片到卖钻石：一台售货机里的自动化与自主发现]]
+- [[2026-12-17/2026-12-17-vending-bench-discovery-en|From Chips to Diamonds: What a Vending Machine Tells Us About AI Discovery]]
+
 ## AI 十倍加速：数学、生物学与生产效率
 
 - [[2026-12-18/2026-12-18-ai-tenfold-2027|2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注]]
