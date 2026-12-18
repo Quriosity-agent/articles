@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Claude Conjectures：从科学猜想到实验证据
+
+- [[2026-12-17/2026-12-17-claude-conjectures|Claude 提出 270 条生物学猜想，为什么不能拿 4 除以 270？]]
+- [[2026-12-17/2026-12-17-claude-conjectures-en|Claude Conjectures: Why Four Out of 270 Is the Wrong Calculation]]
+
 ## Sculta：程序化建模与几何验收
 
 - [[2026-12-17/2026-12-17-sculta|Sculta 实测：四个圆孔变成了缺口，为什么严格模式还会通过？]]
