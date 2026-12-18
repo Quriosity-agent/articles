@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [镜头绕过 180°，钥匙还在吗？让大语言模型先搭白模，再生成视频](2026-12-18/2026-12-18-ai-video-blockout.md) | 自动搭景 / 3D 预演 / 空间一致性 / 运镜与表演 |
+| [Is the Key Still There After a 180° Orbit? Let a Language Model Block Out the Shot](2026-12-18/2026-12-18-ai-video-blockout-en.md) | Automated scene building / 3D previsualization / spatial consistency / camera and performance |
 | [AI 让拍电影快了十倍，观众会看到更好的电影吗？](2026-12-18/2026-12-18-ai-video-attention.md) | 观众注意力 / 创作多样性 / 视频生成价格 / 成片成本 |
 | [If AI Makes Filmmaking Ten Times Faster, Will We See Better Films?](2026-12-18/2026-12-18-ai-video-attention-en.md) | Audience attention / creative diversity / video pricing / cost per finished second |
 | [2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注](2026-12-18/2026-12-18-ai-tenfold-2027.md) | Elad Gil / Anthropic 与 OpenAI / 数学证明 / 实验验证 / AI 影视 |

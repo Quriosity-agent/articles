@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 影视：自动搭景与空间一致性
+
+- [[2026-12-18/2026-12-18-ai-video-blockout|镜头绕过 180°，钥匙还在吗？让大语言模型先搭白模，再生成视频]]
+- [[2026-12-18/2026-12-18-ai-video-blockout-en|Is the Key Still There After a 180° Orbit? Let a Language Model Block Out the Shot]]
+
 ## AI 影视：内容质量、观众时间与成片成本
 
 - [[2026-12-18/2026-12-18-ai-video-attention|AI 让拍电影快了十倍，观众会看到更好的电影吗？]]
