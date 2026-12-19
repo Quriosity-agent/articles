@@ -44,7 +44,63 @@ What does verification down to machine code mean here? Follow [the compiler pipe
 2. The compiler turns contracts into statements to prove about MIR. The borrow checker handles some obligations. Others need proof tactics or handwritten proofs.
 3. The verified backend must show that turning MIR into an executable preserves the promised behavior under formal models of x86 and Linux.
 
-A theorem can reach the executable bytes and still depend on assumptions. Agreement between the processor model and actual hardware is tested. There’s also a development option, `--unproved`, that skips the proofs and gives up the guarantees. [What the project trusts](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
+A theorem can reach the executable bytes and still depend on assumptions. Agreement between the processor model and actual hardware is tested. [What the project trusts](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
+
+## Why not just extend Rust?
+
+**You can.** If the goal is to prove a contract for one Rust function, changing languages needn’t be the first step. [Verus](https://github.com/verus-lang/verus) and [Creusot](https://github.com/creusot-rs/creusot) let developers prove properties of the Rust code they support. [Kani](https://github.com/model-checking/kani) offers bounded model checking. The tools differ in the language features they handle, the work they ask of developers and the scope of their conclusions.
+
+Even replacing the backend doesn’t require a new language. The [rustc development guide](https://rustc-dev-guide.rust-lang.org/backend/codegen.html) describes LLVM as the usual backend, not the only option. The hard part is that proving a property of a function doesn’t automatically prove that every subsequent optimization preserves it. Extending the guarantee to the executable takes additional work.
+
+The advantage I see in building a separate toolchain is the freedom to decide two things together: what an expression promises, and what the backend must preserve. When adding verification to an existing Rust project, you usually want to keep the original behavior. A new language lets you try different defaults. Consider a single array index.
+
+### One row of pixels, three rules
+
+Suppose `row` is a slice of grayscale pixels. What happens if we write `row[i]` and the index is out of bounds?
+
+| Who handles the expression? | What happens to the bounds check? |
+| --- | --- |
+| Standard Rust | Safe indexing panics on an invalid index. The compiler can remove a redundant check when it knows the index is valid. |
+| Rattle’s Rust dialect | Indexing can retain a runtime check. An invalid index triggers a panic that aborts the process. A memory safety proof doesn’t rule that out. |
+| Native Rattle with proofs enabled | Ordinary indexing creates a proof obligation: `i < row.len()` must hold whenever execution reaches this point. Without a proof, verification cannot succeed. |
+
+If the index comes from a user, no theorem makes it valid by default. The program still has to decide what to do with an out-of-range coordinate. Say we want black outside the image. Check the range first and read the pixel only in the valid branch. That decision defines the appearance of the border and gives the proof something to work with.
+
+I tried two versions of [slice indexing in Rust](https://doc.rust-lang.org/book/ch08-01-vectors.html):
+
+```rust
+#[no_mangle]
+pub fn read(row: &[u8], i: usize) -> u8 {
+    row[i]
+}
+
+#[no_mangle]
+pub fn read_or_black(row: &[u8], i: usize) -> u8 {
+    if i < row.len() { row[i] } else { 0 }
+}
+```
+
+On Apple Silicon, I compiled both functions with `rustc 1.95.0` and `--edition=2021 --crate-type=lib -O --emit=asm`. Each had just one index comparison. The out-of-range branch in the first led to `panic_bounds_check`; the second returned zero. **Rust had already eliminated the redundant check.** A Rattle version would still have to implement the decision to return black. This was an inspection of Rust assembly, not a performance comparison between languages.
+
+### If the rules differ, why accept .rs files?
+
+[Rattle’s Rust dialect](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/tests/dialect/README.md) gives existing code a way in. The Rattle compiler reads `.rs` files in that dialect by default. The front end translates the dialect into ordinary Rattle so the borrow checker, proof system and backends don’t each need two sets of rules. Modules in the two modes can call each other.
+
+That’s a long way from supporting every Rust project unchanged. For instance, you can’t write a Rattle contract directly in a `.rs` file. Rename it to `.rt`, add `#![dialect(Rust)]` to keep dialect behavior, and then write the contract. Or adopt the native rules: in addition to checking indices, [ordinary integer addition requires a proof that it won’t overflow](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md#L199-L213). If wrapping is what you meant, say so with `wrapping_add`.
+
+## Three different clocks
+
+The [project overview](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) gives two speed targets: debug builds ten times faster than Rust and less than 100 milliseconds from an incremental edit to a binary. Both concern the first row below.
+
+| What do you time? | What determines the result? |
+| --- | --- |
+| Edit to executable | How much compilation has to be redone and what can be reused |
+| Edit to verified build | Building, finding and checking proofs, and sometimes revising the implementation or contract |
+| Time to process one frame | Instructions, memory access, algorithm and hardware |
+
+Verification costs time. The [build instructions](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md#building-without-proofs) explicitly offer `--unproved` for the fastest iteration, at the cost of the guarantees. Suppose compilation falls from ten seconds to one. That saves nine seconds. If you then spend another thirty seconds waiting for a proof, the verified result arrives later. That’s arithmetic, not a benchmark.
+
+A team asking AI to optimize a decoder repeatedly might save time elsewhere. A stable reference specification lets the team check each revision against the same standard, potentially saving engineers from reviewing the same class of mistakes over and over. I’d hold hardware and acceptance criteria fixed, then measure total time to acceptance, human review hours and throughput of the finished decoder. **Compiler speed alone can’t tell us how many useful changes a team can accept in a day.**
 
 ## How can 98% of tests pass when only a quarter of inputs match?
 
@@ -62,11 +118,10 @@ Ask an AI to prove that both versions parse to the same object and either repres
 
 The migration team also ran the model once and replayed the same output through the other implementation. That kept natural variation between replies from masquerading as a migration bug. I’d use this technique alongside formal proofs. **Watch real workloads to discover questions nobody thought to ask. Turn the important, stable answers into rules a machine can check repeatedly.**
 
-## Three claims worth separating
+## What did the other demos establish?
 
-The key word in [the original screenshot](imgs/rattle-verification/post.jpg) is “aims.” Several different experiments are being discussed as if they belonged on a single scorecard.
+[The screenshot in the post](imgs/rattle-verification/post.jpg) lists goals. The repository also includes two quite different kinds of evidence.
 
-- **Ten times faster and 100 milliseconds.** The first is a target for debug builds relative to Rust. The second is a target for incremental edits to produce a binary. Neither promises tenfold runtime speed or completion of every proof in 100 milliseconds.
 - **Self-hosting, Linux and Doom.** The compiler rebuilds itself, with a byte-for-byte check on the final two optimized builds. Separate exercises on the [x86 model](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/x86-model/x86-examples/README.md) boot Linux, boot another Linux in a virtual machine and run Doom for 70 frames. Executing those programs doesn’t prove they are bug-free.
 - **More than 230,000 theorems.** The [AnTT math library notes](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md) describe translating and checking existing Lean work. The Generalized Riemann Hypothesis example for Dirichlet L-functions also uses an existing proof, which the repository flags as not yet peer-reviewed. This demonstrates the scale of proof the checker can handle.
 
