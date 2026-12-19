@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 398" width="1024" height="398" role="img" aria-labelledby="t d">
+  <title id="t">Humanoit | Contact and anatomy</title>
+  <desc id="d">After posing and contact, the deformed mesh supplies samples for rigid bones and soft tissue. The sketch illustrates compression and lateral spread.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a34a22"/></marker>
+    <style>text{font-family:Arial,sans-serif;fill:#183337;font-size:20px}.label{font-weight:bold;font-size:22px}.tag{font: bold 16px monospace;fill:#a34a22}.flow{stroke:#a34a22;stroke-width:3;marker-end:url(#arrow);fill:none}</style>
+  </defs>
+  <rect width="1024" height="398" fill="#f6f8f6"/>
+  <text x="36" y="38" class="tag">HUMANOIT 1.1   /   CONTACT   +   ANATOMY</text>
+  <path d="M36 58H988M36 302H988" stroke="#b5c9c4"/>
+  <g class="label">
+    <text x="42" y="100">01   Pose</text><text x="336" y="100">02   Ground contact</text><text x="692" y="100">03   Tissue fit</text>
+  </g>
+  <path d="M40 244H248M335 244H570" stroke="#183337" stroke-width="4"/>
+  <g fill="#edbb94" stroke="#a34a22" stroke-width="2.5">
+    <path d="M76 146Q70 229 147 226Q224 229 218 146"/>
+    <path d="M378 160Q324 242 417 243H489Q582 242 528 160"/>
+  </g>
+  <g fill="#fffdf6" stroke="#1c6766" stroke-width="3">
+    <rect x="102" y="127" width="90" height="49" rx="21"/>
+    <rect x="408" y="165" width="90" height="49" rx="21"/>
+    <rect x="692" y="138" width="79" height="36" rx="17"/>
+    <path d="M692 215Q724 181 771 215Q727 241 692 215Z" fill="#edbb94" stroke="#a34a22"/>
+  </g>
+  <g class="flow">
+    <path d="M265 187H311M592 187H652M453 116V152M389 212H338M517 212H568"/>
+  </g>
+  <text x="84" y="277">Unloaded</text><text x="342" y="277">Compress and spread</text>
+  <text x="789" y="163">Rigid bone</text><text x="789" y="221">Soft tissue</text>
+  <text x="36" y="345">The tissue view samples the posed surface after contact.</text>
+  <text x="36" y="374" style="fill:#496763;font-size:17px">Conceptual cross-section, not a pressure measurement or a clinical model.</text>
+</svg>

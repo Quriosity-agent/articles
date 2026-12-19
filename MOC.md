@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Humanoit：角色动画与足底接触
+
+- [[2026-12-18/2026-12-18-humanoit-feet|Humanoit 1.1：脚跟落地那一刻，动画为什么容易穿帮？]]
+- [[2026-12-18/2026-12-18-humanoit-feet-en|Humanoit 1.1: What Gives Away an Animated Foot When the Heel Lands?]]
+
 ## Rattle：AI 编程与形式化验证
 
 - [[2026-12-18/2026-12-18-rattle-verification|Rattle 会取代 Rust 吗？AI 写完代码，谁来证明它写对了？]]

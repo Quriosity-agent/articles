@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Humanoit 1.1：脚跟落地那一刻，动画为什么容易穿帮？](2026-12-18/2026-12-18-humanoit-feet.md) | Humanoit / 足底接触 / 解剖绑定 / 局部烘焙 |
+| [Humanoit 1.1: What Gives Away an Animated Foot When the Heel Lands?](2026-12-18/2026-12-18-humanoit-feet-en.md) | Humanoit / ground contact / anatomy binding / selective baking |
 | [Rattle 会取代 Rust 吗？AI 写完代码，谁来证明它写对了？](2026-12-18/2026-12-18-rattle-verification.md) | Rattle / Rust 方言 / 编译与证明成本 / 线上回放 |
 | [Will Rattle Replace Rust? Who Checks the Code AI Writes?](2026-12-18/2026-12-18-rattle-verification-en.md) | Rattle / Rust dialect / compilation and proof costs / production replay |
 | [镜头绕过 180°，钥匙还在吗？让大语言模型先搭白模，再生成视频](2026-12-18/2026-12-18-ai-video-blockout.md) | Three.js 白模 / 空间一致性 / 几何条件训练 / DepthDirector |
