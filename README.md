@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Rattle 会取代 Rust 吗？AI 写完代码，谁来证明它写对了？](2026-12-18/2026-12-18-rattle-verification.md) | Rattle / Rust / AnTT / 形式化验证与线上回放 |
+| [Will Rattle Replace Rust? Who Checks the Code AI Writes?](2026-12-18/2026-12-18-rattle-verification-en.md) | Rattle / Rust / AnTT / formal verification and production replay |
 | [镜头绕过 180°，钥匙还在吗？让大语言模型先搭白模，再生成视频](2026-12-18/2026-12-18-ai-video-blockout.md) | Three.js 白模 / 空间一致性 / 几何条件训练 / DepthDirector |
 | [Is the Key Still There After a 180° Orbit? Let a Language Model Block Out the Shot](2026-12-18/2026-12-18-ai-video-blockout-en.md) | Three.js blockouts / spatial continuity / training with geometry / DepthDirector |
 | [AI 让拍电影快了十倍，观众会看到更好的电影吗？](2026-12-18/2026-12-18-ai-video-attention.md) | 观众注意力 / 创作多样性 / 视频生成价格 / 成片成本 |

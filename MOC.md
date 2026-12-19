@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Rattle：AI 编程与形式化验证
+
+- [[2026-12-18/2026-12-18-rattle-verification|Rattle 会取代 Rust 吗？AI 写完代码，谁来证明它写对了？]]
+- [[2026-12-18/2026-12-18-rattle-verification-en|Will Rattle Replace Rust? Who Checks the Code AI Writes?]]
+
 ## AI 影视：自动搭景与空间一致性
 
 - [[2026-12-18/2026-12-18-ai-video-blockout|镜头绕过 180°，钥匙还在吗？让大语言模型先搭白模，再生成视频]]
