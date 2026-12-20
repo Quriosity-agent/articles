@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Salmon Run：9 张贴图怎么撑起一条能游的河？再算算那 193 美元](2026-12-19/2026-12-19-salmon-run-webgpu.md) | WebGPU / 实时水面 / 程序化地形 / Codex 成本 |
+| [Salmon Run: Nine Textures, a Playable River and a $193 Estimate](2026-12-19/2026-12-19-salmon-run-webgpu-en.md) | WebGPU / real-time water / procedural terrain / Codex costs |
 | [可灵团队的扩散强化学习实验：只训练第 1 步，为什么第 2 到 8 步也变好了？](2026-12-19/2026-12-19-kling-diffusion-rl.md) | 可灵 / 扩散强化学习 / LoRA / 音视频训练成本 |
 | [Kling’s Diffusion RL Experiments: Why Training Step 1 Helped Steps 2 Through 8](2026-12-19/2026-12-19-kling-diffusion-rl-en.md) | Kling / diffusion RL / LoRA / audio and video training costs |
 | [OpenAI 的 896 页 BSD 预印本：为什么「弱猜想」就是千禧年问题？](2026-12-19/2026-12-19-openai-bsd-rank.md) | OpenAI / BSD 秩猜想 / 千禧年问题 / Lean 验证 |

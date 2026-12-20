@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Salmon Run：WebGPU 水面与 AI 游戏开发成本
+
+- [[2026-12-19/2026-12-19-salmon-run-webgpu|Salmon Run：9 张贴图怎么撑起一条能游的河？再算算那 193 美元]]
+- [[2026-12-19/2026-12-19-salmon-run-webgpu-en|Salmon Run: Nine Textures, a Playable River and a $193 Estimate]]
+
 ## 可灵：扩散强化学习与视频后训练
 
 - [[2026-12-19/2026-12-19-kling-diffusion-rl|可灵团队的扩散强化学习实验：只训练第 1 步，为什么第 2 到 8 步也变好了？]]
