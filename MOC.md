@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 可灵：扩散强化学习与视频后训练
+
+- [[2026-12-19/2026-12-19-kling-diffusion-rl|可灵团队的扩散强化学习实验：只训练第 1 步，为什么第 2 到 8 步也变好了？]]
+- [[2026-12-19/2026-12-19-kling-diffusion-rl-en|Kling’s Diffusion RL Experiments: Why Training Step 1 Helped Steps 2 Through 8]]
+
 ## AI 数学：BSD 秩猜想与形式化证明
 
 - [[2026-12-19/2026-12-19-openai-bsd-rank|OpenAI 的 896 页 BSD 预印本：为什么「弱猜想」就是千禧年问题？]]

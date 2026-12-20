@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [可灵团队的扩散强化学习实验：只训练第 1 步，为什么第 2 到 8 步也变好了？](2026-12-19/2026-12-19-kling-diffusion-rl.md) | 可灵 / 扩散强化学习 / LoRA / 音视频训练成本 |
+| [Kling’s Diffusion RL Experiments: Why Training Step 1 Helped Steps 2 Through 8](2026-12-19/2026-12-19-kling-diffusion-rl-en.md) | Kling / diffusion RL / LoRA / audio and video training costs |
 | [OpenAI 的 896 页 BSD 预印本：为什么「弱猜想」就是千禧年问题？](2026-12-19/2026-12-19-openai-bsd-rank.md) | OpenAI / BSD 秩猜想 / 千禧年问题 / Lean 验证 |
 | [OpenAI’s 896-Page BSD Preprint: Why the “Weak” Conjecture Is the Millennium Problem](2026-12-19/2026-12-19-openai-bsd-rank-en.md) | OpenAI / BSD rank conjecture / Millennium Prize / Lean verification |
 
