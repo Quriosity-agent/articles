@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 数学：BSD 秩猜想与形式化证明
+
+- [[2026-12-19/2026-12-19-openai-bsd-rank|OpenAI 的 896 页 BSD 预印本：为什么「弱猜想」就是千禧年问题？]]
+- [[2026-12-19/2026-12-19-openai-bsd-rank-en|OpenAI’s 896-Page BSD Preprint: Why the “Weak” Conjecture Is the Millennium Problem]]
+
 ## Humanoit：角色动画与足底接触
 
 - [[2026-12-18/2026-12-18-humanoit-feet|Humanoit 1.1：脚跟落地那一刻，动画为什么容易穿帮？]]

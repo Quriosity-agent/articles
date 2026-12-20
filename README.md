@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-19
+
+| 文章 | 主题 |
+|------|------|
+| [OpenAI 的 896 页 BSD 预印本：为什么「弱猜想」就是千禧年问题？](2026-12-19/2026-12-19-openai-bsd-rank.md) | OpenAI / BSD 秩猜想 / 千禧年问题 / Lean 验证 |
+| [OpenAI’s 896-Page BSD Preprint: Why the “Weak” Conjecture Is the Millennium Problem](2026-12-19/2026-12-19-openai-bsd-rank-en.md) | OpenAI / BSD rank conjecture / Millennium Prize / Lean verification |
+
 ## 📅 2026-12-18
 
 | 文章 | 主题 |
