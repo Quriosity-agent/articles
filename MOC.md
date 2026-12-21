@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 软件奇点：当开发速度超过产品决策
+
+- [[2026-12-21/2026-12-21-boris-cherny-software-singularity|Boris Cherny 说的「软件奇点」：当写完程序比决定做什么还快]]
+- [[2026-12-21/2026-12-21-boris-cherny-software-singularity-en|Boris Cherny’s Software Singularity: When Building Is Faster Than Deciding]]
+
 ## OpenAI Voyager：GPT-Ada 与游戏原型制作
 
 - [[2026-12-21/2026-12-21-openai-voyager-gpt-ada|OpenAI Voyager 与 GPT-Ada：一小时跑通一个游戏任务，两周做出的又是什么？]]

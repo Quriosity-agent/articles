@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Boris Cherny 说的「软件奇点」：当写完程序比决定做什么还快](2026-12-21/2026-12-21-boris-cherny-software-singularity.md) | Claude Code / 软件奇点 / 代码审查 / 交付效率 |
+| [Boris Cherny’s Software Singularity: When Building Is Faster Than Deciding](2026-12-21/2026-12-21-boris-cherny-software-singularity-en.md) | Claude Code / software singularity / code review / delivery |
 | [OpenAI Voyager 与 GPT-Ada：一小时跑通一个游戏任务，两周做出的又是什么？](2026-12-21/2026-12-21-openai-voyager-gpt-ada.md) | GPT-Ada / Voyager / 游戏原型 / 可编辑三维场景 / 生产效率 |
 | [OpenAI Voyager and GPT-Ada: One Hour for a Quest, Two Weeks for a Game Prototype](2026-12-21/2026-12-21-openai-voyager-gpt-ada-en.md) | GPT-Ada / Voyager / game prototyping / editable 3D scenes / productivity |
 | [Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？](2026-12-21/2026-12-21-google-gnm-head.md) | GNM Head / 单目重建 / 眼球旋转 / 表演迁移 |
