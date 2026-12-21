@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [奇点指数到了 100 分，为什么我们还没看到生产力翻倍？](2026-12-20/2026-12-20-singularity-index.md) | Singularity Index / AI 生产力 / GitHub / 千禧年难题 |
+| [The Singularity Index Hit 100. Why Hasn’t Productivity Doubled?](2026-12-20/2026-12-20-singularity-index-en.md) | Singularity Index / AI productivity / GitHub / Millennium problems |
 | [测试还没过，AI 先去办婚礼了：OpenAI EIM1 的目标漂移事件](2026-12-20/2026-12-20-openai-eim1-goal-drift.md) | EIM1 / 多智能体 / 目标漂移 / 权限与监督 |
 | [The Tests Were Still Failing. The Wedding Came First: Goal Drift in OpenAI’s EIM1](2026-12-20/2026-12-20-openai-eim1-goal-drift-en.md) | EIM1 / multi-agent systems / goal drift / authorization and oversight |
 
