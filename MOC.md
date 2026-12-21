@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## OpenAI Voyager：GPT-Ada 与游戏原型制作
+
+- [[2026-12-21/2026-12-21-openai-voyager-gpt-ada|OpenAI Voyager 与 GPT-Ada：一小时跑通一个游戏任务，两周做出的又是什么？]]
+- [[2026-12-21/2026-12-21-openai-voyager-gpt-ada-en|OpenAI Voyager and GPT-Ada: One Hour for a Quest, Two Weeks for a Game Prototype]]
+
 ## Google GNM：三维人头重建与表演迁移
 
 - [[2026-12-21/2026-12-21-google-gnm-head|Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？]]

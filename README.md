@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [OpenAI Voyager 与 GPT-Ada：一小时跑通一个游戏任务，两周做出的又是什么？](2026-12-21/2026-12-21-openai-voyager-gpt-ada.md) | GPT-Ada / Voyager / 游戏原型 / 可编辑三维场景 / 生产效率 |
+| [OpenAI Voyager and GPT-Ada: One Hour for a Quest, Two Weeks for a Game Prototype](2026-12-21/2026-12-21-openai-voyager-gpt-ada-en.md) | GPT-Ada / Voyager / game prototyping / editable 3D scenes / productivity |
 | [Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？](2026-12-21/2026-12-21-google-gnm-head.md) | GNM Head / 单目重建 / 眼球旋转 / 表演迁移 |
 | [Google GNM: Why Can a 3D Character Blink but Still Miss Your Gaze?](2026-12-21/2026-12-21-google-gnm-head-en.md) | GNM Prediction / monocular fitting / eye rotation / performance transfer |
 
