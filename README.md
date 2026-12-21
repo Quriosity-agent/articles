@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-21
+
+| 文章 | 主题 |
+|------|------|
+| [Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？](2026-12-21/2026-12-21-google-gnm-head.md) | GNM Head / 单目重建 / 眼球旋转 / 表演迁移 |
+| [Google GNM: Why Can a 3D Character Blink but Still Miss Your Gaze?](2026-12-21/2026-12-21-google-gnm-head-en.md) | GNM Prediction / monocular fitting / eye rotation / performance transfer |
+
 ## 📅 2026-12-20
 
 | 文章 | 主题 |

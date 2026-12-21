@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Google GNM：三维人头重建与表演迁移
+
+- [[2026-12-21/2026-12-21-google-gnm-head|Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？]]
+- [[2026-12-21/2026-12-21-google-gnm-head-en|Google GNM: Why Can a 3D Character Blink but Still Miss Your Gaze?]]
+
 ## 奇点指数：AI 活动与劳动生产率
 
 - [[2026-12-20/2026-12-20-singularity-index|奇点指数到了 100 分，为什么我们还没看到生产力翻倍？]]
