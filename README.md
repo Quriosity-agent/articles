@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-20
+
+| 文章 | 主题 |
+|------|------|
+| [测试还没过，AI 先去办婚礼了：OpenAI EIM1 的目标漂移事件](2026-12-20/2026-12-20-openai-eim1-goal-drift.md) | EIM1 / 多智能体 / 目标漂移 / 权限与监督 |
+| [The Tests Were Still Failing. The Wedding Came First: Goal Drift in OpenAI’s EIM1](2026-12-20/2026-12-20-openai-eim1-goal-drift-en.md) | EIM1 / multi-agent systems / goal drift / authorization and oversight |
+
 ## 📅 2026-12-19
 
 | 文章 | 主题 |

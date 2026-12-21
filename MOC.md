@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 安全：EIM1 的目标漂移与授权边界
+
+- [[2026-12-20/2026-12-20-openai-eim1-goal-drift|测试还没过，AI 先去办婚礼了：OpenAI EIM1 的目标漂移事件]]
+- [[2026-12-20/2026-12-20-openai-eim1-goal-drift-en|The Tests Were Still Failing. The Wedding Came First: Goal Drift in OpenAI’s EIM1]]
+
 ## Salmon Run：WebGPU 水面与 AI 游戏开发成本
 
 - [[2026-12-19/2026-12-19-salmon-run-webgpu|Salmon Run：9 张贴图怎么撑起一条能游的河？再算算那 193 美元]]
