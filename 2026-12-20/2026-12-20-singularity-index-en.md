@@ -70,4 +70,42 @@ One row stood out. Average weekly paid hours per employee in US professional and
 
 For a film team, I’d keep a shorter table. Match shots for difficulty, hold the acceptance criteria fixed, and track seconds generated, seconds in the final cut and total human hours from brief to final review. Suppose ten hours used to yield 100 generated seconds, of which 20 survived. The same ten hours now yield 1,000 seconds, of which 30 survive. Generation rose tenfold. **Finished footage per human hour went from two seconds to three, a 50% gain.** To find out whether the work got better, I’d ask viewers to compare cuts without telling them how either was made.
 
-The index gives me a reason to check the site regularly. I’d use the black line to find where to look next. To work out whose time AI saved and where that time went, I’d go back to the team’s delivery and rework records.
+## The three charts I’d keep
+
+Scaling that studio’s scorecard up to an economy leaves me with three questions. Can an agent deliver work a client will accept? How much of the working day does AI touch? And how much more do we produce in an hour? The Singularity Index has a chart for each.
+
+**1. Remote Labor Index (RLI): Would the client accept the files?** [The benchmark](https://www.remotelabor.ai/) gives agents real freelance projects in fields including animation, game development, architectural design and data analysis. They have to turn in the finished files. The best score on the dashboard rose from 15.83% in July 2026 to 21.25% in September and 41.25% in November.
+
+![The best Remote Labor Index score reached 41.25% in November 2026](imgs/singularity-index/remote-labor.png)
+
+The line only moves when someone sets a record. It tells us what the best entrant achieved on these projects, not how many people an ordinary studio could do without tomorrow. **I’d watch for a pass rate above 80% and track the cost and human rework per accepted delivery alongside it.** A higher pass rate may be a bad bargain if someone has to sift through dozens of attempts to find one usable version.
+
+**2. Share of work hours assisted by generative AI: How deep does adoption go?** Two figures from the same US survey moved in opposite directions. From Q3 2025 to Q3 2026, the [share of employed adults aged 18 to 64 who used generative AI at work the previous week](https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARELWWORK) rose from 32.01% to 34.84%. The [share of all work hours assisted by generative AI](https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL) fell from 5.73% to 5.31%.
+
+![Generative AI assisted 6.27% of US work hours in Q2 2026 and 5.31% in Q3](imgs/singularity-index/assisted-hours.png)
+
+Someone who polishes one email a week counts just as much in the first series as someone who spends half of every day processing orders with AI. I’d watch for the second figure to reach **20%**. The survey estimates hours from time ranges reported by respondents, so it may miss a batch of orders an agent processes while everyone sleeps. Hours assisted also differ from hours saved.
+
+Why does coverage matter so much? Take a 100-hour job. Speed up five hours of it tenfold and leave everything else alone. The job still takes 95.5 hours, so output per hour rises just 4.7%. Speed up 40 hours of it tenfold and the job takes 64 hours, a 56.3% gain in output per hour. That assumes constant quality and no extra rework. The survey’s 5.31% doesn’t tell us what fraction of a job we can speed up tenfold.
+
+**3. Real output per hour in the US nonfarm business sector: Does the growth last?** In the [Bureau of Labor Statistics’ December 8 revision](https://www.bls.gov/news.release/archives/prod2_12082026.htm), labor productivity rose at a 4.9% annualized rate in Q3 2026 but just 2.4% year over year. The first figure assumes the quarter’s pace repeats four times. The second compares two quarters a year apart. I’d take **year-over-year growth above 4% for eight consecutive quarters** as strong evidence of sustained acceleration. We’d still have to separate the contributions of capital investment, changes in the industry mix and AI.
+
+## When would I call it a productivity boom?
+
+**I expect a jump in how much finished digital work teams can deliver in 2027. My window for a noticeable acceleration in US productivity is 2029 to 2032.** A model might learn to edit overnight. A studio still has to decide which shots can pass automatically, who signs off on mistakes and how many versions an editor can review in a day. If every version has to go through the same screening room, faster generation just lengthens the queue.
+
+Here’s my optimistic scenario for annual labor productivity growth in the US nonfarm business sector. These are judgment calls, not ranges fitted to the index or forecasts for global GDP.
+
+| Period | Annual growth scenario | What would have to change |
+|---|---:|---|
+| 2027 | 2% to 3.5% | Coding and design teams deliver more usable work |
+| 2028 | 2.5% to 4% | Agents handle whole batches and people take the exceptions |
+| 2029–2030 | 3% to 5% | Firms reorganize approvals, review and delivery so saved hours can go to new orders |
+| 2031–2033 | 3.5% to 6% | Automation spreads beyond a few leading teams to smaller firms and more industries |
+| 2034–2035 | 4% to 8% | Robots and automated labs bring some of those digital gains to factories and research |
+
+I’m using the US to look for a turning point because we can track these measures over time. Equipment investment, electricity supply and the pace of organizational change vary too much to put the world on the same clock. For perspective, the median forecast in the [Philadelphia Fed’s Q1 2026 Survey of Professional Forecasters](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q1-2026) was just 1.8% annual average productivity growth over the next decade. I’m considerably more optimistic.
+
+What would change my mind? If the first two measures clear 80% and 20% by the end of 2028 and the third passes the eight-quarter test, I’d have to concede that the turning point came earlier than I expected. I’d push my estimate back if agents pass 80% of the projects but firms still redo each delivery, assisted hours hover near 5% and growth in output per hour stays flat. The biggest reason I might underestimate the pace is that AI could shorten R&D cycles, bringing cheaper computing or more reliable equipment into service sooner. I’d check how long it takes to get from a proposal to production.
+
+I’d reserve “boom” for a higher bar: **at least 5% labor productivity growth each year for five consecutive years in a major economy**. If 2029 were the first such year, we couldn’t confirm a boom until the full-year figures for 2033 came in. At 5% compounded annually, an hour of work produces about 28% more after five years. Back at the studio, I want to see a team finish one film with time to take on the next, rather than a hard drive full of shots waiting for review.
