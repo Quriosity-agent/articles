@@ -43,7 +43,7 @@ Here are selected points from the five curves. Each pair uses nearby speeds with
 | NVIDIA public implementation, Vera Rubin NVL72 | 386.3 | 16.10 |
 | GPT-Ada tuning, GB300 NVL72 | 390.7 | 31.10 |
 
-The first pair is the revealing one. Using unrounded values, 89,600,000 ÷ 33,667,200 ≈ 2.66. Both implementations got GPT-Ada’s attention and GB300 still leads near this speed. The test platforms were a 72-GPU GB300 NVL72 rack and an 8-GPU MI355X server. The ratio describes deployment economics, not the relative speed of individual chips.
+The first pair is the revealing one. Using unrounded values, 89,600,000 ÷ 33,667,200 ≈ 2.66. Invert the ratio: at these two nearby points, the estimated ownership cost of generating the same number of tokens on GB300 is about **37.6%** of the cost on MI355X. Users see words appear at almost exactly the same speed. The difference is what the provider pays to deliver them.
 
 In the next two pairs the lead changes hands. Near 270 tokens per second, the public Rubin implementation offers more output per dollar. Near 390, the tuned GB300 delivers about 1.93 times as much. OpenAI puts the GB300 advantage above 300 tokens per second per user. The nearby samples illustrate the reversal without identifying the exact crossing point.
 
@@ -63,7 +63,40 @@ Those are examples of [common GPU optimization techniques](https://docs.nvidia.c
 
 The same story mentions a 5× improvement. That figure concerns a 64-bit out-of-order RISC-V CPU core designed by GPT-Ada. For designs that passed, the team multiplied simulated instructions per cycle by estimated clock speed and compared average throughput with a reference core. Linux booted in simulation too. This is evidence about designing hardware, not another discount on today’s GPUs.
 
-## Which cost should NVIDIA worry about?
+## If AI can write kernels, what’s left of the CUDA moat?
+
+Imagine moving an inference service to AMD. On Monday, an agent ports the slowest kernel and even gets it to run faster in isolation. On Tuesday, a handful of unusually long requests arrive. Suddenly other users wait a long time for their first token. Which GPU is running out of memory? Which requests got batched together? Is the rest of the system waiting for one slow device?
+
+Much of CUDA’s accumulated advantage shows up on Tuesday. Engineers can call [cuBLAS](https://docs.nvidia.com/cuda/cublas/) for matrix operations and [NCCL](https://developer.nvidia.com/nccl) to exchange and combine data across GPUs. Teams also have tests that reproduce past failures, known combinations of driver and framework versions, and practiced ways to roll back a bad release. AMD has its own [RCCL communication library](https://rocm.docs.amd.com/projects/rccl/en/latest/). What takes time on a new platform is establishing that the pieces work together under different loads and will keep working after the next upgrade.
+
+**AI makes it cheaper to rewrite code. It also gives a team with mature tools more chances to improve its existing stack.** Using the same model on both platforms doesn’t imply equal starting points, equal tuning budgets or that either system reached its hardware limits.
+
+## How can the same AI leave a 2.66× gap?
+
+Break tokens per dollar into **total system tokens per second divided by ownership cost per second**, averaged over the same period. Even if individual users see around 203 tokens per second, the two deployments can serve different numbers of people at once, require different amounts of equipment and assign different costs to that equipment.
+
+Consider a mixture-of-experts model spread across GPUs. A layer sends inputs to different experts and gathers the results. If a few experts receive most of the traffic, or some data has to travel further, the GPUs that finish early may have to wait. An agent can change where experts sit, reduce data movement or overlap transfers with other computation. Work that must wait for data to arrive still depends on the physical links.
+
+It helps to separate the CUDA software stack from the interconnect. [GB300 NVL72](https://www.nvidia.com/en-us/data-center/gb300-nvl72/) uses NVLink and NVSwitch to connect 72 GPUs in a single high-speed domain. The [MI355X platform](https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x/platform.html) in this comparison has 8 GPUs per server with Infinity Fabric inside the node. Servers can also be networked together. For a workload that exchanges a lot of data across devices, the reach of the fast links affects how the scheduler can place work. If the workload already runs efficiently within one server, a larger rack may buy little.
+
+Here’s a **hypothetical example**. Two systems process the same batch. Count only communication delays that can’t overlap with computation.
+
+| Time per batch | System A | System B |
+|---|---:|---:|
+| Original compute time | 100 ms | 100 ms |
+| Unavoidable communication wait | 10 ms | 50 ms |
+| Total before tuning | 110 ms | 150 ms |
+| Total after a 10× compute speedup with unchanged waits | 20 ms | 60 ms |
+
+Both systems get faster, yet A’s speed advantage grows from about 1.36× to 3×. B used to spend a third of its time waiting for data. Now it spends five-sixths. That’s where I’d look for the next improvement.
+
+**The example shows how a timing gap can widen. It doesn’t explain the observed 2.66× cost ratio.** Isolating the interconnect’s contribution would require concurrency figures, memory bandwidth utilization, communication traces, tuning budgets and cost assumptions for both systems. The published curves can’t tell us that NVLink alone is worth 2.66× or that CUDA accounts for the entire difference.
+
+## Where does the advantage move over the next three to five years?
+
+My bet is that NVIDIA’s advantage will depend less on how many people know CUDA and more on how efficiently the whole installation runs over time. As porting and tuning get cheaper, buyers can pay closer attention to whether HBM feeds the processors fast enough, whether the links keep up, how much work the rack sustains within its power and cooling limits, and how many requests suffer when one device fails. Software still ties those pieces together. More of its value may lie in scheduling and operating the whole system.
+
+That forecast has limits. If future models run efficiently on smaller nodes and exchange far less data, or rivals deliver equally reliable links at lower total cost, large racks will have a harder time commanding the same premium.
 
 I think the first cost likely to fall is **what a customer spends to give a second supplier a serious trial**. Even with a great quote on hardware, a small team might never have found the engineering time to retune its model. If agents can get that work done before procurement closes, the challenger can walk into negotiations with results on the buyer’s own workload.
 
