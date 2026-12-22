@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 马累：GPT-Ada 与虚幻引擎的程序化城市
+
+- [[2026-12-22/2026-12-22-gpt-ada-unreal-male|24.36 MB 怎么装下马累的 11,198 栋楼？GPT-Ada 与虚幻引擎分了什么工]]
+- [[2026-12-22/2026-12-22-gpt-ada-unreal-male-en|How 11,198 Buildings Fit in 24.36 MB: What GPT-Ada and Unreal Engine Each Did in Malé]]
+
 ## DeFormer：音乐分轨与影视配乐混音
 
 - [[2026-12-21/2026-12-21-deformer-music-stems|Meta DeFormer 能把一首歌拆成 12 轨，离拿回录音棚原轨还有多远？]]

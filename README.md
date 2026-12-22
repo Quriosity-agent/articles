@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [24.36 MB 怎么装下马累的 11,198 栋楼？GPT-Ada 与虚幻引擎分了什么工](2026-12-22/2026-12-22-gpt-ada-unreal-male.md) | 马累 / UE 5.9 / 程序化生成 / 实例化 |
+| [How 11,198 Buildings Fit in 24.36 MB: What GPT-Ada and Unreal Engine Each Did in Malé](2026-12-22/2026-12-22-gpt-ada-unreal-male-en.md) | Malé / UE 5.9 / procedural generation / instancing |
 | [GPT-Ada 真帮 Kimi 省了 7,200 万美元吗？拆开看英伟达的软件护城河](2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost.md) | Kimi K3.1-Pro / GPU 内核 / AgentX / 每美元吞吐量 |
 | [Did GPT-Ada Really Save Kimi $72 Million? A Closer Look at NVIDIA’s Software Moat](2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost-en.md) | Kimi K3.1-Pro / GPU kernels / AgentX / tokens per dollar |
 
