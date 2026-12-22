@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## DeFormer：音乐分轨与影视配乐混音
+
+- [[2026-12-21/2026-12-21-deformer-music-stems|Meta DeFormer 能把一首歌拆成 12 轨，离拿回录音棚原轨还有多远？]]
+- [[2026-12-21/2026-12-21-deformer-music-stems-en|DeFormer Splits a Song Into 12 Stems. How Close Are They to the Studio Tracks?]]
+
 ## GPT-Ada：Kimi 推理成本与 GPU 软件竞争
 
 - [[2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost|GPT-Ada 真帮 Kimi 省了 7,200 万美元吗？拆开看英伟达的软件护城河]]

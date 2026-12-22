@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Meta DeFormer 能把一首歌拆成 12 轨，离拿回录音棚原轨还有多远？](2026-12-21/2026-12-21-deformer-music-stems.md) | DeFormer / 音乐分轨 / MoisesDB / 配乐混音 |
+| [DeFormer Splits a Song Into 12 Stems. How Close Are They to the Studio Tracks?](2026-12-21/2026-12-21-deformer-music-stems-en.md) | DeFormer / music source separation / MoisesDB / mixing for dialogue |
 | [5 秒视频只要 0.10 美元：TBC 把 H3 从 50 步压到 4 步，画面为什么还能动？](2026-12-21/2026-12-21-tbc-oscillatory-video.md) | MiniMax H3 / Wan 2.2 / 四步蒸馏 / LoRA / 视频成本 |
 | [Five Seconds for a Dime: How TBC Keeps H3 Moving in Four Steps Instead of 50](2026-12-21/2026-12-21-tbc-oscillatory-video-en.md) | MiniMax H3 / Wan 2.2 / four-step distillation / LoRA / cost per shot |
 | [Boris Cherny 说的「软件奇点」：当写完程序比决定做什么还快](2026-12-21/2026-12-21-boris-cherny-software-singularity.md) | Claude Code / 软件奇点 / 代码审查 / 交付效率 |
