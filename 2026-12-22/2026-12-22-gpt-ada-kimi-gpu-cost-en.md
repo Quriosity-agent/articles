@@ -92,7 +92,52 @@ Both systems get faster, yet A’s speed advantage grows from about 1.36× to 3�
 
 **The example shows how a timing gap can widen. It doesn’t explain the observed 2.66× cost ratio.** Isolating the interconnect’s contribution would require concurrency figures, memory bandwidth utilization, communication traces, tuning budgets and cost assumptions for both systems. The published curves can’t tell us that NVLink alone is worth 2.66× or that CUDA accounts for the entire difference.
 
-## Where does the advantage move over the next three to five years?
+## Does the 2.66× gap survive MI455X and Vera Rubin?
+
+The two systems behind that 2.66× figure were a 72-GPU rack and an 8-GPU server. In the next procurement round, both vendors can offer a high-speed fabric connecting 72 GPUs. **I wouldn’t carry the old multiplier into a quote for the new generation.**
+
+| Published specification | AMD Helios with MI455X | NVIDIA Vera Rubin NVL72 |
+|---|---:|---:|
+| GPUs on the rack’s high-speed fabric | 72 | 72 |
+| HBM4 per GPU | 432 GB | 288 GB |
+| Peak memory bandwidth per GPU | 23.3 TB/s | 19.2 TB/s |
+| HBM4 per rack, calculated across 72 GPUs | About 31.1 TB | About 20.7 TB |
+| Scale-up interconnect | UALink over Ethernet (UALoE) | Sixth-generation NVLink |
+| Peak aggregate scale-up bandwidth | 260 TB/s | 216 TB/s |
+
+Sources: [MI455X specifications](https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html), [AMD Helios](https://www.amd.com/en/products/rackscale-solutions/helios.html) and [NVIDIA Vera Rubin NVL72](https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/). The AMD column uses the 432 GB MI455X. Helios also supports MI450X, which doesn’t have that capacity.
+
+The extra 144 GB per GPU is what catches my eye. Suppose one inference replica needs 300 GB including weights, cache and runtime overhead. It fits on one MI455X. On a single Rubin GPU, the team would need to reduce the footprint, offload some data or split the replica across devices. Avoiding that split could eliminate some communication. But if the replica fits on either GPU, or neither can meet the latency target alone, 50% more memory doesn’t translate directly into 50% more throughput. Peak fabric bandwidth tells us just as little about how long the slowest GPU waits under congestion.
+
+Two published results might look like pieces of a head-to-head test. They answer different questions:
+
+- [AMD’s own test](https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/) put MI455X at 21,333 tokens per second per GPU on DeepSeek-R1 in an MLPerf Inference Offline configuration. AMD reported up to 30% more throughput than Rubin’s published MLPerf v6.1 result. Offline throughput doesn’t measure tokens per dollar for an interactive service.
+- [The vLLM team’s Kimi K3.1 Pro test](https://vllm-project.github.io/2026/12/10/kimi-k31-pro-vera-rubin.html) reported up to 8.08× the per-GPU throughput on Rubin versus GB300 at 238 tokens per second per user. Both ran Dynamo and vLLM. The comparison was between NVIDIA generations, with no MI455X in the test.
+
+[When OpenAI announced Voyager](https://openai.com/index/voyager/), it said it was training its next models to write kernels for both new platforms. At the time of writing, I couldn’t find a public comparison with equivalent AI tuning, the same Kimi traffic and a common cost model.
+
+## How close could the two get with AI tuning?
+
+Start with the break-even price. Hold the model, output quality, time to first token and streaming speed fixed. Set Rubin’s throughput meeting those targets and its total cost of ownership over the same period to 100 each. If Helios delivers 90 at a cost of 90, the two tie on output per dollar. At a cost of 75, **90 ÷ 75 = 1.20. Helios trails by 10% on throughput but leads by 20% on value.** At equal cost, it still trails by 10%. These are illustrative prices, not reported discounts.
+
+Here are my scenarios for the next three to five years, assuming continued AI optimization on both sides and competitive AMD deployment costs. Each row sets NVIDIA’s useful output per dollar for that workload to 100. For inference I count output that meets the service targets. For training I count progress toward the same quality target. The ranges are my judgments, not measurements or statistical confidence intervals. Averaging them won’t give you a market share forecast.
+
+| Workload | AMD value per dollar (NVIDIA = 100) | What could move the result |
+|---|---:|---|
+| General LLM inference | 90–120 | Batching, equipment prices and utilization |
+| Very long contexts | 100–135 | Whether the KV cache stays in GPU memory during generation |
+| Large mixture-of-experts inference | 80–120 | Expert load balance and congestion between GPUs |
+| Ultra-low-latency inference | 75–110 | Small-batch efficiency and tail latency at peak demand |
+| Large distributed training runs | 65–95 | Gradient synchronization, cross-rack traffic and utilization |
+| Frontier training at the largest scales | 55–90 | Failures on long runs, checkpointing and recovery costs |
+
+General inference is where I’d bet on a close contest, anywhere from AMD trailing by about 10% to leading by about 20%. I have much less confidence in the numbers at the largest training scales.
+
+## Will training and inference markets diverge over the next three to five years?
+
+**Inference is likely to split by workload.** A provider can send a small share of long-context requests to AMD, keep latency-sensitive traffic on NVIDIA and adjust the mix once the bills come in. At sufficient volume, businesses with stable models and predictable traffic can also consider custom chips. Buyers gain bargaining power even if no supplier wins every workload.
+
+**I expect frontier training to stay concentrated on a few established platforms, with NVIDIA retaining an advantage.** An inference service can send the next independent request to another machine. In synchronous training, many devices may have to wait for the slowest participant to finish a step. A fast fabric inside a 72-GPU rack doesn’t guarantee weeks of steady progress across many racks. I’d raise my estimates in the last two rows if AMD repeatedly reached the same training target at lower cost, including interruptions and recovery.
 
 My bet is that NVIDIA’s advantage will depend less on how many people know CUDA and more on how efficiently the whole installation runs over time. As porting and tuning get cheaper, buyers can pay closer attention to whether HBM feeds the processors fast enough, whether the links keep up, how much work the rack sustains within its power and cooling limits, and how many requests suffer when one device fails. Software still ties those pieces together. More of its value may lie in scheduling and operating the whole system.
 
