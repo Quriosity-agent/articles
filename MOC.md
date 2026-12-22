@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## TBC：视频少步蒸馏与振荡适配器
+
+- [[2026-12-21/2026-12-21-tbc-oscillatory-video|5 秒视频只要 0.10 美元：TBC 把 H3 从 50 步压到 4 步，画面为什么还能动？]]
+- [[2026-12-21/2026-12-21-tbc-oscillatory-video-en|Five Seconds for a Dime: How TBC Keeps H3 Moving in Four Steps Instead of 50]]
+
 ## 软件奇点：当开发速度超过产品决策
 
 - [[2026-12-21/2026-12-21-boris-cherny-software-singularity|Boris Cherny 说的「软件奇点」：当写完程序比决定做什么还快]]
