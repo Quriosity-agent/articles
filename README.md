@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-22
+
+| 文章 | 主题 |
+|------|------|
+| [GPT-Ada 真帮 Kimi 省了 7,200 万美元吗？拆开看英伟达的软件护城河](2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost.md) | Kimi K3.1-Pro / GPU 内核 / AgentX / 每美元吞吐量 |
+| [Did GPT-Ada Really Save Kimi $72 Million? A Closer Look at NVIDIA’s Software Moat](2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost-en.md) | Kimi K3.1-Pro / GPU kernels / AgentX / tokens per dollar |
+
 ## 📅 2026-12-21
 
 | 文章 | 主题 |

@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## GPT-Ada：Kimi 推理成本与 GPU 软件竞争
+
+- [[2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost|GPT-Ada 真帮 Kimi 省了 7,200 万美元吗？拆开看英伟达的软件护城河]]
+- [[2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost-en|Did GPT-Ada Really Save Kimi $72 Million? A Closer Look at NVIDIA’s Software Moat]]
+
 ## TBC：视频少步蒸馏与振荡适配器
 
 - [[2026-12-21/2026-12-21-tbc-oscillatory-video|5 秒视频只要 0.10 美元：TBC 把 H3 从 50 步压到 4 步，画面为什么还能动？]]
