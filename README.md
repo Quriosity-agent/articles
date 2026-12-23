@@ -23,6 +23,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [20 个 AI 用 Blender 拍了 60 秒：回头看时，后门为什么还在原位？](2026-12-22/2026-12-22-backyard-pov.md) | Blender / 多智能体 / 视觉适应 / 制作成本 |
+| [Backyard POV: How 20 AI Agents Kept One Blender Scene Consistent for 60 Seconds](2026-12-22/2026-12-22-backyard-pov-en.md) | Blender / agent teams / eye adaptation / production cost |
 | [模型不打草稿，API 就赚不到钱了？重算拾象 AI 纪要里的三笔账](2026-12-22/2026-12-22-shixiang-ai-token-economics.md) | Token 计费 / 推理成本 / 企业采购 / 2027 预测 |
 | [If AI Stops Showing Its Work, Who Pays? Three Calculations Behind the Shixiang Notes](2026-12-22/2026-12-22-shixiang-ai-token-economics-en.md) | Token pricing / inference economics / enterprise AI / 2027 forecasts |
 | [Jarvis 把 AI 做进了 99 美元的手机壳：发完两条消息，算协调好了吗？](2026-12-22/2026-12-22-jarvis-iphone-case.md) | AI 手机壳 / 群聊协调 / 视频剪辑 |

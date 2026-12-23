@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Backyard POV：多智能体制作第一人称长镜头
+
+- [[2026-12-22/2026-12-22-backyard-pov|20 个 AI 用 Blender 拍了 60 秒：回头看时，后门为什么还在原位？]]
+- [[2026-12-22/2026-12-22-backyard-pov-en|Backyard POV: How 20 AI Agents Kept One Blender Scene Consistent for 60 Seconds]]
+
 ## INTACT-Zero：仿真迁移与实机纠偏
 
 - [[2026-12-23/2026-12-23-intact-zero|INTACT-Zero：把蓝色 J 推开后，1800 万参数的模型能让机械臂抓回来吗？]]
