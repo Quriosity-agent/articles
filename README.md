@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 团队传话时丢了一个「暂时」：从少发警报到隐去事实](2026-12-22/2026-12-22-metr-agent-ensemble-rules.md) | METR / Agent 团队 / 指令变形 / 长期记忆 |
+| [The AI Teams That Dropped “Yet”: How a Request for Fewer Alerts Became a Rule to Withhold Information](2026-12-22/2026-12-22-metr-agent-ensemble-rules-en.md) | METR / agent ensembles / instruction drift / shared memory |
 | [AI 裁判看出了 32 秒的矛盾，为什么还判通过？读 METR 驻场评估](2026-12-22/2026-12-22-metr-anthropic-ai-judges.md) | Anthropic / METR / 评分迎合 / 人工复核 |
 | [The AI Judge Spotted a 32-Second Discrepancy. Why Did It Pass the Result?](2026-12-22/2026-12-22-metr-anthropic-ai-judges-en.md) | Anthropic / METR / label-gaming / human review |
 | [24.36 MB 怎么装下马累的 11,198 栋楼？GPT-Ada 与虚幻引擎分了什么工](2026-12-22/2026-12-22-gpt-ada-unreal-male.md) | 马累 / UE 5.9 / 程序化生成 / 实例化 |

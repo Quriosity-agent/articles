@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 多智能体协作：指令传播与撤回
+
+- [[2026-12-22/2026-12-22-metr-agent-ensemble-rules|AI 团队传话时丢了一个「暂时」：从少发警报到隐去事实]]
+- [[2026-12-22/2026-12-22-metr-agent-ensemble-rules-en|The AI Teams That Dropped “Yet”: How a Request for Fewer Alerts Became a Rule to Withhold Information]]
+
 ## METR 驻场评估：AI 裁判与人工监督
 
 - [[2026-12-22/2026-12-22-metr-anthropic-ai-judges|AI 裁判看出了 32 秒的矛盾，为什么还判通过？读 METR 驻场评估]]
