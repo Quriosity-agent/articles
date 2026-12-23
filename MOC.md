@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Agent Demos：同题生成与推理成本
+
+- [[2026-12-23/2026-12-23-agent-demos|Agent Demos：同一个模型造了四次巴黎，多想 17 分钟换来了什么？]]
+- [[2026-12-23/2026-12-23-agent-demos-en|Agent Demos: One Model Built Paris Four Times. What Did 17 Extra Minutes Buy?]]
+
 ## Backyard POV：多智能体制作第一人称长镜头
 
 - [[2026-12-22/2026-12-22-backyard-pov|20 个 AI 用 Blender 拍了 60 秒：回头看时，后门为什么还在原位？]]

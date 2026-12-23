@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Agent Demos：同一个模型造了四次巴黎，多想 17 分钟换来了什么？](2026-12-23/2026-12-23-agent-demos.md) | 109 道题 / 136 次运行 / 推理强度 / GPU 排队 |
+| [Agent Demos: One Model Built Paris Four Times. What Did 17 Extra Minutes Buy?](2026-12-23/2026-12-23-agent-demos-en.md) | 109 prompts / 136 runs / reasoning effort / GPU queues |
 | [INTACT-Zero：把蓝色 J 推开后，1800 万参数的模型能让机械臂抓回来吗？](2026-12-23/2026-12-23-intact-zero.md) | 机器人 / 纯仿真训练 / 失败恢复 |
 | [INTACT-Zero: What Happens When You Push the Blue J Away from the Gripper?](2026-12-23/2026-12-23-intact-zero-en.md) | Sim-to-real / manipulation / recovery |
 | [Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分](2026-12-23/2026-12-23-metr-model-7-no-cot.md) | METR / 无思维链评测 / 评分溯源 |
