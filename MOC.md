@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 拾象 AI 纪要：推理成本与企业采购
+
+- [[2026-12-22/2026-12-22-shixiang-ai-token-economics|模型不打草稿，API 就赚不到钱了？重算拾象 AI 纪要里的三笔账]]
+- [[2026-12-22/2026-12-22-shixiang-ai-token-economics-en|If AI Stops Showing Its Work, Who Pays? Three Calculations Behind the Shixiang Notes]]
+
 ## Jarvis：手机智能体与跨应用操作
 
 - [[2026-12-22/2026-12-22-jarvis-iphone-case|Jarvis 把 AI 做进了 99 美元的手机壳：发完两条消息，算协调好了吗？]]

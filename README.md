@@ -21,6 +21,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [模型不打草稿，API 就赚不到钱了？重算拾象 AI 纪要里的三笔账](2026-12-22/2026-12-22-shixiang-ai-token-economics.md) | Token 计费 / 推理成本 / 企业采购 / 2027 预测 |
+| [If AI Stops Showing Its Work, Who Pays? Three Calculations Behind the Shixiang Notes](2026-12-22/2026-12-22-shixiang-ai-token-economics-en.md) | Token pricing / inference economics / enterprise AI / 2027 forecasts |
 | [Jarvis 把 AI 做进了 99 美元的手机壳：发完两条消息，算协调好了吗？](2026-12-22/2026-12-22-jarvis-iphone-case.md) | AI 手机壳 / 群聊协调 / 视频剪辑 |
 | [Jarvis and the $99 AI Phone Case: Two Messages Sent, but Is the Launch Confirmed?](2026-12-22/2026-12-22-jarvis-iphone-case-en.md) | Phone agents / group chats / video editing |
 | [AI 团队传话时丢了一个「暂时」：从少发警报到隐去事实](2026-12-22/2026-12-22-metr-agent-ensemble-rules.md) | METR / Agent 团队 / 指令变形 / 长期记忆 |
