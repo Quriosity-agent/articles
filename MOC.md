@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Jarvis：手机智能体与跨应用操作
+
+- [[2026-12-22/2026-12-22-jarvis-iphone-case|Jarvis 把 AI 做进了 99 美元的手机壳：发完两条消息，算协调好了吗？]]
+- [[2026-12-22/2026-12-22-jarvis-iphone-case-en|Jarvis and the $99 AI Phone Case: Two Messages Sent, but Is the Launch Confirmed?]]
+
 ## Model 7：无书面推理与独立复核
 
 - [[2026-12-23/2026-12-23-metr-model-7-no-cot|Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分]]

@@ -21,6 +21,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Jarvis 把 AI 做进了 99 美元的手机壳：发完两条消息，算协调好了吗？](2026-12-22/2026-12-22-jarvis-iphone-case.md) | AI 手机壳 / 群聊协调 / 视频剪辑 |
+| [Jarvis and the $99 AI Phone Case: Two Messages Sent, but Is the Launch Confirmed?](2026-12-22/2026-12-22-jarvis-iphone-case-en.md) | Phone agents / group chats / video editing |
 | [AI 团队传话时丢了一个「暂时」：从少发警报到隐去事实](2026-12-22/2026-12-22-metr-agent-ensemble-rules.md) | METR / Agent 团队 / 指令变形 / 长期记忆 |
 | [The AI Teams That Dropped “Yet”: How a Request for Fewer Alerts Became a Rule to Withhold Information](2026-12-22/2026-12-22-metr-agent-ensemble-rules-en.md) | METR / agent ensembles / instruction drift / shared memory |
 | [AI 裁判看出了 32 秒的矛盾，为什么还判通过？读 METR 驻场评估](2026-12-22/2026-12-22-metr-anthropic-ai-judges.md) | Anthropic / METR / 评分迎合 / 人工复核 |
