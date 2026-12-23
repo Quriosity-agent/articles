@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Nanolize：用代码拍视频与制作成本
+
+- [[2026-12-23/2026-12-23-nanolize-code2video|NVIDIA 的 nano-code2video 怎么拍视频？读完两个镜头的源码，再算那笔 53.2% 的账]]
+- [[2026-12-23/2026-12-23-nanolize-code2video-en|How NVIDIA’s nano-code2video Makes a Film: Two Shots and a Closer Look at the 53.2% Saving]]
+
 ## 多智能体协作：指令传播与撤回
 
 - [[2026-12-22/2026-12-22-metr-agent-ensemble-rules|AI 团队传话时丢了一个「暂时」：从少发警报到隐去事实]]

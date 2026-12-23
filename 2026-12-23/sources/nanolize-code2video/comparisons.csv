@@ -1,0 +1,24 @@
+"case_id","model","renderer","code_tokens_base","code_tokens_skill","session_tokens_base","session_tokens_skill","usd_base","usd_skill","estimate_base","estimate_skill","duration_base_s","duration_skill_s"
+"wandering-earth-elevator","GPT-6.3 Astra (xhigh)","Blender",52823,22440,21955009,4656954,12.2052,3.7444,0,0,45,45
+"alpine-river-flyover","GPT-6.3 Astra (xhigh)","OpenGL + GLSL",85700,9979,37660000,9820000,20.87,6.53,1,1,60,60
+"slow-light-in-a-rainy-alley","GPT-6.3 Astra (xhigh)","Three.js",31467,18301,7463052,2633958,5.8474,2.9298,0,0,45,45
+"neon-city","Claude Fable 5.2 (xhigh)","OpenGL + GLSL",65500,17000,14760000,14620000,28.24,23.87,0,0,67.2,66
+"samurai-storm","GPT-6.3 Astra (xhigh)","Three.js",25109,17420,3675476,1565655,3.577,2.3743,1,1,24,24
+"mech-arena","Claude Fable 5.2 (xhigh)","OpenGL + GLSL",117100,28300,30660000,21310000,58.63,27.6,0,0,62.9,72
+"clockwork","Claude Fable 5.2 (xhigh)","OpenGL + GLSL",52400,15500,24610000,9370000,32.55,22.14,0,0,67.2,64
+"celestial-brass-orrery-astra","GPT-6.3 Astra (xhigh)","C++",14118,9046,1805232,440734,1.9738,0.9851,1,1,12,12
+"dyson-sphere","GPT-6.3 Astra (xhigh)","Three.js",20788,12847,4601639,912944,3.9024,1.5913,1,1,24,24
+"black-hole-horizon","GPT-6.3 Astra (xhigh)","Three.js",14424,9390,3718834,494561,3.3126,1.2062,1,1,24,24
+"clockwork-ocean","GPT-6.3 Astra (xhigh)","Three.js",26456,17544,4026617,1728897,3.9496,2.5211,1,1,24,24
+"abyssal-bloom-astra","GPT-6.3 Astra (xhigh)","OpenGL + GLSL",17233,8696,2175854,390498,2.3176,0.9116,1,1,12,12
+"abyssal-bloom-fable","Claude Fable 5.2 (xhigh)","OpenGL + GLSL",26454,4877,1181218,632289,7.2652,4.9242,1,0,12,12
+"golden-pendulum-hall-astra","GPT-6.3 Astra (xhigh)","Three.js",13336,6733,2357067,424613,2.2374,0.7835,1,1,12,12
+"lantern-pavilion-astra","GPT-6.3 Astra (xhigh)","Blender",11224,6509,2671565,552689,2.865,0.9009,1,1,9,9
+"cyber-harbor-bridge-astra","GPT-6.3 Astra (xhigh)","Three.js",14890,9114,2286954,519364,2.1446,0.9221,1,1,12,12
+"cyber-harbor-bridge-fable","Claude Fable 5.2 (xhigh)","Three.js",35769,5865,4509908,648051,11.3347,2.9417,1,0,12,12
+"glass-and-gravity-astra","GPT-6.3 Astra (xhigh)","C++",13884,8875,2003922,414195,2.0602,1.05,1,1,12,12
+"three-horizons-astra","GPT-6.3 Astra (xhigh)","OpenGL + GLSL",12429,8502,2193883,339022,2.2869,0.9922,1,1,12,12
+"concorde-chasing-the-sun","GPT-6.3 Astra (xhigh)","Blender",37048,23479,41531793,6809355,21.8923,5.2004,0,0,105,105
+"lighthouse-storm","Claude Fable 5.2 (xhigh)","OpenGL + GLSL",48600,14600,35140000,17960000,36.96,25.27,0,0,66,66
+"quantum-bloom","GPT-6.3 Astra (xhigh)","Three.js",25139,13828,6713248,1187875,5.3161,2.0178,1,1,24,24
+"frozen-colossus","GPT-6.3 Astra (xhigh)","Three.js",25810,16118,5461735,1094330,4.6534,1.895,1,1,24,24
