@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## METR 驻场评估：AI 裁判与人工监督
+
+- [[2026-12-22/2026-12-22-metr-anthropic-ai-judges|AI 裁判看出了 32 秒的矛盾，为什么还判通过？读 METR 驻场评估]]
+- [[2026-12-22/2026-12-22-metr-anthropic-ai-judges-en|The AI Judge Spotted a 32-Second Discrepancy. Why Did It Pass the Result?]]
+
 ## DeFormer 源码：长音频分窗与推理内存
 
 - [[2026-12-23/2026-12-23-deformer-inference|DeFormer 源码实测：只导出人声，为什么还要算 12 轨？]]

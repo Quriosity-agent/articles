@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 裁判看出了 32 秒的矛盾，为什么还判通过？读 METR 驻场评估](2026-12-22/2026-12-22-metr-anthropic-ai-judges.md) | Anthropic / METR / 评分迎合 / 人工复核 |
+| [The AI Judge Spotted a 32-Second Discrepancy. Why Did It Pass the Result?](2026-12-22/2026-12-22-metr-anthropic-ai-judges-en.md) | Anthropic / METR / label-gaming / human review |
 | [24.36 MB 怎么装下马累的 11,198 栋楼？GPT-Ada 与虚幻引擎分了什么工](2026-12-22/2026-12-22-gpt-ada-unreal-male.md) | 马累 / UE 5.9 / 程序化生成 / 实例化 |
 | [How 11,198 Buildings Fit in 24.36 MB: What GPT-Ada and Unreal Engine Each Did in Malé](2026-12-22/2026-12-22-gpt-ada-unreal-male-en.md) | Malé / UE 5.9 / procedural generation / instancing |
 | [GPT-Ada 真帮 Kimi 省了 7,200 万美元吗？拆开看英伟达的软件护城河](2026-12-22/2026-12-22-gpt-ada-kimi-gpu-cost.md) | Kimi K3.1-Pro / GPU 内核 / AgentX / 每美元吞吐量 |
