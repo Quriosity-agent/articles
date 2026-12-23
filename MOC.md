@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## INTACT-Zero：仿真迁移与实机纠偏
+
+- [[2026-12-23/2026-12-23-intact-zero|INTACT-Zero：把蓝色 J 推开后，1800 万参数的模型能让机械臂抓回来吗？]]
+- [[2026-12-23/2026-12-23-intact-zero-en|INTACT-Zero: What Happens When You Push the Blue J Away from the Gripper?]]
+
 ## 拾象 AI 纪要：推理成本与企业采购
 
 - [[2026-12-22/2026-12-22-shixiang-ai-token-economics|模型不打草稿，API 就赚不到钱了？重算拾象 AI 纪要里的三笔账]]

@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [INTACT-Zero：把蓝色 J 推开后，1800 万参数的模型能让机械臂抓回来吗？](2026-12-23/2026-12-23-intact-zero.md) | 机器人 / 纯仿真训练 / 失败恢复 |
+| [INTACT-Zero: What Happens When You Push the Blue J Away from the Gripper?](2026-12-23/2026-12-23-intact-zero-en.md) | Sim-to-real / manipulation / recovery |
 | [Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分](2026-12-23/2026-12-23-metr-model-7-no-cot.md) | METR / 无思维链评测 / 评分溯源 |
 | [Did Model 7 Hide Its Reasoning? A 3.5-Year Claim and a Score Under the Wrong Name](2026-12-23/2026-12-23-metr-model-7-no-cot-en.md) | METR / no-CoT evaluation / reviewer provenance |
 | [NVIDIA 的 nano-code2video 怎么拍视频？读完两个镜头的源码，再算那笔 53.2% 的账](2026-12-23/2026-12-23-nanolize-code2video.md) | Blender / Three.js / 镜头时序 / 23 组成本复算 |
