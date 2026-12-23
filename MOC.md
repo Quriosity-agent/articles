@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## DeFormer 源码：长音频分窗与推理内存
+
+- [[2026-12-23/2026-12-23-deformer-inference|DeFormer 源码实测：只导出人声，为什么还要算 12 轨？]]
+- [[2026-12-23/2026-12-23-deformer-inference-en|Inside DeFormer: Why a Vocals-Only Export Still Computes 12 Stems]]
+
 ## 马累：GPT-Ada 与虚幻引擎的程序化城市
 
 - [[2026-12-22/2026-12-22-gpt-ada-unreal-male|24.36 MB 怎么装下马累的 11,198 栋楼？GPT-Ada 与虚幻引擎分了什么工]]

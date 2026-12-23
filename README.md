@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-23
+
+| 文章 | 主题 |
+|------|------|
+| [DeFormer 源码实测：只导出人声，为什么还要算 12 轨？](2026-12-23/2026-12-23-deformer-inference.md) | 源码实测 / 分窗拼接 / 内存占用 |
+| [Inside DeFormer: Why a Vocals-Only Export Still Computes 12 Stems](2026-12-23/2026-12-23-deformer-inference-en.md) | Source walkthrough / overlap-add / memory usage |
+
 ## 📅 2026-12-22
 
 | 文章 | 主题 |
