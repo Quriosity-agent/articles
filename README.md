@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分](2026-12-23/2026-12-23-metr-model-7-no-cot.md) | METR / 无思维链评测 / 评分溯源 |
+| [Did Model 7 Hide Its Reasoning? A 3.5-Year Claim and a Score Under the Wrong Name](2026-12-23/2026-12-23-metr-model-7-no-cot-en.md) | METR / no-CoT evaluation / reviewer provenance |
 | [NVIDIA 的 nano-code2video 怎么拍视频？读完两个镜头的源码，再算那笔 53.2% 的账](2026-12-23/2026-12-23-nanolize-code2video.md) | Blender / Three.js / 镜头时序 / 23 组成本复算 |
 | [How NVIDIA’s nano-code2video Makes a Film: Two Shots and a Closer Look at the 53.2% Saving](2026-12-23/2026-12-23-nanolize-code2video-en.md) | Blender / Three.js / shot timing / cost analysis |
 | [DeFormer 源码实测：只导出人声，为什么还要算 12 轨？](2026-12-23/2026-12-23-deformer-inference.md) | 源码实测 / 分窗拼接 / 内存占用 |

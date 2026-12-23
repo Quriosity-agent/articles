@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Model 7：无书面推理与独立复核
+
+- [[2026-12-23/2026-12-23-metr-model-7-no-cot|Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分]]
+- [[2026-12-23/2026-12-23-metr-model-7-no-cot-en|Did Model 7 Hide Its Reasoning? A 3.5-Year Claim and a Score Under the Wrong Name]]
+
 ## Nanolize：用代码拍视频与制作成本
 
 - [[2026-12-23/2026-12-23-nanolize-code2video|NVIDIA 的 nano-code2video 怎么拍视频？读完两个镜头的源码，再算那笔 53.2% 的账]]
