@@ -1,0 +1,118 @@
+[
+  {
+    "size": "1280x720",
+    "cpu": "Apple M4 Pro",
+    "platform": "darwin",
+    "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "results": {
+      "copy": {
+        "args": [
+          "-c:v",
+          "copy"
+        ],
+        "ms": [
+          35,
+          31.2,
+          34.6
+        ],
+        "medianMs": 34.6,
+        "lastBytes": 5514348,
+        "identicalDecodedFrames": 300
+      },
+      "x264": {
+        "args": [
+          "-c:v",
+          "libx264",
+          "-preset",
+          "veryfast",
+          "-crf",
+          "18"
+        ],
+        "ms": [
+          298.6,
+          257.4,
+          254.1
+        ],
+        "medianMs": 257.4,
+        "lastBytes": 5083806,
+        "identicalDecodedFrames": 0
+      },
+      "videoToolbox": {
+        "args": [
+          "-c:v",
+          "h264_videotoolbox",
+          "-allow_sw",
+          "0",
+          "-b:v",
+          "6M"
+        ],
+        "ms": [
+          802.3,
+          796,
+          800.1
+        ],
+        "medianMs": 800.1,
+        "lastBytes": 7492289,
+        "identicalDecodedFrames": 0
+      }
+    }
+  },
+  {
+    "size": "3840x2160",
+    "cpu": "Apple M4 Pro",
+    "platform": "darwin",
+    "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "results": {
+      "copy": {
+        "args": [
+          "-c:v",
+          "copy"
+        ],
+        "ms": [
+          97,
+          96.2,
+          105.2
+        ],
+        "medianMs": 97,
+        "lastBytes": 41265999,
+        "identicalDecodedFrames": 300
+      },
+      "x264": {
+        "args": [
+          "-c:v",
+          "libx264",
+          "-preset",
+          "veryfast",
+          "-crf",
+          "18"
+        ],
+        "ms": [
+          1651.6,
+          1757.8,
+          1687.9
+        ],
+        "medianMs": 1687.9,
+        "lastBytes": 36772585,
+        "identicalDecodedFrames": 0
+      },
+      "videoToolbox": {
+        "args": [
+          "-c:v",
+          "h264_videotoolbox",
+          "-allow_sw",
+          "0",
+          "-b:v",
+          "6M"
+        ],
+        "ms": [
+          5055.2,
+          5042.3,
+          5055.4
+        ],
+        "medianMs": 5055.2,
+        "lastBytes": 7597156,
+        "identicalDecodedFrames": 0
+      }
+    }
+  }
+]

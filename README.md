@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-24
+
+| 文章 | 主题 |
+|------|------|
+| [视频渲染到底慢在哪？从 fframes 的 30 倍加速到一次 97 毫秒的 4K 拼接](2026-12-24/2026-12-24-video-rendering.md) | FFmpeg 实测 / 图层缓存 / GPU 流水线 / 增量渲染 |
+| [Where Video Rendering Loses Time: A 30× Benchmark and a 97 ms 4K Join](2026-12-24/2026-12-24-video-rendering-en.md) | FFmpeg timings / layer caching / GPU pipelines / incremental rendering |
+
 ## 📅 2026-12-23
 
 | 文章 | 主题 |

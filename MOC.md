@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 视频编辑：渲染成本与增量导出
+
+- [[2026-12-24/2026-12-24-video-rendering|视频渲染到底慢在哪？从 fframes 的 30 倍加速到一次 97 毫秒的 4K 拼接]]
+- [[2026-12-24/2026-12-24-video-rendering-en|Where Video Rendering Loses Time: A 30× Benchmark and a 97 ms 4K Join]]
+
 ## 量子拓扑：Lean 证明与定义审计
 
 - [[2026-12-23/2026-12-23-lean-golden-library|17 条定理都成立，研究对象却不存在？走进 Lean 的量子拓扑库]]
