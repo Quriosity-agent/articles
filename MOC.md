@@ -54,6 +54,8 @@
 
 - [[2026-12-23/2026-12-23-metr-model-7-no-cot|Model 7 真把思维链藏起来了吗？从「领先 3.5 年」到一条署错名的评分]]
 - [[2026-12-23/2026-12-23-metr-model-7-no-cot-en|Did Model 7 Hide Its Reasoning? A 3.5-Year Claim and a Score Under the Wrong Name]]
+- [[2026-12-22/2026-12-22-model-7-short-proofs|Model 7 不写草稿也能反驳猜想？用九个点复算那 0.294 步]]
+- [[2026-12-22/2026-12-22-model-7-short-proofs-en|Can Model 7 Disprove a Conjecture Without Scratch Work? A Nine-Vertex Test]]
 
 ## Nanolize：用代码拍视频与制作成本
 

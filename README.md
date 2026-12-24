@@ -40,6 +40,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Model 7 不写草稿也能反驳猜想？用九个点复算那 0.294 步](2026-12-22/2026-12-22-model-7-short-proofs.md) | METR / 图上集券 / 体积猜想 / 反例复算 |
+| [Can Model 7 Disprove a Conjecture Without Scratch Work? A Nine-Vertex Test](2026-12-22/2026-12-22-model-7-short-proofs-en.md) | METR / graph coupon collection / volume conjecture / exact verification |
 | [20 个 AI 用 Blender 拍了 60 秒：回头看时，后门为什么还在原位？](2026-12-22/2026-12-22-backyard-pov.md) | Blender / 多智能体 / 视觉适应 / 制作成本 |
 | [Backyard POV: How 20 AI Agents Kept One Blender Scene Consistent for 60 Seconds](2026-12-22/2026-12-22-backyard-pov-en.md) | Blender / agent teams / eye adaptation / production cost |
 | [模型不打草稿，API 就赚不到钱了？重算拾象 AI 纪要里的三笔账](2026-12-22/2026-12-22-shixiang-ai-token-economics.md) | Token 计费 / 推理成本 / 企业采购 / 2027 预测 |
