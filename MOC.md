@@ -786,6 +786,8 @@
 - [[2026-09-01/2026-09-01-anthropic-fable-51-mythos-51-safeguard-economics-en|Claude Fable 5.1 and Mythos 5.1: One Model, Segmented by Safeguards, Cache Economics, and Data Sovereignty]]
 
 ## 🌍 World Labs Atlas 深度拆解：AI 视频的下一层不是更会动，而是可控的空间上下文
+- [[2026-12-21/2026-12-21-martel-3d|Martel 把石塔搬走以后，哪块地需要 AI 重画？]]
+- [[2026-12-21/2026-12-21-martel-3d-en|After Martel Moves a Tower, What Does AI Have to Rebuild?]]
 - [[2026-12-08/2026-12-08-atlas-view-synthesis|同一辆蓝卡车，三种车斗：Atlas 从哪里开始想象？]]
 - [[2026-12-08/2026-12-08-atlas-view-synthesis-en|One Blue Truck, Three Truck Beds: Where Does Atlas Start Imagining?]]
 - [[2026-09-01/2026-09-01-worldlabs-atlas-spatial-intelligence-world-model|World Labs Atlas 深度拆解：AI 视频的下一层不是更会动，而是可控的空间上下文]]
