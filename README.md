@@ -10,6 +10,14 @@
 
 | 文章 | 主题 |
 |------|------|
+| [17 条定理都成立，研究对象却不存在？走进 Lean 的量子拓扑库](2026-12-23/2026-12-23-lean-golden-library.md) | David Jordan / 空真 / 定义审计 |
+| [Seventeen True Theorems About Nothing? Inside a Quantum Topology Library in Lean](2026-12-23/2026-12-23-lean-golden-library-en.md) | David Jordan / vacuous truth / definition audits |
+| [GLM-5.4 开放权重：78 层怎么跑出 106 层，为什么还要装下 780 GB？](2026-12-23/2026-12-23-glm-5-4-loop.md) | 共享权重 / 稀疏注意力 / 显存预算 |
+| [GLM-5.4: How 78 Layers Do 106 Steps of Work and Still Need 780 GB of Weights](2026-12-23/2026-12-23-glm-5-4-loop-en.md) | Loop Transformer / sparse attention / serving |
+| [ACE Music Flash 0.4.0：配乐前 42 秒剪好了，后面怎么改？](2026-12-23/2026-12-23-ace-music-flash-040.md) | Spin / 分轨 / 局部重做 / 本地视频 |
+| [ACE Music Flash 0.4.0: How to Revise a Cue Without Losing the First 42 Seconds](2026-12-23/2026-12-23-ace-music-flash-040-en.md) | Spin / stems / alternate takes / local video |
+| [fframes 比 Remotion 快 30 倍？先看每帧那 9.9 万个圆](2026-12-23/2026-12-23-fframes-render.md) | Rust / Skia / 4K 导出 / AI 审片 |
+| [Is fframes 30 Times Faster Than Remotion? Count the 99,000 Circles First](2026-12-23/2026-12-23-fframes-render-en.md) | Rust / Skia / 4K export / frame review |
 | [Agent Demos：同一个模型造了四次巴黎，多想 17 分钟换来了什么？](2026-12-23/2026-12-23-agent-demos.md) | 109 道题 / 136 次运行 / 推理强度 / GPU 排队 |
 | [Agent Demos: One Model Built Paris Four Times. What Did 17 Extra Minutes Buy?](2026-12-23/2026-12-23-agent-demos-en.md) | 109 prompts / 136 runs / reasoning effort / GPU queues |
 | [INTACT-Zero：把蓝色 J 推开后，1800 万参数的模型能让机械臂抓回来吗？](2026-12-23/2026-12-23-intact-zero.md) | 机器人 / 纯仿真训练 / 失败恢复 |

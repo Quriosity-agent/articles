@@ -1,5 +1,25 @@
 # 📚 文章导航 (Map of Content)
 
+## 量子拓扑：Lean 证明与定义审计
+
+- [[2026-12-23/2026-12-23-lean-golden-library|17 条定理都成立，研究对象却不存在？走进 Lean 的量子拓扑库]]
+- [[2026-12-23/2026-12-23-lean-golden-library-en|Seventeen True Theorems About Nothing? Inside a Quantum Topology Library in Lean]]
+
+## GLM-5.4：循环层与推理部署
+
+- [[2026-12-23/2026-12-23-glm-5-4-loop|GLM-5.4 开放权重：78 层怎么跑出 106 层，为什么还要装下 780 GB？]]
+- [[2026-12-23/2026-12-23-glm-5-4-loop-en|GLM-5.4: How 78 Layers Do 106 Steps of Work and Still Need 780 GB of Weights]]
+
+## ACE Music：本地音乐制作与版本控制
+
+- [[2026-12-23/2026-12-23-ace-music-flash-040|ACE Music Flash 0.4.0：配乐前 42 秒剪好了，后面怎么改？]]
+- [[2026-12-23/2026-12-23-ace-music-flash-040-en|ACE Music Flash 0.4.0: How to Revise a Cue Without Losing the First 42 Seconds]]
+
+## fframes：视频渲染基准与逐帧审片
+
+- [[2026-12-23/2026-12-23-fframes-render|fframes 比 Remotion 快 30 倍？先看每帧那 9.9 万个圆]]
+- [[2026-12-23/2026-12-23-fframes-render-en|Is fframes 30 Times Faster Than Remotion? Count the 99,000 Circles First]]
+
 ## Agent Demos：同题生成与推理成本
 
 - [[2026-12-23/2026-12-23-agent-demos|Agent Demos：同一个模型造了四次巴黎，多想 17 分钟换来了什么？]]
