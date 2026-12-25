@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 影视：从单镜头复刻到换机位补拍
+
+- [[2026-12-24/2026-12-24-codex-muse-orange|剥一个橘子，怎样才算 AI 超过了专家？]]
+- [[2026-12-24/2026-12-24-codex-muse-orange-en|What Would It Take for an AI to Outdo an Expert at Peeling an Orange on Screen?]]
+
 ## AI 视频编辑：渲染成本与增量导出
 
 - [[2026-12-24/2026-12-24-video-rendering|视频渲染到底慢在哪？从 fframes 的 30 倍加速到一次 97 毫秒的 4K 拼接]]
