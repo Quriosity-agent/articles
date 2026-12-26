@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="618" viewBox="0 0 1120 618" role="img" aria-labelledby="title desc">
+  <title id="title">300 轮之后，对手决定了胜率有多高</title><desc id="desc">6.3 组开发对局。每点合并连续 10 轮，共 320 盘；不含第 0 轮。</desc>
+  <rect width="1120" height="618" fill="#f6f8f7"/>
+  <g font-family="Arial, PingFang SC, sans-serif" fill="#182f36" font-size="21">
+    <text x="40" y="54" font-size="32" font-weight="bold">300 轮之后，对手决定了胜率有多高</text>
+    <text x="40" y="93" fill="#415962">6.3 组开发对局。每点合并连续 10 轮，共 320 盘；不含第 0 轮。</text>
+    <text x="861" y="143" font-weight="bold">另测 512 盘 / 对手</text>
+    <line x1="829" x2="829" y1="122" y2="531" stroke="#cad6d8" stroke-width="2"/>
+    <line x1="93" x2="796" y1="524.00" y2="524.00" stroke="#cdd7db"/>
+    <text x="77" y="531" text-anchor="end">0%</text>
+    <line x1="93" x2="796" y1="437.00" y2="437.00" stroke="#cdd7db"/>
+    <text x="77" y="444" text-anchor="end">20%</text>
+    <line x1="93" x2="796" y1="350.00" y2="350.00" stroke="#cdd7db"/>
+    <text x="77" y="357" text-anchor="end">40%</text>
+    <line x1="93" x2="796" y1="263.00" y2="263.00" stroke="#cdd7db"/>
+    <text x="77" y="270" text-anchor="end">60%</text>
+    <line x1="93" x2="796" y1="176.00" y2="176.00" stroke="#cdd7db"/>
+    <text x="77" y="183" text-anchor="end">80%</text>
+    <text x="93" y="559" text-anchor="middle">10</text>
+    <text x="213" y="559" text-anchor="middle">60</text>
+    <text x="333" y="559" text-anchor="middle">110</text>
+    <text x="453" y="559" text-anchor="middle">160</text>
+    <text x="573" y="559" text-anchor="middle">210</text>
+    <text x="693" y="559" text-anchor="middle">260</text>
+    <text x="789" y="559" text-anchor="middle">300</text>
+    <polyline fill="none" stroke="#06705e" stroke-linejoin="round" stroke-width="4" points="93,451.95 117,393.50 141,381.27 165,354.08 189,343.20 213,330.97 237,351.36 261,296.98 285,284.75 309,284.75 333,230.38 357,243.97 381,243.97 405,246.69 429,239.89 453,227.66 477,226.30 501,216.78 525,230.38 549,208.63 573,214.06 597,219.50 621,196.39 645,224.94 669,253.48 693,200.47 717,226.30 741,226.30 765,222.22 789,211.34"/>
+    <text x="862" y="222" font-weight="bold" fill="#06705e">Pachi 500</text>
+    <text x="862" y="265" font-weight="bold" font-size="35" fill="#06705e">75.0%</text>
+    <polyline fill="none" stroke="#275ab4" stroke-linejoin="round" stroke-width="4" points="93,483.22 117,422.05 141,405.73 165,373.11 189,383.98 213,405.73 237,398.94 261,362.23 285,314.66 309,309.22 333,306.50 357,265.72 381,272.52 405,258.92 429,318.73 453,286.11 477,276.59 501,256.20 525,288.83 549,267.08 573,311.94 597,305.14 621,282.03 645,287.47 669,310.58 693,294.27 717,271.16 741,295.63 765,271.16 789,280.67"/>
+    <text x="862" y="341" font-weight="bold" fill="#275ab4">GNU Go 10</text>
+    <text x="862" y="384" font-weight="bold" font-size="35" fill="#275ab4">54.5%</text>
+    <polyline fill="none" stroke="#98431e" stroke-linejoin="round" stroke-width="4" points="93,522.64 117,513.13 141,510.41 165,507.69 189,510.41 213,511.77 237,515.84 261,499.53 285,490.02 309,491.38 333,479.14 357,487.30 381,479.14 405,485.94 429,479.14 453,473.70 477,490.02 501,475.06 525,481.86 549,480.50 573,475.06 597,470.98 621,472.34 645,481.86 669,485.94 693,488.66 717,479.14 741,481.86 765,472.34 789,476.42"/>
+    <text x="862" y="460" font-weight="bold" fill="#98431e">KataGo S65M（1 次访问）</text>
+    <text x="862" y="503" font-weight="bold" font-size="35" fill="#98431e">12.5%</text>
+    <text x="446" y="597" text-anchor="middle" fill="#415962">每组最后一轮的轮次</text>
+  </g>
+</svg>

@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 启发式学习与程序搜索
+
+- [[2026-12-26/2026-12-26-code-beats-its-author|大模型下棋只赢 19%，它写的程序为什么能赢 75%？]]
+- [[2026-12-26/2026-12-26-code-beats-its-author-en|The Model Won 19% of Its Go Games. How Did Its Code Win 75%?]]
+
 ## C/C++ 编译器与 AI 编程反馈
 
 - [[2026-12-26/2026-12-26-ftlc-compiler-build-time|FTLC 把 RocksDB 构建压到 1.98 秒，AI 写代码能快多少？]]

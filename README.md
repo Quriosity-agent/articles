@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [大模型下棋只赢 19%，它写的程序为什么能赢 75%？](2026-12-26/2026-12-26-code-beats-its-author.md) | 启发式学习、围棋自弈与 ImageNet 逐图复核 |
+| [The Model Won 19% of Its Go Games. How Did Its Code Win 75%?](2026-12-26/2026-12-26-code-beats-its-author-en.md) | Heuristic learning, Go self-play and an ImageNet recount |
 | [FTLC 把 RocksDB 构建压到 1.98 秒，AI 写代码能快多少？](2026-12-26/2026-12-26-ftlc-compiler-build-time.md) | C/C++ 编译器 / RocksDB / 并行构建 / AI 编程 |
 | [FTLC Builds RocksDB in 1.98 Seconds. How Much Faster Can a Coding Agent Go?](2026-12-26/2026-12-26-ftlc-compiler-build-time-en.md) | C/C++ compilers / RocksDB / Parallel builds / Coding agents |
 | [Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？](2026-12-26/2026-12-26-matsynth-procedural-materials.md) | 程序化材质 / Rust / PBR / 纹理压缩 / 地表交互 |
