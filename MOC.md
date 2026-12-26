@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 游戏源码移植：NSD3Recomp 与《暗黑破坏神 III》
+
+- [[2026-12-26/2026-12-26-nsd3recomp-source-port|NSD3Recomp 拆解：暗黑 3 的 34,812 个函数都匹配了，为什么还不能下载即玩？]]
+- [[2026-12-26/2026-12-26-nsd3recomp-source-port-en|Inside NSD3Recomp: 34,812 Matching Functions, but Where Is the Game?]]
+
 ## 未来史长篇：人工智能、机器人与人的五十年（五部合订本）
 
 - [[2026-12-26/2026-12-26-the-right-to-override|《人类保留最终决定权》：人工智能五十年编年史，2027—2076]]
