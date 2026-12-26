@@ -1,6 +1,6 @@
 # 📚 文章导航 (Map of Content)
 
-## 未来史长篇：人工智能与人的五十年（五部合订本）
+## 未来史长篇：人工智能、机器人与人的五十年（五部合订本）
 
 - [[2026-12-26/2026-12-26-the-right-to-override|《人类保留最终决定权》：人工智能五十年编年史，2027—2076]]
 - [[2026-12-26/2026-12-26-the-right-to-override-en|Humans Retain Final Authority: A Chronicle of Artificial Intelligence, 2027–2076]]

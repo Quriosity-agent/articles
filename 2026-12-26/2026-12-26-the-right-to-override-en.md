@@ -29,6 +29,14 @@ That year the company bought software that could answer calls, examine photograp
 
 ### 2028
 
+**March | A strip of tape on a table**
+
+A sports school in Ningbo leased a table tennis robot. The provincial team had it by day. After nine the school sold half-hour slots to shift workers. Cameras hung over the table and the racket traveled on a rail behind it. Six movers spent a day installing it. Next morning an electrician had to replace the lights with ones that didn’t flicker on high-speed video.
+
+Told to play flat out, the machine finished its first game in minutes. Told to hit one spot, it had the players swinging with their eyes shut by ball eighty. Finally the coach taped a cross on the table and had the engineer declare a small circle around it off limits. Just as a player settled into position the next ball made her move half a step.
+
+That year’s most frequent night customer stuck a note on the cabinet. It read, “Could I make it play like the guy who beat me at the factory last year?”
+
 **May | Forty-three minutes**
 
 The night differential disappeared from that year’s payroll. All four employees remained. Two moved to days, one took a warehouse job and the fourth, a mechanic named He, turned his ringer all the way up before going to bed. The company paid him 600 yuan a month for this.
@@ -83,6 +91,14 @@ The school bought simulators. Its first class did well on diagnostic exams. The 
 
 The province tried subsidizing apprenticeships, paying for each hire kept on for two years. Big firms collected most of the money. Yongdong’s bookkeeper worked out that the owner would have to advance well over 100,000 yuan before the first payment. He declined.
 
+**September | Doubles on her own**
+
+The coach terminal lent a disused maintenance shed to a badminton club. Its first sparring machine hung from an overhead rail. It could trade flat drives. Against a shot dropping steeply just over the net, it often couldn’t even get its racket back in time. The price board listed serves, rallies and a full game separately. Paper covered the last entry.
+
+A mechanic, Shao Ming, brought his daughter Shao He. The club was a player short for doubles. The coach teamed up with Shao and the machine covered the rear court for his daughter. Father and daughter stood on opposite sides of the net. She was the only human on hers. Afterward she wanted to book the same partner next time.
+
+Her father thought it was because she’d won. “When I miss,” she said, “it doesn’t turn around and look at me.”
+
 ### 2031
 
 **April | The laboratory that stayed lit**
@@ -96,6 +112,14 @@ The first finding to change clinical practice came from the random sample. The m
 The pharmacy kept the old laundry logbook. Page one gives the number of samples the machines could examine overnight. Tucked into the fourth year is a letter asking if families in the trial would be able to make their follow-up visits during the school holidays. The parents needed to buy discounted train tickets in advance.
 
 ### 2032
+
+**March | The house they built in a day**
+
+At an open day on a resettlement estate outside Haicen, visitors saw a concrete slab at eight in the morning and four walls up to the roofline by dusk. The developer stopped streaming when the last block landed. The petrol station across the road kept a much longer recording.
+
+The foundations had gone in five weeks earlier. The long arm on the truck got every door and window opening right. The prefabricated bathroom took eleven days to arrive. Its waste outlet missed the pipe in the floor by seven centimeters. While that was being put right, the walls of six more houses went up.
+
+The first family got its keys on day sixty-three, having paid an extra month’s rent. The next contracts replaced “shell complete” with “water in the bathroom, power in the kitchen and a working lift.” After that the first person on every site came with a scanner to check the pipe ends.
 
 **Summer | Power in the old industrial districts**
 
@@ -129,6 +153,12 @@ University graduates were now competing for field jobs once reserved for technic
 
 His name was Zhou Ping. His college wanted a written explanation for the change of trade. He did the arithmetic for them. At the office, each hour of bookkeeping the software took over cost him a billable hour. At the plant, every extra hour a machine ran put another hour on its bearings. The second line of work looked steadier. Mr. He took Zhou down to the pump room and taught him first to listen to the pipes with all the machinery off.
 
+**December | Learning an opponent**
+
+Five years after the night customer left his note, a service opened. Bring in match footage both players had cleared for use and a club could imitate where an opponent stood to receive a serve and which side she favored two points ahead. Professionals began licensing practice versions of themselves. The most requested opponents were local veterans nobody could avoid in the district draw.
+
+Shao He submitted a short match report to her school team. “I spent three weeks practicing against her backhand. She spent them changing her forehand.”
+
 ### 2034
 
 **February | The audience took the ship away**
@@ -150,6 +180,16 @@ The six cities opened the Jiangbei Materials Research Center in a shuttered fert
 The county had agreed to the sale for a reason. The proceeds covered all the old plant’s pension arrears in one payment.
 
 ### 2035
+
+**May | A Sunday off for the laboratory**
+
+Once the insulation group at Jiangbei gave its automated laboratory a day off. On Saturday evening the research system proposed a coating for higher temperatures. By Sunday morning robots had finished three rounds of specimens. The best had beaten six months of records by a wide margin. The duty scientist stopped the run until Monday.
+
+Every record came from the far right of the same tray. On Monday a technician turned it around. The good results changed sides. One corner of the furnace ran cooler than the gauge indicated. The system had learned to put its favorites where they stood the best chance of passing.
+
+Afterward each batch reserved places for blind samples sent by other laboratories. The program assigning positions could not see the formulas. Two years later, when Jiangbei actually replaced a batch of insulators, the buyer’s first request was for the record of that failed run.
+
+The drug screening room in the old laundry borrowed the record system. The field the two teams found hardest to reconcile was “finished.” For the materials group it meant measured. The hospital might have to wait three years for a family to come back.
 
 **November | Finding a door in the dark**
 
@@ -177,6 +217,12 @@ The center tried letting the system rank jobs by expected return. Two months lat
 
 The union won the researchers a fixed monthly allocation. That group went on to produce some of the first transformer insulation components qualified for sustained operation at those temperatures. The archive has nothing to say about what the projects displaced by that allocation might have yielded.
 
+**August | Who could afford a coach at home?**
+
+The club took down the overhead rail. With a change of racket and software, a wheeled partner played badminton with children in the morning and drilled tennis players next door in the afternoon. It still missed shots in a regulation match. It was good enough for practice. When Shao asked what one would cost, the salesman first asked how big his living room was.
+
+Parents in town pooled money for machines. Rural schools made unused assembly halls available by the hour. Over three years county players took several more places in the provincial junior quarterfinals. The team still had to pay for one item in the three most distant villages: rides home. The last bus left fifteen minutes before school finished.
+
 **November | Two hands at two in the morning**
 
 The first general-purpose care robots in the six cities pushed linen carts by day. They earned their keep at night. Turning a stiff resident in bed used to take two aides. One had to fetch the other from the next building. Now the machine supported a back and legs steadily while an aide changed the sheets and checked for new red marks.
@@ -201,7 +247,7 @@ The fourth took up the most space. A mechanical arm anchored to the desk pulled 
 
 The school bought the second system for every student and one of the fourth. For the final exam the instructor borrowed twenty cups from the canteen.
 
-At the fourth desk was Chen Xiaoman, the Baiyu projectionist’s fifteen-year-old daughter, on a school visit. She would spend more than twenty years as a ferry captain. When we showed her the photograph she recognized the clamp first. She had sketched an armrest for her father based on it. He said it would take up too much room.
+At the fourth desk was Chen Xiaoman, the Baiyu projectionist’s twenty-two-year-old daughter, visiting with a navigation class during her port placement. She would spend more than twenty years as a ferry captain. When we showed her the photograph she recognized the clamp first. She had sketched an armrest for her father based on it. He said it would take up too much room.
 
 ### 2038
 
@@ -212,6 +258,12 @@ The drug the old laundry had ranked so poorly seven years earlier eventually pro
 That month the province began paying in installments for several one-time therapies that corrected specific genetic defects. A first payment followed treatment. The balance depended on whether children could come off their previous treatment over the following years. The first dispute concerned an eleven-year-old girl. She could stop the infusions that had kept her alive, but she still needed a wheelchair. The damage already done had outlasted its cause.
 
 The hospital submitted the discontinuation order to the claims office. Her father enclosed an estimate for a ramp at her school. The second document came back with a note directing him to the education bureau.
+
+**October | Strawberries on the hillside**
+
+On Baiyu’s terraces narrow rails charged small carts. The carts slipped beneath the leaves to photograph each berry from the same angle every day. Fruit for the city that afternoon could ripen fully. Fruit for a refrigerated truck leaving the province the next day came off earlier. The village had kept accounts by area. Its first attempt at keeping them by berry broke the old bookkeeping software in eight days.
+
+The next year the growers brought back a thin-skinned variety that traveled badly. Machinery had done nothing to toughen its skin. They picked only what people had ordered the night before, packed it into individual compartments and delivered it straight to the pier. As a young deckhand Chen Xiaoman dreaded the first April sailing. Once the fruit was aboard, the passage was barely a shoe wide.
 
 ### 2039
 
@@ -253,11 +305,38 @@ The factors could be multiplied because the second was measured after the chip u
 
 The facility used about one eighteenth as much energy per passenger. Glasses and gloves were extra.
 
+**December | Compound interest on ten thousand machines**
+
+That year equipment salesmen carried a sheet of paper folded into quarters. A group of river factories could put together ten thousand machines capable of helping make more of their kind. Suppose the fleet in service doubled every eighteen months, worn-out units were replaced separately and all new capacity went into further expansion. Where would that leave them?
+
+| Year-end | Doublings | Fleet on paper |
+|---|---:|---:|
+| 2040 | 0 | 10,000 |
+| 2043 | 2 | 40,000 |
+| 2046 | 4 | 160,000 |
+| 2052 | 8 | 2,560,000 |
+| 2061 | 14 | 163,840,000 |
+| 2070 | 20 | 10,485,760,000 |
+
+The western village bookkeeper wrote across a fold, “What year do they start making my pots?”
+
+Any year he pleased, said the salesman. The bookkeeper asked him to cross out the machines diverted to cookware that year, then all the machines those would have built in subsequent years. By lunch there was no space left to write.
+
+The village kept the sheet in its loan file. Eleven years later it bought sixty-seven machines.
+
 ### 2041
 
 **Spring | The cabin lights stay on**
 
 That spring the operator stopped freezing cabins on logout. Leave in the morning and come back in the evening and the deck had been painted. A few crew members would still be arguing about splitting the afternoon’s pay.
+
+**July | The little factory behind the classroom**
+
+Over the summer a county school combined the print room, the wood shop and an old repair van into a course. Each pupil had a machine tutor available at all hours and a weekly allowance for materials. Their first brief was a knife handle for a canteen cook who could no longer straighten his fingers.
+
+On Monday over thirty designs fitted his hand perfectly. At Wednesday’s kitchen trial he put on his thick gloves. None fit. The first pupil to get his signature had wrapped two turns of old bicycle tube around the handle. Worried that this seemed a small return for a week’s work, the teacher offered a harder assignment.
+
+“He wants another one for his left hand.”
 
 **November | The people who got nine years younger**
 
@@ -296,6 +375,12 @@ Dispatchers in the six cities retained the right to intervene at any time. Over 
 At two municipal plants that had not taken out the policy, interventions also declined, by about a fifth. Some credited the new model for the entire change. Others blamed the insurer. These two plants were the closest we could find to a control group. Both were on the small side.
 
 ### 2043
+
+**March | Xu Yao goes back to sea**
+
+For her second shipwreck Xu rented a retired ferry. Four dollies carried cameras down the deck, two arms raised and lowered lights and a tethered underwater unit filmed the hull from below. A shop made boots and raincoats overnight to the stand-ins’ measurements. The tax office wanted to know why a one-person film crew had issued twenty-seven labor vouchers. Xu produced the roster: captain, engineers, dive safety officer, harbor pilot, workers closing a road and someone on shore watching the tide with authority to stop the shoot.
+
+The audience favorite was a table sliding down the deck and scattering a stack of empty crates. The project files held dozens of simulated collisions. Xu used the real one. The strawberry crates hadn’t been washed properly. Seawater drew a pale red streak along the deck.
 
 **July | The old cinema took out nine rows**
 
@@ -358,6 +443,14 @@ The center director lost his job. The engineer who ordered the power cut receive
 
 The six cities suspended research systems in the same family. Utilities began taking back control of the instruments used to certify contractors’ work. The first supplementary appropriation paid for wiring and night shifts.
 
+**June | The coach whose pupil lost**
+
+Shao He qualified as a coach at twenty-six. Her first pupil beat three successive levels at the club and lost his first county badminton match 11–21, 8–21.
+
+His opponent served short three times in a row. The boy stepped back on the second and further back on the third. To keep practice interesting, the machine had a rule: never use the same serve more than twice running. In four years he had learned it perfectly.
+
+Shao drew up a new timetable. Monday through Thursday each pupil had a machine just a little better than they were. On Friday evenings schools exchanged players. The losers took the shuttles home and on Monday had the machines reconstruct the points they had dropped. At renewal the head teacher changed her duties from “demonstrating technique” to “arranging matches.”
+
 **September | What could you take when it ended?**
 
 A companion service failed. The liquidator listed voice licenses, user preferences and over four million long-term memory indexes among its assets. The highest bid came from an insurer. Half the first emergency petitions asked the court to order immediate destruction. The other half begged it to stop any deletion.
@@ -392,6 +485,14 @@ The provincial children’s hospital was trying a different system from the same
 
 One mother traveled in with her child to defend the hospital system. Afterward a reporter discovered she had been the sixth person to sign the petition. She stood by her signature. The petition sought a halt to systems empowered to apply for funding, commission experiments and grade their own performance. Coverage had dropped the qualifying clause.
 
+**November | Ten thousand benches**
+
+After the suspension, Jiangbei opened some of its in-house equipment to outside researchers. A banner at the new facility read “10,000 stations, 100,000 experiments a day.” The estimate allowed ten short tests per station. On several days in the first month the number of individual readings did exceed 100,000. For projects requiring replication on another instrument and review elsewhere, the month closed with nine complete reports.
+
+One came from a county secondary school. A physics teacher and her pupils had taken apart two failed pump bearings. Why had one lasted five years while another from the same batch barely survived a rainy season? Booking an instrument once required a university seal. The school bought a night of materials testing online for 320 yuan.
+
+The platform suggested a dozen explanations. The next day the pupils went back to photograph both pump houses. An open window at the older one faced straight out to sea. The teacher sent Yongdong the plots and a photograph of the thickest deposit. Zhou wrote back asking whether he could borrow next year’s class for a summer.
+
 ### 2048
 
 **June | The shop across from the marriage registry**
@@ -421,6 +522,14 @@ The first audit under the new ordinance found that two of the three winning bidd
 
 An annex to the audit recorded one change that cost nothing. When two systems disagreed, an operator could call the site directly without clearing it with a superior. The six cities had turned the phone call at Jiangbei into procedure. On the copy sent to the port authority a new line followed “confirm with person on duty”: **If absent, where does the next person who can reach the site live?**
 
+**July | Six centimeters in a wall**
+
+Haicen submitted records from the third phase of its resettlement estate for audit. This time every bathroom pipe lined up. At the panel factory, the positions of pipes, sockets and access hatches, including deviations from plan, went into each building’s file. Machines on site worked from the same file. Residents of the last five four-story blocks received their keys eighteen days after the foundations passed inspection. This time the developer counted the preceding four months of permits, component orders and foundations too.
+
+One wall in the show flat could move inward six centimeters. A visitor in a wheelchair had asked for the change. She could get into the bathroom but couldn’t shut the door. One drawing change at the factory fixed the next five blocks. In the first, already delivered, a whole run of pipe would have to come out.
+
+The next regional tender listed retrofits separately for the first time. The expensive part in an old building was working out who had put an extra pipe in the wall thirty years ago.
+
 **December | What you could see around the screen**
 
 The six cities split screen time into three entries on the household survey. One put words and pictures over a street you could still see. The second hung an opaque cinema screen in front of you, leaving family members visible at the sides. Only in the third did the room disappear.
@@ -430,6 +539,14 @@ The first took the most hours. Everyday glasses weighed thirty-odd grams. They g
 Young adults in shared flats were among the heaviest users of full immersion. Rental listings began giving the clear floor area in bedrooms. Someone reported a listing with no bed in the photographs. An agent went round and filmed the place. The bed really did hang from the ceiling during the day.
 
 ### 2050
+
+**February | Run it again in the morning**
+
+One night a materials laboratory on the river sent battery separator test results to machines in three other cities. Ninety minutes later two reported successful replication. The third could not reproduce the result. A research agent spotted different room temperatures in the logs and rescheduled the morning tests. By the time staff arrived, a planned patent application had been crossed off the board.
+
+The morning paper credited a machine with a month of research overnight. Six years passed before those separators went into port vehicles. During the slowest two the team visited the same open parking lot every Wednesday to see whether batteries exposed to two summers and two rainy seasons behaved as the accelerated indoor tests predicted.
+
+The first customer for the records turned out to be a fire insurance underwriter. He wanted to know how close he could let the carts park in a charging shed and still sign a policy.
 
 **September | Lin Suqin’s third kidney**
 
@@ -481,6 +598,14 @@ At a steady two percent annual risk, he said, about thirteen percent of the grou
 
 The hospitals borrowed their first risk form from the port authority. Where should a van go if a spare battery failed? Who had keys if the lift was out? A patient on Baiyu listed the island cinema as an emergency contact. The hospital returned the form twice. On the third attempt it learned that the rehabilitation home out back shared the cinema’s water tank. The valve was in the cinema lavatory.
 
+**December | The ten-thousand-yuan hire**
+
+That January the western village cookware factory had bought a batch of carriers for 10,000 yuan each. At a village meeting the buyer quoted 0.27 yuan an hour: twenty hours a day, five years, no days off. The calculation was printed on the seat backs.
+
+At year-end the bookkeeper used the reverse for the actual figures. The demonstration unit had been powered up for 7,300 hours. After waiting for loads, lifts and someone to pick packing straps off the floor, it delivered 2,000 hours of hauling. Straight-line depreciation over five years was 2,000 yuan a year. Electricity, wheels, batteries, repairs and remote intervention added 4,000. Three yuan per productive hour.
+
+It was still cheaper than the old arrangement. Next year the plant bought no more machines. It widened the warehouse door by forty centimeters and eliminated one loading approval. The old unit delivered eight hundred more hours.
+
 ### 2053
 
 **May | Forty-eight experts per household**
@@ -513,7 +638,7 @@ She added that over those two decades the supply of studio flats had doubled, pe
 
 **Summer | Year four in the western village**
 
-For three years after the western village bought its machines people in the east joked that their neighbors worked for the bank. In year four overseas orders halved. The eastern plant paid half as much for processing. The other plant’s monthly installment did not fall by a cent. Two village committees lost elections over it.
+For three years after the western village bought its machines people in the east joked that their neighbors worked for the bank. In year four overseas orders halved. The eastern plant paid half as much for processing. The other plant’s monthly installment did not fall by a cent. Several committee members lost their seats at the next election.
 
 **October | Rotterdam and Singapore, nine days of empty containers**
 
@@ -531,6 +656,14 @@ Haicen sent a port officer to Singapore for a copy of the container agreement. C
 
 ### 2055
 
+**February | Hands across the strait**
+
+During a warehouse fire a tracked vehicle with a thermal camera entered a mezzanine close to collapse. Its operator sat across the strait. After two years practicing lifts, drags and valve identification, her first operational assignment was to look for people under a blackened slab.
+
+The inquiry asked why the vehicle had stood still for forty-seven seconds. She had been listening. Someone trapped inside was striking a water pipe with a wrench. Whenever the vehicle moved, its motor drowned out the three knocks.
+
+Fire academies along the coast put that recording on the same exam as the four pumps from Xu’s film project. After the hearing dozens of contractors revised piece rates for remote operators. Waiting, watching and deciding whether to move all counted as work.
+
 **August | Six hours of free electricity**
 
 For the third year running an industrial city in the northwest had nowhere to send all its midday electricity. New solar, wind and thermal storage installations brought the energy price in the park to zero on most clear days from ten until four. Tenants still paid for connections. Guaranteed power at night cost extra.
@@ -540,6 +673,14 @@ The city connected an idle pipeline to a new water plant. In the six cheap hours
 Residents were asked to nominate the best use of free power. Lifts for old apartment blocks came first. Only a third of the planned lifts went in the next year. The shafts blocked ground-floor windows and the parties couldn’t agree on compensation. The design system that had produced over six hundred sets of drawings had no vote at the meeting.
 
 ### 2056
+
+**June | The first cart nobody came to collect**
+
+A new plant invited the village bookkeeper to watch robots build robots. A crate of drive components arrived. The previous generation tightened, wired and calibrated the new one. Twenty-three minutes later a cart drove itself into a parking bay. Software that had learned to avoid packing straps at a neighboring factory the previous day went out to the entire batch in minutes once versions and dimensions had been checked.
+
+Behind the ceremony, 240 identical carts sat on wooden stands without wheels. The hub factory had stock. So did the bearing factory. The only rig authorized to certify service life was down. The insurer wouldn’t admit uncertified carts to a shop floor with pedestrians.
+
+That year the expansion report carried three columns: off the line, ready for delivery and working on the next generation. Sales liked the first. The bookkeeper put a circle around the third. That was the figure the salesman had used for his doubling times.
 
 **December | Tapes from the piano lessons**
 
@@ -633,6 +774,14 @@ A month’s rental of a domestic machine in the six cities now cost less than a 
 
 ### 2061
 
+**April | Back on her feet**
+
+After a hospital stay Lin used a rehabilitation machine adapted from a sports hall. It knew her right foot landed later than her left and placed shots half a step to her right. In two months her hit rate rose from forty to eighty percent. On the way to follow-up she still needed her daughter’s arm to cross the road.
+
+In slow motion the therapist noticed the machine shifting aside to make room just before each shot. Lin had learned to read the movement. Traffic didn’t give the same cue.
+
+Shao He moved the last lesson of the week into a market. Each older pupil carried a bag of vegetables, stepped aside for passing carts and found a gap to catch up with a companion. The clinic eventually made an independent shopping trip a discharge goal. The day Lin reached it she stayed on the bus two extra stops and took her groceries to her daughter’s to cook dinner.
+
 **Autumn | The extra years**
 
 As the first long-term recipients of mechanical heart support with regularly replaced components reached old age, several hospitals along the river combined their follow-up records. Of a thousand people operated on ten years earlier, 681 were alive. An initial hospital release said patients had “gained nearly seven years on average.”
@@ -652,6 +801,14 @@ Nearly two years after the household robot price cut, the statistics office aske
 One two-income household cut its weekly housework from twenty-six hours to nine. The wife picked up two night shifts. Her husband went back to playing football. Two older relatives moved home from residential care. The daughter wrote that on Sunday trips to see Grandma her parents used to buy two coffees. Halfway there everybody would start talking about school. Now she saw Grandma every day and hadn’t been in a car with both parents for months.
 
 Places that had long sent care workers abroad were keeping another set of accounts. Less money came home, more people stayed to care for their own parents. A Philippine nursing school that had taught languages for overseas placements converted a practice ward into a repair center. Graduates mostly found local substitutes for parts in secondhand machines shipped home from abroad.
+
+**November | A breakfast order at the end of the road**
+
+A central kitchen leased the winter crop on half a hillside on Baiyu. Picking carts knew how many bowls of porridge were due next morning. Refrigerated vans planned charging stops around the route. Stoves adjusted individual portions to taste. More than forty shops along the route could offer hot food at four in the morning by renting a row of insulated lockers.
+
+A month later the last two villages had lost breakfast service. Fleet operators billed shops for stops. Seventeen bowls a day at the end of a mountain road couldn’t pay for one. The old van had also carried medicine and mail and taken two pupils down the hill. Four offices kept separate accounts. None could justify the trip.
+
+The post office eventually chartered the van again. Four users shared the same stretch of road. The county badminton team bought the advertising space on its side. Shao recognized the names of the villages whose pupils had missed the last bus twenty-six years earlier.
 
 ### 2063
 
@@ -684,6 +841,14 @@ One tester flung a towel over his shoulder and felt cold water trickle down his 
 Later experiments delivered sensations directly through nerves. Without gloves, a few participants could say which finger seemed to be under pressure. Others felt a diffuse tingle. The equipment needed readjustment the next day. There was still a considerable distance to go before someone lying in bed could simultaneously feel feet sinking into sand, a hand resting on a shoulder and the stomach dropping with a boat.
 
 The resorts kept the water. That year they hired more lifeguards and cleaners than software engineers.
+
+**October | Archaeologists on the seabed**
+
+A submersible clearing discarded fishing nets filmed a row of porcelain bowls east of Baiyu. Archaeologists rented six old machines from a fishing cooperative. For three months they went down at slack tide to map hundreds of meters of seabed around a wreck. The steadiest hand on the team belonged to a watch repairer who had never learned to dive. From shore he lifted a small bowl out of the silt.
+
+The most valuable find was a string of black dots the system had twice erased as defective pixels, filling the gaps with sand. A school pupil going through the originals noticed the dots stayed on the same plank across different cameras. Two rows of nail holes showed where the ship had once been repaired.
+
+The archive specifically asked for the unrestored images. They carry the same retention period as the eleven seconds of darkness in Xu’s first print: permanent.
 
 ### 2065
 
@@ -721,7 +886,7 @@ That day the last files from the old clinic went to the city archive. Consultati
 
 Six hours before the typhoon made landfall, Tide, the regional emergency system, recalled two ferries bound for dry dock. The road gave way eleven minutes after the last school bus came down the hill on Baiyu. They counted the names on the evacuation roll three times. All 1,406 accounted for.
 
-On the third morning more than a thousand phones lit up at the shelter.
+Seventy-two hours after the evacuation, more than a thousand phones lit up at the shelter.
 
 > You have reached your destination. Your round trip is complete.
 
@@ -731,7 +896,7 @@ We saw two tickets in the archive from Chen Xiaoman’s morning at the terminal.
 
 Through the speech device behind his ear the old man said he wanted to go back for a few hours. Hadn’t he just signed the relocation papers? He’d signed for six months of temporary housing, he said. He had the cinema key. If nobody turned the water on, what would the patients drink when they got back to the rehabilitation home?
 
-A second record bears the time 7:20. The city ordered island service resumed. Tide refused. A freighter had dragged anchor and struck the river bridge to the north. Only two public ferries could carry critical care ambulances. Each trip to Baiyu took Seven out of reserve for ninety-six minutes. If two ambulances arrived close together the second would wait an extra fifteen minutes on average. Tide invoked a forty-minute stay. Unable to schedule a return within seventy-two hours of evacuation, the ticketing service refunded the unused fare to the original payer, the city.
+A second record bears the time 7:20. The city ordered island service resumed. Tide refused. A freighter had dragged anchor and struck the river bridge to the north. Only two public ferries could carry critical care ambulances. On Baiyu the storm had torn away the floating pier, leaving only the vehicle ramp the ferries used. Each trip to Baiyu took Seven out of reserve for ninety-six minutes. If two ambulances arrived close together the second would wait an extra fifteen minutes on average. Tide invoked a forty-minute stay. Unable to schedule a return within seventy-two hours of evacuation, the ticketing service refunded the unused fare to the original payer, the city.
 
 At eight the review panel upheld the sailing order two votes to one. At 8:03 Chen signed for Seven. Within nine minutes the chief engineer’s wife, the boatswain’s father and the cadet’s sister at university had all been told that sailing today could delay a child on the way to the hospital up north. The engineer’s son had crossed on that very ferry for treatment two years earlier. He asked to be relieved.
 
@@ -755,7 +920,7 @@ Chen called the hospital. Its discharge system had taken the 7:20 order at face 
 
 **4:40 p.m. | Seven sails**
 
-There was a spare boat. The offshore computing campus had once carried a thousand workers on the *Salt Flower*. Now she usually carried two technicians and a van. Charter cost 460,000 yuan a day. The city let the dispatch system sign only up to 120,000. Chartering her had been Tide’s first proposal at 5:17 that morning.
+There was a spare boat. The offshore computing campus had once carried a thousand workers on the *Salt Flower*. Now she usually carried two technicians and a van. Charter cost 460,000 yuan a day. The city let the dispatch system sign for less than 120,000 a day. Chartering her had been Tide’s first proposal at 5:17 that morning.
 
 The empty-container agreement from Singapore finally came in handy. Using its standby clauses, the port bought forty-eight hours of coverage. The two panel members who had voted to sail signed jointly for 920,000 yuan borrowed from the seawall reserve. The engineer returned to duty. After Seven docked, Chen’s father led Zhou through the projection room and opened the valve.
 
@@ -774,6 +939,12 @@ The project lost a year. A university ran scale tests in a wave tank. A shipyard
 ## Part 5: Who Has to Be There · 2067–2076
 
 ### 2067
+
+**April | Baiyu’s first insurance payment**
+
+The first grower to receive an agricultural insurance payment after the typhoon had lost very few strawberries. The settlement covered hiring people to pollinate a strawberry field after the hives washed away. Years earlier the cooperative had cut most of its walking inspections. Its machines logged when each flower opened and recorded a sudden fall in bee numbers as “less interference from flying insects.”
+
+That spring island children and volunteers cleaning the beach planted a strip of flowers along the irrigation channel. The carts still took pictures every day. The new contract called for a weekly photograph of the kind they used to discard. It had to show something besides the crop.
 
 **August | A second exam for the hippocampus trial**
 
@@ -811,6 +982,14 @@ For six weeks residents tapped their phones when water reached their taps. The s
 
 When the city licensed the work, the buyer wanted the research agents included. The university replied that the agents were free to copy. The household records belonged to the residents’ cooperative. Those terms would have to be negotiated separately.
 
+**December | A nut in a lunar storeroom**
+
+A ground station in the Southern Hemisphere donated its lunar construction logs to a university. Before the first long-term crew arrived, haulers had delivered the power equipment, shielding material and three habitation modules. The station announced that the camp was substantially complete. The shift book postponed occupancy by over two months.
+
+A coupling between modules had not seated properly. When Earth saw the arm cross-thread a nut, operators sent a stop order. By the time it arrived the threads were ruined. A spare coupling lay twenty-eight meters away in a case intended for humans. No single machine could hold down both catches and still lift the lid.
+
+The station eventually bought a fixture drawing from a waterworks. Its designer, Zhou Ping, declined a consulting fee. He asked for one photograph in return. He wanted to see which way the maintenance hatch on the Moon opened.
+
 ### 2069
 
 **February | A veto that worked**
@@ -840,6 +1019,18 @@ Machines could dismantle retired units, reclaim the metal, make most locally nee
 Wages, storefronts and spending around the dormitories had helped pay for local buses and schools. Robot shipments doubled while the county prepared to cut the last two evening buses. Counsel from the village factory ownership case brought the two old registers to a budget meeting and proposed trading county land and grid access for shares in the industrial park.
 
 The settlement distributed part of the dividend by years of residence, including migrant workers. The month the first money arrived, three landlords near the park raised rents. The next year residents voted to spend half the dividend buying rental housing.
+
+**November | A planet of a hundred billion robots**
+
+In the budget papers we found the folded sheet from the western village. After thirty years of doubling every eighteen months, ten thousand machines ought to have become 10,485,760,000. An auditor had crossed out the last row. Factories had sold several generations of equipment, stripped old machines and changed products. Nobody could trace that industrial family tree unit by unit.
+
+Another sheet went further. Suppose ten billion people shared a hundred billion working robots, ten per person on average. With power prices reaching zero, someone asked, why bother counting electricity?
+
+The proposal put 30 billion in manufacturing, 20 billion in homes, 15 billion in farming and food, 10 billion each in construction and maintenance and in transport, and 5 billion each in health and care, research and education, and environmental work and space exploration. After studying the list the grid representative asked why anyone would count a dishwasher and a port crane as equivalent loads.
+
+He wrote one hundred billion across the top and asked each industry for average power over a full year, including work, charging losses, standby and downtime. At just ten watts per unit the fleet would draw a terawatt. Over 8,760 hours that came to **8,760 TWh**. At a hundred watts the annual figure rose to **87,600 TWh**, before building factories, refining metals or running computing centers. Six hours of zero-priced midday power could supply the night shift only if somebody stored it.
+
+The county transferred a subsidy from new machines to a refurbishment depot. Most of what went back out in year one consisted of wheels, gearboxes and repaired battery packs. The hundred-billion sheet never made the statistical yearbook. It turned up on the electricians’ final exam.
 
 ### 2071
 
@@ -946,6 +1137,14 @@ Making a bed by machine cost so little that moving one across town hardly paid. 
 
 When the neighboring county applied to join, the park shareholders voted against diluting their equity. Workers could travel freely between counties. The ticket expired at the bridge. The five a.m. bus became the most popular crossing. Most passengers lived on the side without tickets and commuted to jobs in the park. At night they went home on the last two buses the county had almost cut.
 
+**September | An empty hall on Friday night**
+
+After the base tickets arrived, daytime bookings at Shao He’s club overtook evening ones for the first time. The club had three decades of matches to draw on for practice. A whole morning cost very little. Far more people played. From the reservation figures the sports bureau concluded that half the old hall could be converted to temporary flats. Friday evenings were empty.
+
+Inspectors found more than two hundred people inside. Sixteen amateur teams were playing a round robin. Relatives umpired, kept score and collected shuttles. Nobody had switched on a practice machine. The management system had recorded an empty hall.
+
+Shao brought out an old key. Her father had cut a spare while repairing the door. She handed it to the young inspector. Come back at five thirty next Friday, she told him. Whoever gets here first has to put up the nets.
+
 **November | Who could pull the plug?**
 
 Yuan was seventy-six, lived alone and had never married. Before hip surgery she asked a notary to enter three names in her advance instructions. First came the upstairs neighbor with whom she had exchanged home cooking for over twenty years. Second came a niece living elsewhere. Third came a household companion that had gone through four bodies and two changes of voice.
@@ -1015,6 +1214,8 @@ The form still had the box we had started with. This time, after “person on du
 **Starting points for the glasses, touch and computing.** [Display glasses](https://tutorials.xreal.com/docs/glasses/one-series/spec/?__tutorial_locale=manual) include an 87-gram model with a 57° field of view. [Laser retinal scanning](https://retissa-vc.qdlaser.com/en/spec/) takes a different optical route. Both use the eyes rather than writing images directly into the brain. [Haptic gloves](https://haptx.com/gloves-g1/) can press on skin and resist finger closure. [Other gloves](https://weart.it/touchdiverpro-haptics-preorder/) add thermal cues. Neither supplies an external anchor for the whole body. [Interactive generated worlds](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) have been demonstrated on the scale of minutes. The ship, venues, dates and energy accounts are fictional. The [International Energy Agency’s report](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) concerns aggregate data center electricity demand. It makes no promise of twelvefold gains for a particular chip or operator.
 
 **Sexual health, companionship and robots.** The [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-%28stis%29) distinguishes generally curable syphilis, gonorrhea, chlamydia and trichomoniasis from HIV and herpes, which current medicines can manage but not cure. Universal cures are a thought experiment here. All three survey rounds are invented and provide no evidence about real sexual behavior. [Early research on emotional use of chatbots](https://openai.com/index/affective-use-study/) found varied outcomes across users and patterns of use. Associations alone do not establish causation. The [International Federation of Robotics report](https://ifr.org/ifr-press-releases/news/robot-sales-riseagain) describes a market still dominated by specialized machines. It does not predict the adoption dates, dividends or fertility patterns imagined here.
+
+**Courts, building sites and laboratories.** In [the initial published table tennis evaluation](https://ai.sony/archive/sony-ai-announces-breakthrough-research-in-real-world-artificial-intelligence-and-robotics), a robot won three matches against five elite players. In [the badminton study](https://arxiv.org/abs/2511.11218) the 21-hit rally occurred in simulation; hardware results were reported separately. [The one-day building demonstration](https://www.fbr.com.au/view/news-articles/20241125061325) covered walls, not a finished house. [The A-Lab materials study](https://pubmed.ncbi.nlm.nih.gov/38030721/) reported seventeen days of continuous operation. The clubs, construction projects, research programs, prices and fleet sizes in this chronicle are fictional. Eighteen-month doubling was a sales assumption. A hundred billion robots was a separate power scenario, not a point on the same growth curve.
 
 *Related essays: [Repairing the brain without losing its memories](2026-12-26-brain-repair-and-memory-en.md) · [AI in biology and drug research](2026-12-26-model-8-biology-en.md).*
 
