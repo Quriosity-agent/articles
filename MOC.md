@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 长寿与神经科学：大脑维修和记忆连续性
+
+- [[2026-12-26/2026-12-26-brain-repair-and-memory|心脏坏了可以换，大脑能不能一边用一边修？]]
+- [[2026-12-26/2026-12-26-brain-repair-and-memory-en|Can We Repair the Brain Without Losing the Life It Remembers?]]
+
 ## AI 与生物学：从旧数据到临床证据
 
 - [[2026-12-26/2026-12-26-model-8-biology|Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老]]

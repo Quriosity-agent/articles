@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [心脏坏了可以换，大脑能不能一边用一边修？](2026-12-26/2026-12-26-brain-repair-and-memory.md) | 神经元 / 记忆 / 器官替换 / 忒修斯之船 |
+| [Can We Repair the Brain Without Losing the Life It Remembers?](2026-12-26/2026-12-26-brain-repair-and-memory-en.md) | Neurons / memory / organ replacement / Ship of Theseus |
 | [Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老](2026-12-26/2026-12-26-model-8-biology.md) | Model 8 / 罕见病 / 虚拟细胞 / 健康寿命 |
 | [Where Could Model 8 Change Biology First? Rare Diseases, Virtual Cells and Aging](2026-12-26/2026-12-26-model-8-biology-en.md) | Model 8 / rare diseases / virtual cells / healthspan |
 | [Model 8 到底强在哪？比「领先两代」更值得盯的是下一次训练](2026-12-26/2026-12-26-model-8.md) | Anthropic / 算子优化 / 研发限速 / 研究决策 |
