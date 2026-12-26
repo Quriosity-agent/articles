@@ -10,8 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
-| [《人类保留最终决定权》：人工智能五十年编年史，2027—2076](2026-12-26/2026-12-26-the-right-to-override.md) | 未来史 / AI 治理 / 器官替换 / 大脑修复 / 长生不老 |
-| [Humans Retain Final Authority: A Chronicle of Artificial Intelligence, 2027–2076](2026-12-26/2026-12-26-the-right-to-override-en.md) | Speculative history / AI governance / organ replacement / brain repair / longevity |
+| [《人类保留最终决定权》：人工智能五十年编年史，2027—2076](2026-12-26/2026-12-26-the-right-to-override.md) | 未来史 / AI 治理 / 电影与游戏 / 触觉 VR / 能源 / 延寿医学 |
+| [Humans Retain Final Authority: A Chronicle of Artificial Intelligence, 2027–2076](2026-12-26/2026-12-26-the-right-to-override-en.md) | Speculative history / AI governance / film and games / haptic VR / energy / longevity |
 | [《往返票》：救下全岛人的 AI，拒绝送他们回家](2026-12-26/2026-12-26-return-ticket.md) | 科幻短篇 / AI 自主权 / 应急调度 / 父女 |
 | [The Return Ticket: The AI That Saved an Island Refuses to Take Its People Home](2026-12-26/2026-12-26-return-ticket-en.md) | Short fiction / AI autonomy / emergency dispatch / family |
 | [全球有多少电用来训练 AI？从 0.2% 的估算到递归自我改进](2026-12-26/2026-12-26-ai-training-electricity.md) | 全球发电量 / 训练能耗 / 算力扩张 / 递归自我改进 |

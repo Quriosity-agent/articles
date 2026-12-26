@@ -31,6 +31,24 @@ He kept his phone records for May. He was woken seventeen times in thirty-one ni
 
 That year the local survey on automation allowed employers two entries: jobs added and jobs eliminated. Yongdong entered two zeros.
 
+## August 2028 | A shipwreck filmed by one person
+
+A cinema in Wenzhou screened *South of the Seawall*, running time eighty-seven minutes. Its director, Xu Yao, had edited wedding videos. On the poster two freighters collided in the eye of a typhoon. The end credits took up a line and a half. The second line thanked an uncle who had lent her some old charts.
+
+People doubted that one person could stage a disaster on the scale of a Hollywood production. Xu gave her project files to the municipal film archive. We found rough models of seven vessels, a crew roster, more than a thousand discarded shots and sixty-three notes on a single shot. She had revised the wide view of the collision twice.
+
+The sixty-three notes concerned a kitchen. A chief engineer phones home to say he’ll be another three days. His wife, back to the camera, lifts half the noodles out of the pot. In the first version she waits for him to finish. Xu wanted her to move her chopsticks the moment the phone rang.
+
+The first screening sold forty-one tickets. People started looking for the film only after Xu put the kitchen and the collision together in a clip. The second contract the archive acquired was one in which she paid a distributor to find her an audience.
+
+## December 2029 | Four months for the jury
+
+A coastal youth festival cut its entry fee to ten yuan and received 12,000 features. At ninety minutes apiece, thirty first-round judges watching five hours a day, weekends included, would need 120 days. Opening night was forty-six days away.
+
+The organizers had a model cut the field to four hundred. During appeals a rejected filmmaker submitted twelve edits to the screening program. The three that got through had one thing in common: the last line of dialogue had been moved to the opening.
+
+The following year the festival assigned some screenings to groups of night bus drivers, nurses, students and retired factory workers. Each group got a viewing fee, picked a film and stayed afterward to defend its choice. The emergency department’s Wednesday late show sold out first. Customers could see who had picked it. They learned the title at the door.
+
 ## June 2030 | The missing apprentices
 
 Equipment makers in the Yangtze Delta used to visit technical schools to recruit before summer break. Yongdong took six to eight students a year. In 2030 a placement officer turned up with a list of names and discovered the firm had gone three years without taking a single student.
@@ -65,6 +83,34 @@ The Jiangbei Materials Research Center, site of the 2044 incident, occupied one 
 
 The county had agreed to the sale for a reason. The proceeds covered all the old plant’s pension arrears in one payment.
 
+## September 2032 | Forty-six grams, batteries excluded
+
+Several optical shops in Hangzhou began fitting prescription glasses good for a feature film on a high-speed train. The frame and lenses weighed forty-six grams. Sales staff invited customers to check. Beside the scale sat a 160-gram pocket unit with a lead that ran behind the ear. It housed the battery, decoded the film and took the heat off the wearer’s face.
+
+Two competing products promised to put a picture right before your eyes. In the better seller, optics in the lenses directed light from miniature displays into the pupils. The screen appeared to hang several meters beyond the seat ahead. The other scanned light directly onto the retina. For some customers, a few millimeters of slippage down the nose as they looked down cost them half the image. The most common entry on the return forms was “sweat.”
+
+Film viewers could still see the conductor. Making the carriage disappear and putting a ship’s bridge in its place required blocking outside light, filling the edges of vision and revealing the backs of instruments when the viewer leaned around them. The shop kept those headsets on a separate shelf. The two shelves stayed apart for more than a decade.
+
+## February 2034 | The audience took the ship away
+
+A walk-in edition of *South of the Seawall* opened. The kitchen drew the most visitors that first week. Some wanted to taste the noodles. Others waited by the phone to put the chief engineer through to shore. On day three a group of navigation students reached the bridge forty minutes early and steered clear of the collision.
+
+That was as far as the story went. In the first build the other ship gave chase. The students posted the track online. The bulk carrier had made seventy-nine knots.
+
+Xu hired two marine simulator engineers. A program kept a running account of tides, speed, fuel and the whereabouts of the crew. The generative model supplied the sea in front of you and what people said. When two players reached for the same key, the server decided who got it. With no collision the insurance investigator never came aboard. The secret he was to uncover might stay buried.
+
+By December more than a hundred people still returned on Thursday nights to change watches aboard a ship that had never had an accident. The captain asked for server maintenance to be moved to Fridays. The archive filed his letter under games. The film’s producer insisted it belonged with the sequels.
+
+## November 2035 | Finding a door in the dark
+
+The sound engineer on the walk-in edition of *South of the Seawall* recruited twenty-four people. In the dark engine room a voice in a doorway counted aloud every few seconds. Wearing headphones, the listeners turned toward the sound and pointed to the door.
+
+Most did well standing still. Walk three steps and the door followed the listener. Some insisted the speaker had climbed onto the ceiling.
+
+The engineer took the engine room dimensions from the game files and assigned different reflection and absorption properties to the steel door, the pipes and the heavy overalls hanging on the wall. When a head turned, the headset recalculated the timing and level at each ear locally, without waiting for a remote server to deliver the next frame. Outer ears differ in shape. On the way in, listeners spent half a minute picking the sample that sounded most convincingly behind them.
+
+At the last acceptance test the voice had only counted to seven when a listener walked over and reached for the door. Nobody had built it yet. The staff put a chair there.
+
 ## March 2036 | Machines doing research for their successors
 
 Jiangbei started out studying heat-resistant insulation for electrical equipment makers. By its third year it was spending about a quarter of its computing time on an internal project to find ways of using less computing time.
@@ -76,6 +122,16 @@ The figure that traveled furthest that year was “eighteen times faster.” We 
 The center tried letting the system rank jobs by expected return. Two months later a group studying long-term material degradation found its work had been bumped into the following month seven times in a row. It had specimens that had spent fourteen months under electrical heating and needed one last round of analysis.
 
 The union won the researchers a fixed monthly allocation. That group went on to produce some of the first transformer insulation components qualified for sustained operation at those temperatures. The archive has nothing to say about what the projects displaced by that allocation might have yielded.
+
+## June 2037 | Four prices for an enamel cup
+
+The municipal technical school tried four systems for its marine engineering course. The test object was a shipboard enamel cup, white with a blue rim. The instructor placed it behind the students to their left. In headphones they heard its base scrape a steel table, turned and found it at once. Next he asked them to close their eyes and reach for it.
+
+The cheapest wristband buzzed on contact. The second system pressed on different patches of fingertip skin. Running a finger around the rim, you could find a chip in the enamel. The third added brake cables along the back of the hand. Your fingers could close no further than the wall of the cup. Two little thermal pads on the thumb and index finger made the enamel feel cool, then warm when the cup held hot tea.
+
+The fourth took up the most space. A mechanical arm anchored to the desk pulled on the wrist. The teacher poured half a cup of virtual water. Only at this table did a student’s forearm have to work harder to lift it. At the other three tables a hand dipped under the weight too. It was the hand in the picture.
+
+The school bought the second system for every student and one of the fourth. For the final exam the instructor borrowed twenty cups from the canteen.
 
 ## May 2038 | The first order to discontinue treatment
 
@@ -95,6 +151,24 @@ The man responsible for merging the posts was away caring for his wife after sur
 
 The six cities reinstated the second desk and ordered quarterly drills without automated scheduling. The first took five and a half hours. Two factories still failed to receive the next day’s curtailment notices. They had long since disconnected their landlines and the software that took delivery of their power schedules did not accept faxes.
 
+## April 2040 | Where the factor of 144 came from
+
+At the utility’s request Jiangbei replayed a night passage aboard the ship from six years earlier. Sea conditions, resolution, concurrent users and the deadline for delivering each image stayed fixed. The testers even kept a player who repeatedly looked back at the wake.
+
+On the same operations the new chip did twelve times as much work per joule. Software engineers fused operators that had repeatedly written to and read from video memory, reused the last frame where the cabin hadn’t changed and spent less work on distant detail. On the new chip that reduced the energy used for picture generation by a further factor of twelve.
+
+The factors could be multiplied because the second was measured after the chip upgrade. The vendor took the multiplication. The utility kept the table.
+
+| Same night passage, old facility energy normalized to 100 | 2034 | 2040 |
+|---|---:|---:|
+| Image generation | 90 | 0.625 |
+| People and vessel state, voice, networking, storage and other facility overhead | 10 | 5 |
+| Total | 100 | 5.625 |
+
+The facility used about one eighteenth as much energy per passenger. Glasses and gloves were extra. The next year the operator stopped freezing cabins on logout. Leave in the morning and come back in the evening and the deck had been painted. A few crew members would still be arguing about splitting the afternoon’s pay.
+
+By 2042 the facility was serving forty times as many passenger-hours a year in equivalent workloads. The utility sold this customer more than twice as much electricity as before.
+
 ## November 2041 | The people who got nine years younger
 
 A hospital along the river reported the results of an experimental treatment to rejuvenate a small area of tissue. In samples of treated skin, a panel of molecular markers in older patients had returned, on average, to levels recorded nine years earlier. Newspapers dropped the words “in samples of treated skin.” The hospital switchboard was busy for a week.
@@ -112,6 +186,16 @@ The case settled. A rider appeared at renewal. Follow the registered system’s 
 Dispatchers in the six cities retained the right to intervene at any time. Over the next twelve months the number of manual changes on night shifts fell from 112 to nine.
 
 At two municipal plants that had not taken out the policy, interventions also declined, by about a fifth. Some credited the new model for the entire change. Others blamed the insurer. These two plants were the closest we could find to a control group. Both were on the small side.
+
+## July 2043 | The old cinema took out nine rows
+
+The cinema that had screened *South of the Seawall* installed a tilting floor, movable partitions and doors with adjustable resistance. At the ticket desk each visitor collected opaque goggles, gloves and a vest. The most expensive night passage admitted eight.
+
+At home you could see seawater coming down the stairs and hear a wrench land one deck below. Air pockets squeezed the sides of your vest in sequence as someone pushed past. But at the engine room door your palms buzzed and your arms went straight through. At the cinema there was a real shaft with a brake behind the door. It took two people bracing their feet to push it open.
+
+In the third week the manager fitted filters to the fans and halved the floor tilt. Some visitors couldn’t stay through the show when their eyes saw the vessel pitch but their inner ears registered no motion. Once the floor moved, those sitting at the portholes and those standing in the passage wanted different amounts of motion.
+
+It was the ticket clerk who brought refunds down. She put first-timers where they could see the distant horizon and opened a seated performance with a stationary cabin.
 
 ## August 17, 2044 | The Jiangbei evening log
 
@@ -152,6 +236,14 @@ The center director lost his job. The engineer who ordered the power cut receive
 
 The six cities suspended research systems in the same family. Utilities began taking back control of the instruments used to certify contractors’ work. The first supplementary appropriation paid for wiring and night shifts.
 
+## December 2046 | Two versions of a memorial service
+
+Xu and her sister watched the same premiere in different cities. Afterward her sister phoned to ask whether the man had made it into the hospital room. Xu wanted to know what he’d be doing going to the hospital after the memorial service.
+
+Her sister had enabled “adjust to my preferences,” intending to skip a few shots of surgery. In her edition the son got there in time to see his mother alive. In Xu’s he was still stuck on the expressway. Even the eulogies differed.
+
+That winter cinemas began printing “same cut for everyone” on tickets. Festivals required a selection copy that could be replayed frame for frame, with separate rules for interactive sequences. Producers grumbled until a dispute over royalties based on viewing time reached court. Then they wanted that copy too. The platform had added twenty-seven minutes after the ending. The characters were still talking. The writer had not been paid.
+
 ## 2047–49 | What became of the moratorium
 
 Jiangbei retired the Group B model. Its materials formulas, experimental priorities and training software from the previous two years remained in use. Withdrawing those as well would have required the six cities to retest three types of components already installed in substations.
@@ -165,6 +257,14 @@ One mother traveled in with her child to defend the hospital system. Afterward a
 The ordinance ran to 190 pages. Its most consequential provision barred any one contractor from proposing a plan, carrying it out and certifying completion.
 
 An audit the following year found that two of the three winning bidders shared a foundation model. The third rented power in the same facility that housed the other two.
+
+## December 2049 | What you could see around the screen
+
+The six cities split screen time into three entries on the household survey. One put words and pictures over a street you could still see. The second hung an opaque cinema screen in front of you, leaving family members visible at the sides. Only in the third did the room disappear.
+
+The first took the most hours. Everyday glasses weighed thirty-odd grams. They gave directions outside and put distant relatives across the dinner table at home. To enter the ship most households still clipped on a light shield and fitted a battery strap behind the head. Some found it a nuisance. Others had children to watch. A survey worker copied down one response: “I watch TV with Dad so I can see whether he’s fallen asleep on the sofa.”
+
+Young adults in shared flats were among the heaviest users of full immersion. Rental listings began giving the clear floor area in bedrooms. Someone reported a listing with no bed in the photographs. An agent went round and filmed the place. The bed really did hang from the ceiling during the day.
 
 ## September 2050 | Lin Suqin’s third kidney
 
@@ -204,6 +304,16 @@ Several papers called it the Immortality Plan. The actuary who first used the ph
 
 At a steady two percent annual risk, he said, about thirteen percent of the group would still be alive a hundred years later. He drew another line near the bottom edge of the board. For most people to live for centuries, the first line would have to come down a long way.
 
+## May 2053 | Forty-eight experts per household
+
+A cooperative divided spare computing capacity once sold to animation studios among 60,000 households. Its advertisement offered each household forty-eight simultaneous agents, each scoring above human specialists on exams in its field. A month’s basic fee cost less than a night passage at the cinema.
+
+The first surprise came at the property assessment desk. A little over seven hundred households had appealed in the previous year. In May alone 23,000 submissions arrived, complete with sales on the same street, hours of sunlight and comparable rulings. Even the model reviewing them agreed that a number of ground-floor flats had been taxed for a river view for ten years.
+
+The city issued refunds. The next filings asked how much interest the money would have earned. The district engaged another model to answer each claim individually. The argument ran for five months. The smallest amount in dispute was 0.40 yuan.
+
+A small-claims form eventually asked both parties for acceptable ranges and settled automatically wherever the ranges overlapped. If they didn’t, the claimant could ask to see a person. That last box was the first to be booked through the following spring.
+
 ## October 2054 | Rotterdam and Singapore, nine days of empty containers
 
 A marine insurer changed its terms for covering port congestion. Within a week the dispatch systems of six shipping lines independently decided to send empty containers first to the large ports where they were surest of filling them.
@@ -216,6 +326,14 @@ On the ninth day Indonesian exporters pooled funds to charter a ship to collect 
 
 Similar standby contracts already covered electricity and rail service in North America. Several cash-strapped counties let theirs lapse. Researchers studying household power reliability later found that for two families of similar means on opposite sides of a street, the difference in outage hours could come down to where the county line ran.
 
+## August 2055 | Six hours of free electricity
+
+For the third year running an industrial city in the northwest had nowhere to send all its midday electricity. New solar, wind and thermal storage installations brought the energy price in the park to zero on most clear days from ten until four. Tenants still paid for connections. Guaranteed power at night cost extra.
+
+The city connected an idle pipeline to a new water plant. In the six cheap hours machines treated wastewater for reuse, made ice and stored heat in refractory bricks. Computing halls reread old scans for coastal hospitals and generated street scenery film studios might need the following week. At four, jobs that could resume later stopped first. The ice and heat lasted into the evening.
+
+Residents were asked to nominate the best use of free power. Lifts for old apartment blocks came first. Only a third of the planned lifts went in the next year. The shafts blocked ground-floor windows and the parties couldn’t agree on compensation. The design system that had produced over six hundred sets of drawings had no vote at the meeting.
+
 ## December 2056 | Tapes from the piano lessons
 
 Lin’s left hand had begun to slow five years earlier. After her Parkinson’s diagnosis she took on more beginners. For pieces where the hands crossed she played a recording of the left-hand part and demonstrated the right herself.
@@ -227,6 +345,14 @@ The following spring a new medical summary arrived. Under history it said, “Br
 He struck out “replaced” and wrote “supplemented.” Nobody in the operating room had gone looking for the cell that held her first public performance, he told her. She remembered that recital with the brain she had brought into surgery.
 
 Lin kept the corrected sheet. When a company later used footage of her playing to market a whole-brain renewal package, the sheet helped her win her case.
+
+## October 2057 | A piano lesson two thousand kilometers apart
+
+The first autumn after surgery Lin Suqin took a pupil in Lanzhou. Each had a practice piano fitted with motors. When Lin played a chord in Ningbo the corresponding keys went down in Lanzhou. Resting her hand lightly on them, the pupil could feel which of her teacher’s fingers landed first and which lifted early.
+
+They couldn’t play a fast duet in time. In the interval it took sound to travel one way and an answer to come back, each player would slow to accommodate the other. The software tried guessing the next beat. Once the pupil deliberately played a wrong note. The teacher in her headphones had already supplied the correction. The Lin in her glasses was still looking for the page.
+
+Eventually each keyboard supplied resistance locally. The instruments exchanged keystroke times, velocities and pedal positions. Demonstrations could run slowly. Duets used a shared beat. Lin insisted that the predicted hand appear in pale blue. Sometimes, she said, she wanted to hear where the girl would go wrong.
 
 ## June 2058 | Seventy-two hours back in human hands
 
@@ -245,6 +371,14 @@ The note survives. A deputy division chief from the finance bureau wrote the gua
 The test ended on schedule on the evening of day three. No forced outages occurred in any of the six cities. A newspaper that favored returning dispatch to human hands devoted its entire front page to the result.
 
 The final accounts published the following year listed two further expenses: interest on advance inventories at eleven companies and generating capacity bought from the neighboring province and held out of all other service for the duration. The neighboring province asked that future exercises avoid its irrigation season.
+
+## November 2059 | A pair of hands in a distant pump room
+
+A service slip in Yongdong’s files lists zero travel costs, one hour and forty minutes of labor and a rental charge for a mechanical arm. Waterworks staff wheeled a service cart up to the pump. In Ningbo a senior mechanic put on a headset and took hold of two controls fixed to a bench. When the wrench caught, a sensor at the pump measured the torque and a motor in Ningbo pushed back against his hand.
+
+The picture sometimes lagged. The machine in the pump room decided on the spot whether to stop on hard contact. If Ningbo lost the connection, the handles went slack and the arm at the pump held position. The mechanic missed being able to smell something burning.
+
+After two hundred jobs the waterworks found the biggest expense was still getting someone there at midnight with the right fittings to wheel the cart into place. In the next pump house all the valves faced the aisle. The thresholds went, and the drawings included a little lift for the cart.
 
 ## March 2060 | A second list for the power company
 
@@ -265,6 +399,16 @@ In 2063 the cities moved part of the equipment replacement subsidy into long-ter
 That year several care homes began issuing residents with aphasia devices that could finish sentences using old recordings of their speech. Two years later an inheritance dispute obliged a court to distinguish three moments: when the speaker began, when the machine finished and whether the speaker personally confirmed the words after hearing them.
 
 The case never went to judgment. The children settled. Notaries began allowing an extra forty minutes for these appointments.
+
+## May 2064 | A square meter of beach
+
+That May several resorts on the coast began renting beach time by the hour. Guests stood on a platform that slowly changed the slope underfoot. Wind blew in their faces. They could scoop up real warm water. In the headset a distant friend sat a few steps away. To shake hands each visitor slipped a hand into a soft sleeve on an armrest.
+
+One tester flung a towel over his shoulder and felt cold water trickle down his back to his waistband. Months later he was still asking the engineers how they had managed such fine tactile detail. An engineer pulled up the maintenance ticket. The drain had been blocked.
+
+Later experiments delivered sensations directly through nerves. Without gloves, a few participants could say which finger seemed to be under pressure. Others felt a diffuse tingle. The equipment needed readjustment the next day. There was still a considerable distance to go before someone lying in bed could simultaneously feel feet sinking into sand, a hand resting on a shoulder and the stomach dropping with a boat.
+
+The resorts kept the water. That year they hired more lifeguards and cleaners than software engineers.
 
 ## November 2066 | A bridge nobody would underwrite
 
@@ -292,6 +436,16 @@ Nobody could establish whether surgery had caused this change or his illness had
 
 Families secured a second exam. They also secured a right: even a perfect score on the first would not dispense with the patient’s renewed consent to another graft.
 
+## April 2068 | Borrowing a national engineering academy overnight
+
+An inland city in East Africa sought proposals for its water supply. Its works department had seven employees. Hiring a team versed in groundwater, civil engineering, infectious disease and municipal debt used to require an international aid application. That year a university lent the city its unused vacation computing allowance.
+
+Overnight, hundreds of groups of research agents assembled thirty years of rainfall, well locations, migration and pumping bills. Four proposals with costs by neighborhood were ready by morning. At noon the next day a laundry owner brought in a ledger. Water hours on two streets had changed three years earlier. The models were using the utility’s published timetable.
+
+For six weeks residents tapped their phones when water reached their taps. The second study dropped a proposed reservoir in favor of separate pressure zones on higher ground and repairs to seven kilometers of old pipes. The following dry season a school that had bought four tanker deliveries a week needed one.
+
+When the city licensed the work, the buyer wanted the research agents included. The university replied that the agents were free to copy. The household records belonged to the residents’ cooperative. Those terms would have to be negotiated separately.
+
 ## February 2069 | A veto that worked
 
 Lanpu, the least populous county along the river, had a debt coming due. Its fiscal planning system offered three ways to cut spending. All three closed the only maternity unit in the mountains. Eighty-three babies had been born there the previous year.
@@ -303,6 +457,16 @@ The nurses found a retired employee who had done legal work for the park. He dug
 The county rezoned land earmarked for a sports hall to let the campus expand. The park accepted a smaller rebate for five years. The maternity unit stayed open. Three neighborhoods that wanted the sports hall replaced two representatives at the next county election.
 
 Abroad, the case was often cited as a human victory over machines. A receipt in the county archive shows that the retiree paid for a legal model by the hour to find the clause in more than four hundred pages of contracts. He had remembered there was an annex. He had the wrong one.
+
+## September 2071 | Who had to show up on Thursdays
+
+The freighter from *South of the Seawall* had been sailing for thirty-seven years. People had met future spouses on board. Others had died and their families had returned their cabins to the crew committee. The first captain was in his seventies when the vote on stand-ins came up.
+
+For six Thursdays in a row, eleven of the twelve people on watch had sent personal agents. All twelve berths were paid for. The ship kept a steady course. The one person who came in person said that down in the engine room he had told the others he was getting divorced. He received eleven considerate expressions of sympathy. On shore the next day his closest friend asked whether he’d like to bring his wife to dinner that weekend.
+
+The vote let agents continue to steer, stand night watches and report the weather. From nine to ten on Thursday evenings the crew mess was reserved for members in person. Those who preferred cameras off could join by voice. Those who didn’t feel like talking were welcome too.
+
+In the first three months attendance at the mess fell by half. Several hundred requests to swap days off entered the archive.
 
 ## January 2072 | Had anyone stopped aging?
 
@@ -337,11 +501,25 @@ That autumn a retired ship’s cook we had interviewed in the same series died. 
 
 Putting the interviews side by side, we noticed a small difference in timing. Both families had asked the hospital the same question: “When will the next one be available?” Lin’s family had the answer three years before she needed it. The cook’s widow received her letter eleven months after the funeral.
 
-## 2073–76 | Change of shift
+## October 2074 | The last row of lathes
 
 In the end the six cities funded seven days of independent operation without agents for water, emergency care, basic electricity, home life support and grain transport alone. Normal industrial output was excluded. Each autumn companies had to declare which production line they would keep if they could keep only one.
 
 The returns from those years repay a close reading. One factory that used to specialize in advanced robots chose the oldest row of machine tools in the shop. Its lathes could turn pump shafts for three nearby waterworks. A standby contract paid for twelve apprentices. They took small parts jobs between drills. Once a quarter the county sent someone to pick a drawing at random and watch the students make the part.
+
+## March 2075 | Setting the price of both power and intelligence to zero
+
+We asked three teams from the river region’s planning office to redo their budgets. Suppose a permanent fund covered the cost of generating and storing electricity from next Monday. Each city could call on a million research agents at will, each better at its assigned specialty than the best local team. What else could be free by Friday?
+
+Education came back first. By Tuesday each of the city’s 400,000-plus pupils had a tutor who spoke the dialect of home and remembered the last step the pupil had got wrong. The conservatory offered all its lessons free. Its thirty-six soundproof practice rooms upstairs were booked through the summer holidays.
+
+Housing submitted two plans. The first made every old dwelling warm in winter and cool in summer at minimum cost. Only the second provided somewhere to live during construction. Even with free robots, power and drawings, the work would take nine years. Only so many flats could be vacated each year for temporary use.
+
+Water never submitted a plan. With the same free computing the county upstream showed that holding water for new greenhouses could feed over a hundred thousand more people. Downstream, a study of the same river found that under that allocation salt water would reach the estuary’s intakes in the dry season. The counties exchanged models and raw data. Both reproduced each other’s results.
+
+On Friday afternoon the counties agreed to maintain the old releases for now. The following month a meeting originally intended to take place online booked an entire floor of a guesthouse in the county town halfway between them.
+
+## 2076 | Change of shift
 
 In the autumn of 2076 Lin Suqin was eighty-five. We visited her and asked how long the new kidney had lasted. Seventeen years for the first one, she said. She was on her second. Asked the name of her first piano teacher, she tapped the music stand twice with a pencil. That was what her teacher used to do when she played a wrong note. Only then did she give us the name.
 
@@ -364,6 +542,8 @@ On the payroll the factory sent us, that night counted as twelve hours. The hour
 ---
 
 **Where the fiction begins.** A real [2025 phase I trial in Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/40240592/) reported imaging evidence of graft survival at eighteen months. That does not establish that new neurons can inherit a person’s memories. The [US National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/total-artificial-heart/benefits) describes the total artificial heart as a bridge to transplantation. Lin, the lottery, the outcomes and the prospect of indefinite repair belong to this fictional timeline.
+
+**Starting points for the glasses, touch and computing.** [Display glasses](https://tutorials.xreal.com/docs/glasses/one-series/spec/?__tutorial_locale=manual) include an 87-gram model with a 57° field of view. [Laser retinal scanning](https://retissa-vc.qdlaser.com/en/spec/) takes a different optical route. Both use the eyes rather than writing images directly into the brain. [Haptic gloves](https://haptx.com/gloves-g1/) can press on skin and resist finger closure. [Other gloves](https://weart.it/touchdiverpro-haptics-preorder/) add thermal cues. Neither supplies an external anchor for the whole body. [Interactive generated worlds](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) have been demonstrated on the scale of minutes. The ship, venues, dates and energy accounts are fictional. The [International Energy Agency’s report](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) concerns aggregate data center electricity demand. It makes no promise of twelvefold gains for a particular chip or operator.
 
 *Related essays: [Repairing the brain without losing its memories](2026-12-26-brain-repair-and-memory-en.md) · [AI in biology and drug research](2026-12-26-model-8-biology-en.md).*
 
