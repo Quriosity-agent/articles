@@ -45,11 +45,11 @@ He kept his phone records for May. He was woken seventeen times in thirty-one ni
 
 That year the local survey on automation allowed employers two entries: jobs added and jobs eliminated. Yongdong entered two zeros.
 
-**August | A shipwreck filmed by one person**
+**August | One woman makes a shipwreck**
 
 A cinema in Wenzhou screened *South of the Seawall*, running time eighty-seven minutes. Its director, Xu Yao, had edited wedding videos. On the poster two freighters collided in the eye of a typhoon. The end credits took up a line and a half. The second line thanked an uncle who had lent her some old charts.
 
-People doubted that one person could stage a disaster on the scale of a Hollywood production. Xu gave her project files to the municipal film archive. We found rough models of seven vessels, a crew roster, more than a thousand discarded shots and sixty-three notes on a single shot. She had revised the wide view of the collision twice.
+People doubted that one person could stage a disaster on the scale of a Hollywood production. Xu gave her project files to the municipal film archive. The seven ships existed only as rough models. The sea, the typhoon and every person on screen were generated. We also found a crew roster, more than a thousand discarded shots and sixty-three notes on a single shot. She had revised the wide view of the collision twice.
 
 The sixty-three notes concerned a kitchen. A chief engineer phones home to say he’ll be another three days. His wife, back to the camera, lifts half the noodles out of the pot. In the first version she waits for him to finish. Xu wanted her to move her chopsticks the moment the phone rang.
 
@@ -110,6 +110,16 @@ Doctors encountering a rare inherited illness used to wait for colleagues elsewh
 The first finding to change clinical practice came from the random sample. The model had ranked an old drug near the bottom because it had grouped together children with similar symptoms but different underlying illnesses.
 
 The pharmacy kept the old laundry logbook. Page one gives the number of samples the machines could examine overnight. Tucked into the fourth year is a letter asking if families in the trial would be able to make their follow-up visits during the school holidays. The parents needed to buy discounted train tickets in advance.
+
+**November | Sixteen night shifts canceled**
+
+A transport firm that worked location shoots in Wenzhou sold its last two lighting trucks to a wedding company. The owner had expected the two boys who rode along to lose their jobs first. The year before he’d seen a prototype unload a truck, hoist a light to a third-floor window and pack everything away at dawn.
+
+We found the last booking he lost. A television drama about smuggling on the coast had reserved sixteen nights. First they canceled twelve nights of boat chases, then the four nights of questioning on the quay. The production manager wrote on the refund slip that the questioning had to take place in the same harbor as the chase. Which port, the owner asked. He could send the trucks there.
+
+“We drew that harbor ourselves.”
+
+When the series aired, he watched episode six twice. The police car that was supposed to have driven past his depot looked real down to the reflection of a breakfast stall in the window. The couple who used to set up outside his gate to feed the night crews lost the job too.
 
 ### 2032
 
@@ -277,6 +287,16 @@ The man responsible for merging the posts was away caring for his wife after sur
 
 The six cities reinstated the second desk and ordered quarterly drills without automated scheduling. The first took five and a half hours. Two factories still failed to receive the next day’s curtailment notices. They had long since disconnected their landlines and the software that took delivery of their power schedules did not accept faxes.
 
+**June | The actors still came. Nobody sent a car.**
+
+The municipal film archive acquired a batch of old call sheets. We picked two forty-episode family dramas made ten years apart by the same company. On the first, the two leads had to be in the same place on seventy-three days. On the second, two afternoons. The actress had booked the mahjong room downstairs in her apartment complex.
+
+The director showed us the raw footage of a divorce scene. Across a mahjong table the couple divided up the furniture. Every time he named something she said fine. At the rice cooker she suddenly asked, “Do you know how to use it?” He laughed. So did she. It took them a while to get going again.
+
+On television they sat in a half-dismantled kitchen. A train passed on an elevated track outside. The laughter survived intact, along with the nineteen seconds afterward when neither would speak first. The actress had licensed the performance for that scene alone. Later the company had another couple splitting up a household. Were those nineteen seconds for sale?
+
+“Who am I divorcing this time?” she wrote back.
+
 **October | An expired green light**
 
 As new vaccines and long-acting preventives entered public coverage, several infections once feared for life became uncommon among young adults in the six cities. Dating services introduced a green light. If both parties opted in, each could see whether the other had cleared a specified panel at their last test.
@@ -376,15 +396,37 @@ At two municipal plants that had not taken out the policy, interventions also de
 
 ### 2043
 
-**March | Xu Yao goes back to sea**
+**March | Xu Yao’s first call sheet for a day at sea**
 
-For her second shipwreck Xu rented a retired ferry. Four dollies carried cameras down the deck, two arms raised and lowered lights and a tethered underwater unit filmed the hull from below. A shop made boots and raincoats overnight to the stand-ins’ measurements. The tax office wanted to know why a one-person film crew had issued twenty-seven labor vouchers. Xu produced the roster: captain, engineers, dive safety officer, harbor pilot, workers closing a road and someone on shore watching the tide with authority to stop the shoot.
+After fifteen years of making films about the sea, Xu Yao sent out her first call sheet for a shoot offshore. Twenty-seven retired ferry hands were to report to the old landing at Haicen Port at six in the morning, in their own clothes, with ID. A final line was addressed to their families. Anyone who changed their mind would still get a ride home.
 
-The audience favorite was a table sliding down the deck and scattering a stack of empty crates. The project files held dozens of simulated collisions. Xu used the real one. The strawberry crates hadn’t been washed properly. Seawater drew a pale red streak along the deck.
+Xu had spent a few thousand yuan generating her first film. This one cost 4.7 million. The three biggest bills were for chartering the old ferry from the breaker’s yard, dry-docking her for repairs and insuring a single voyage with passengers. Both cameras were borrowed. Xu mounted one on the afterdeck and carried the other.
+
+An investor had seen the digital reconstruction of the entire ferry. Couldn’t they save the expense of the voyage and bring the men to a studio? Xu played him the voice message from the retired chief engineer who had approached her about the film.
+
+“Xu, we’d like to make the run to Baiyu one more time. Could you get it on film while we’re at it?”
+
+All twenty-seven came. The port authority sent Chen Xiaoman to take the helm. The men still called her the projectionist’s little girl. Just as the first line went over the bollard at Baiyu, an old man dragged two stacks of empty crates across the afterdeck. Strawberry juice on the bottoms left two pale red streaks on the wet deck. He stood there a moment longer and waved twice behind him with his right hand.
+
+Xu sent him the clip and asked about the gesture. In the old days, he said, when the first ferry reached Baiyu the vegetable sellers came aboard just as the milkman was wheeling his bicycle off. You had to clear a path. The wave meant to come down backward. Front wheel first and the glass bottles would tip out.
+
+There was no freight aboard that day. The milkman had been dead eleven years.
+
+The distributor printed a line on the poster: “All twenty-seven people you see on screen were aboard that day.” The archive received the original footage, the passenger list and a record of a refund issued two months later.
+
+**May | Two tickets**
+
+The man who moved the crates took his daughter to the premiere. The cinema booked them into the most expensive edition, the one you could walk into. His daughter took one step sideways on deck and found herself looking straight into her father’s face.
+
+He remembered Xu crouching behind him and the other camera mounted at the stern. At the box office he said, “Nobody got my face in that shot.”
+
+The cinema gave them their money back. The next day they returned and bought the two cheapest tickets for a conventional screening. On screen the old man, his back to them, raised his right hand. His daughter raised hers to see if she had the gesture right. As a child she’d crossed on the crossbar of the milkman’s bicycle.
+
+That month the ticket site moved the fine print about live footage up beside the price. The original could be cut and brightened. You couldn’t walk where the cameras hadn’t seen. The reconstruction still cost the most and sold out on weekends. The ticket clerk who told us this story said the hardest part was explaining why the real ferry was the one you couldn’t board.
 
 **July | The old cinema took out nine rows**
 
-The cinema that had screened *South of the Seawall* installed a tilting floor, movable partitions and doors with adjustable resistance. At the ticket desk each visitor collected opaque goggles, gloves and a vest. The most expensive night passage admitted eight.
+The Wenzhou cinema that had screened *South of the Seawall* installed a tilting floor, movable partitions and doors with adjustable resistance. Xu’s fictional freighter was running night passages again. At the ticket desk each visitor collected opaque goggles, gloves and a vest. The most expensive night passage admitted eight.
 
 At home you could see seawater coming down the stairs and hear a wrench land one deck below. Air pockets squeezed the sides of your vest in sequence as someone pushed past. But at the engine room door your palms buzzed and your arms went straight through. At the cinema there was a real shaft with a brake behind the door. It took two people bracing their feet to push it open.
 
@@ -1044,7 +1086,7 @@ The vote let agents continue to steer, stand night watches and report the weathe
 
 In the first three months attendance at the mess fell by half. Several hundred requests to swap days off entered the archive.
 
-That year Xu gave the original production watch list to the Baiyu cinema. It had four columns: aboard, ashore, covering for and whom to call in an emergency. Over thirty-seven years the crew had replaced the fictional names in the last column with real telephone numbers.
+That year Xu gave the Baiyu cinema the watch list from the walk-in edition’s maiden voyage. It had four columns: aboard, ashore, covering for and whom to call in an emergency. Over thirty-seven years the crew had replaced the fictional names in the last column with real telephone numbers.
 
 **December | A second child**
 
