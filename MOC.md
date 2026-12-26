@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 音频工作室：转录、分轨与工程修改
+
+- [[2026-12-25/2026-12-25-muse-audio-tools|给 Muse 装六个音乐工具之前，先看你手里的文件]]
+- [[2026-12-25/2026-12-25-muse-audio-tools-en|Before You Give Muse Six Music Tools, Check the File]]
+
 ## Model 8：AI 研究效率与递归改进
 
 - [[2026-12-26/2026-12-26-model-8|Model 8 到底强在哪？比「领先两代」更值得盯的是下一次训练]]
