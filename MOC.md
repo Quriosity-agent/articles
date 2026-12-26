@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Model 8：AI 研究效率与递归改进
+
+- [[2026-12-26/2026-12-26-model-8|Model 8 到底强在哪？比「领先两代」更值得盯的是下一次训练]]
+- [[2026-12-26/2026-12-26-model-8-en|Where Is Model 8 Stronger? Watch the Next Training Run]]
+
 ## 嵌入式语音：桌宠、待机与通话延迟
 
 - [[2026-12-25/2026-12-25-openai-live-esp32|30 元的 ESP32 就能做 AI 桌宠？先看它待机时还在传什么]]

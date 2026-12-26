@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-26
+
+| 文章 | 主题 |
+|------|------|
+| [Model 8 到底强在哪？比「领先两代」更值得盯的是下一次训练](2026-12-26/2026-12-26-model-8.md) | Anthropic / 算子优化 / 研发限速 / 研究决策 |
+| [Where Is Model 8 Stronger? Watch the Next Training Run](2026-12-26/2026-12-26-model-8-en.md) | Anthropic / kernels / research automation / recursive improvement |
+
 ## 📅 2026-12-25
 
 | 文章 | 主题 |
