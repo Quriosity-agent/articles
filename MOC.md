@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 三维制作：可复现渲染与镜头验收
+
+- [[2026-12-18/2026-12-18-astra-3d-studio|为什么做 72 帧动画要先渲染 73 帧？读懂 Movez 的 Astra 3D 工作室]]
+- [[2026-12-18/2026-12-18-astra-3d-studio-en|Why Render 73 Frames for a 72-Frame Loop? Inside Movez’s Astra 3D Studio]]
+
 ## AI 与生物医药：临床证据和研发效率
 
 - [[2026-12-25/2026-12-25-programmable-medicine|达里奥看好多肽、mRNA 和 CAR-T，哪一条最能证明 AI 的价值？]]

@@ -120,6 +120,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [为什么做 72 帧动画要先渲染 73 帧？读懂 Movez 的 Astra 3D 工作室](2026-12-18/2026-12-18-astra-3d-studio.md) | Three.js / Blender / Unreal / 镜头验收 |
+| [Why Render 73 Frames for a 72-Frame Loop? Inside Movez’s Astra 3D Studio](2026-12-18/2026-12-18-astra-3d-studio-en.md) | Three.js / Blender / Unreal / shot review |
 | [Humanoit 1.1：脚跟落地那一刻，动画为什么容易穿帮？](2026-12-18/2026-12-18-humanoit-feet.md) | Humanoit / 足底接触 / 解剖绑定 / 局部烘焙 |
 | [Humanoit 1.1: What Gives Away an Animated Foot When the Heel Lands?](2026-12-18/2026-12-18-humanoit-feet-en.md) | Humanoit / ground contact / anatomy binding / selective baking |
 | [Rattle 会取代 Rust 吗？AI 写完代码，谁来证明它写对了？](2026-12-18/2026-12-18-rattle-verification.md) | Rattle / Rust 方言 / 编译与证明成本 / 线上回放 |
