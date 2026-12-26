@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 程序化材质与游戏渲染
+
+- [[2026-12-26/2026-12-26-matsynth-procedural-materials|Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？]]
+- [[2026-12-26/2026-12-26-matsynth-procedural-materials-en|Matsynth Fits a 28 MB Pavement Into 85 KB. What Does the GPU Still Have to Draw?]]
+
 ## 游戏源码移植：NSD3Recomp 与《暗黑破坏神 III》
 
 - [[2026-12-26/2026-12-26-nsd3recomp-source-port|NSD3Recomp 拆解：暗黑 3 的 34,812 个函数都匹配了，为什么还不能下载即玩？]]

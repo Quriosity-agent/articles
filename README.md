@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？](2026-12-26/2026-12-26-matsynth-procedural-materials.md) | 程序化材质 / Rust / PBR / 纹理压缩 / 地表交互 |
+| [Matsynth Fits a 28 MB Pavement Into 85 KB. What Does the GPU Still Have to Draw?](2026-12-26/2026-12-26-matsynth-procedural-materials-en.md) | Procedural materials / Rust / PBR / Texture compression / Interactive ground |
 | [NSD3Recomp 拆解：暗黑 3 的 34,812 个函数都匹配了，为什么还不能下载即玩？](2026-12-26/2026-12-26-nsd3recomp-source-port.md) | 游戏移植 / 反编译 / Apple Silicon / Metal / 完整性检查 |
 | [Inside NSD3Recomp: 34,812 Matching Functions, but Where Is the Game?](2026-12-26/2026-12-26-nsd3recomp-source-port-en.md) | Source ports / Decompilation / Apple silicon / Metal / Release audit |
 | [《人类保留最终决定权》：人工智能五十年编年史，2027—2076](2026-12-26/2026-12-26-the-right-to-override.md) | 五部合订本 / AI 与社会 / 具身智能 / 运动与劳动 / 沉浸娱乐 / 延寿 / 亲密关系 |
