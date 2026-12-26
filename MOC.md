@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 基础设施：电力、训练算力与递归自我改进
+
+- [[2026-12-26/2026-12-26-ai-training-electricity|全球有多少电用来训练 AI？从 0.2% 的估算到递归自我改进]]
+- [[2026-12-26/2026-12-26-ai-training-electricity-en|How Much of the World’s Electricity Trains AI? From a 0.2% Estimate to Recursive Self-Improvement]]
+
 ## 长寿与神经科学：大脑维修和记忆连续性
 
 - [[2026-12-26/2026-12-26-brain-repair-and-memory|心脏坏了可以换，大脑能不能一边用一边修？]]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title>How much electricity goes to training?</title>
+<rect x="0" y="0" width="1200" height="760" fill="#f9faf7"/>
+<text x="50" y="57" font-size="23" fill="#b44121" font-weight="700" text-anchor="start">2026 SCENARIOS    /    NOT METERED DATA</text>
+<text x="48" y="127" font-size="48" fill="#142f38" font-weight="700" text-anchor="start">How much electricity goes to training?</text>
+<text x="50" y="181" font-size="24" fill="#435a65" font-weight="500" text-anchor="start">Fixed inputs: training to inference compute 1 : 2, AI 195 TWh, world generation 33,000 TWh.</text>
+<rect x="50" y="220" width="1100" height="2" fill="#142f38"/>
+<text x="50" y="273" font-size="23" fill="#435a65" font-weight="650" text-anchor="start">Energy ratio</text>
+<rect x="251" y="254" width="19" height="19" fill="#0d7473"/>
+<text x="281" y="272" font-size="23" fill="#142f38" font-weight="600" text-anchor="start">Training</text>
+<rect x="447" y="254" width="19" height="19" fill="#d9e3e7"/>
+<text x="477" y="272" font-size="23" fill="#142f38" font-weight="600" text-anchor="start">Inference</text>
+<text x="1149" y="273" font-size="23" fill="#435a65" font-weight="650" text-anchor="end">Training / world</text>
+<text x="50" y="361" font-size="35" fill="#142f38" font-weight="650" text-anchor="start">0.5 : 1</text>
+<rect x="251" y="320" width="632" height="58" fill="#d9e3e7"/>
+<rect x="251" y="320" width="126.4" height="58" fill="#0d7473"/>
+<text x="314.2" y="358" font-size="24" fill="white" font-weight="700" text-anchor="middle">39 TWh</text>
+<text x="630.2" y="358" font-size="24" fill="#142f38" font-weight="600" text-anchor="middle">156 TWh</text>
+<text x="1149" y="362" font-size="42" fill="#142f38" font-weight="700" text-anchor="end">0.12%</text>
+<text x="50" y="470" font-size="35" fill="#b44121" font-weight="650" text-anchor="start">1 : 1</text>
+<rect x="251" y="429" width="632" height="58" fill="#d9e3e7"/>
+<rect x="251" y="429" width="210.66666666666666" height="58" fill="#0d7473"/>
+<text x="356.3333333333333" y="467" font-size="24" fill="white" font-weight="700" text-anchor="middle">65 TWh</text>
+<text x="672.3333333333333" y="467" font-size="24" fill="#142f38" font-weight="600" text-anchor="middle">130 TWh</text>
+<text x="1149" y="471" font-size="42" fill="#b44121" font-weight="700" text-anchor="end">0.20%</text>
+<text x="50" y="579" font-size="35" fill="#142f38" font-weight="650" text-anchor="start">2 : 1</text>
+<rect x="251" y="538" width="632" height="58" fill="#d9e3e7"/>
+<rect x="251" y="538" width="316" height="58" fill="#0d7473"/>
+<text x="409" y="576" font-size="24" fill="white" font-weight="700" text-anchor="middle">97.5 TWh</text>
+<text x="725" y="576" font-size="24" fill="#142f38" font-weight="600" text-anchor="middle">97.5 TWh</text>
+<text x="1149" y="580" font-size="42" fill="#142f38" font-weight="700" text-anchor="end">0.30%</text>
+<rect x="50" y="638" width="1100" height="2" fill="#142f38"/>
+<text x="50" y="685" font-size="25" fill="#142f38" font-weight="600" text-anchor="start">Energy ratio compares training with inference for the same amount of compute.</text>
+<text x="50" y="729" font-size="23" fill="#435a65" font-weight="500" text-anchor="start">These examples test sensitivity to one assumption. They are not confidence bounds.</text>
+</svg>

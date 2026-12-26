@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [全球有多少电用来训练 AI？从 0.2% 的估算到递归自我改进](2026-12-26/2026-12-26-ai-training-electricity.md) | 全球发电量 / 训练能耗 / 算力扩张 / 递归自我改进 |
+| [How Much of the World’s Electricity Trains AI? From a 0.2% Estimate to Recursive Self-Improvement](2026-12-26/2026-12-26-ai-training-electricity-en.md) | Electricity / training compute / efficiency / recursive self-improvement |
 | [心脏坏了可以换，大脑能不能一边用一边修？](2026-12-26/2026-12-26-brain-repair-and-memory.md) | 神经元 / 记忆 / 器官替换 / 忒修斯之船 |
 | [Can We Repair the Brain Without Losing the Life It Remembers?](2026-12-26/2026-12-26-brain-repair-and-memory-en.md) | Neurons / memory / organ replacement / Ship of Theseus |
 | [Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老](2026-12-26/2026-12-26-model-8-biology.md) | Model 8 / 罕见病 / 虚拟细胞 / 健康寿命 |
