@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 未来史：人工智能与社会制度
+
+- [[2026-12-26/2026-12-26-the-right-to-override|《人类保留最终决定权》：人工智能五十年编年史，2027—2076]]
+- [[2026-12-26/2026-12-26-the-right-to-override-en|Humans Retain Final Authority: A Chronicle of Artificial Intelligence, 2027–2076]]
+
 ## 原创科幻：人与自主智能的共处
 
 - [[2026-12-26/2026-12-26-return-ticket|《往返票》：救下全岛人的 AI，拒绝送他们回家]]
