@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 548" width="1100" height="548" role="img" aria-labelledby="title">
+  <title id="title">What a 405x faster build does to two different workflows</title>
+  <rect width="1100" height="548" fill="#f6f7f3"/>
+  <g font-family="Arial, PingFang SC, sans-serif" fill="#192d30" font-size="21">
+    <text x="40" y="56" font-size="31" font-weight="bold">Where did the 100 seconds go?</text>
+    <text x="40" y="95" fill="#426066">Assume a 405x build speedup. Other steps stay fixed. Each full track is 100 seconds.</text>
+    <rect x="40" y="121" width="22" height="18" fill="#00766c"/><text x="72" y="138">Build</text>
+    <rect x="230" y="121" width="22" height="18" fill="#e3a043"/><text x="262" y="138">Planning, edits, tests and review</text>
+    <text x="40" y="196" font-size="24" font-weight="bold">90% spent building</text>
+    <text x="1058" y="196" font-size="24" text-anchor="end" fill="#00665d" font-weight="bold">Overall: 9.78×</text>
+    <text x="40" y="236">Before</text>
+    <rect x="150" y="214" width="760" height="29" fill="#e1e7e5"/>
+    <rect x="150" y="214" width="684" height="29" fill="#00766c"/>
+    <rect x="834" y="214" width="76" height="29" fill="#e3a043"/>
+    <text x="1058" y="236" text-anchor="end">100.00 s</text>
+    <text x="40" y="283">After</text>
+    <rect x="150" y="261" width="760" height="29" fill="#e1e7e5"/>
+    <rect x="150" y="261" width="1.6888888888888887" height="29" fill="#00766c"/>
+    <rect x="151.6888888888889" y="261" width="76" height="29" fill="#e3a043"/>
+    <text x="1058" y="283" text-anchor="end">10.22 s</text>
+    <text x="40" y="364" font-size="24" font-weight="bold">5% spent building</text>
+    <text x="1058" y="364" font-size="24" text-anchor="end" fill="#00665d" font-weight="bold">Overall: 1.05×</text>
+    <text x="40" y="404">Before</text>
+    <rect x="150" y="382" width="760" height="29" fill="#e1e7e5"/>
+    <rect x="150" y="382" width="38" height="29" fill="#00766c"/>
+    <rect x="188" y="382" width="722" height="29" fill="#e3a043"/>
+    <text x="1058" y="404" text-anchor="end">100.00 s</text>
+    <text x="40" y="451">After</text>
+    <rect x="150" y="429" width="760" height="29" fill="#e1e7e5"/>
+    <rect x="150" y="429" width="0.09382716049382715" height="29" fill="#00766c"/>
+    <rect x="150.09382716049382" y="429" width="722" height="29" fill="#e3a043"/>
+    <text x="1058" y="451" text-anchor="end">95.01 s</text>
+    <text x="40" y="515" font-size="18" fill="#486265">Illustration, not a benchmark. New time = other steps + original build time / 405.</text>
+  </g>
+</svg>

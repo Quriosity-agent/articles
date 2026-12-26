@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## C/C++ 编译器与 AI 编程反馈
+
+- [[2026-12-26/2026-12-26-ftlc-compiler-build-time|FTLC 把 RocksDB 构建压到 1.98 秒，AI 写代码能快多少？]]
+- [[2026-12-26/2026-12-26-ftlc-compiler-build-time-en|FTLC Builds RocksDB in 1.98 Seconds. How Much Faster Can a Coding Agent Go?]]
+
 ## 程序化材质与游戏渲染
 
 - [[2026-12-26/2026-12-26-matsynth-procedural-materials|Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？]]

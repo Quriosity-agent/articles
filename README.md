@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [FTLC 把 RocksDB 构建压到 1.98 秒，AI 写代码能快多少？](2026-12-26/2026-12-26-ftlc-compiler-build-time.md) | C/C++ 编译器 / RocksDB / 并行构建 / AI 编程 |
+| [FTLC Builds RocksDB in 1.98 Seconds. How Much Faster Can a Coding Agent Go?](2026-12-26/2026-12-26-ftlc-compiler-build-time-en.md) | C/C++ compilers / RocksDB / Parallel builds / Coding agents |
 | [Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？](2026-12-26/2026-12-26-matsynth-procedural-materials.md) | 程序化材质 / Rust / PBR / 纹理压缩 / 地表交互 |
 | [Matsynth Fits a 28 MB Pavement Into 85 KB. What Does the GPU Still Have to Draw?](2026-12-26/2026-12-26-matsynth-procedural-materials-en.md) | Procedural materials / Rust / PBR / Texture compression / Interactive ground |
 | [NSD3Recomp 拆解：暗黑 3 的 34,812 个函数都匹配了，为什么还不能下载即玩？](2026-12-26/2026-12-26-nsd3recomp-source-port.md) | 游戏移植 / 反编译 / Apple Silicon / Metal / 完整性检查 |
