@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [达里奥看好多肽、mRNA 和 CAR-T，哪一条最能证明 AI 的价值？](2026-12-25/2026-12-25-programmable-medicine.md) | 多肽 / 个体化 mRNA / CAR-T / 交易条款 |
+| [Peptides, mRNA and CAR T: What Would Count as Evidence for Amodei’s AI Thesis?](2026-12-25/2026-12-25-programmable-medicine-en.md) | Peptides / personalized mRNA / CAR T / deal terms |
 | [给 Muse 装六个音乐工具之前，先看你手里的文件](2026-12-25/2026-12-25-muse-audio-tools.md) | Muse / MCP / 音频转录 / 混音验收 |
 | [Before You Give Muse Six Music Tools, Check the File](2026-12-25/2026-12-25-muse-audio-tools-en.md) | MCP / transcription / stems / mix automation |
 | [30 元的 ESP32 就能做 AI 桌宠？先看它待机时还在传什么](2026-12-25/2026-12-25-openai-live-esp32.md) | OpenAI Live / Waveshare / 语音延迟 / 待机隐私 |

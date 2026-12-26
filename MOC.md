@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 与生物医药：临床证据和研发效率
+
+- [[2026-12-25/2026-12-25-programmable-medicine|达里奥看好多肽、mRNA 和 CAR-T，哪一条最能证明 AI 的价值？]]
+- [[2026-12-25/2026-12-25-programmable-medicine-en|Peptides, mRNA and CAR T: What Would Count as Evidence for Amodei’s AI Thesis?]]
+
 ## AI 音频工作室：转录、分轨与工程修改
 
 - [[2026-12-25/2026-12-25-muse-audio-tools|给 Muse 装六个音乐工具之前，先看你手里的文件]]
