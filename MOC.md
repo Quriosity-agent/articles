@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 与生物学：从旧数据到临床证据
+
+- [[2026-12-26/2026-12-26-model-8-biology|Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老]]
+- [[2026-12-26/2026-12-26-model-8-biology-en|Where Could Model 8 Change Biology First? Rare Diseases, Virtual Cells and Aging]]
+
 ## AI 三维制作：可复现渲染与镜头验收
 
 - [[2026-12-18/2026-12-18-astra-3d-studio|为什么做 72 帧动画要先渲染 73 帧？读懂 Movez 的 Astra 3D 工作室]]

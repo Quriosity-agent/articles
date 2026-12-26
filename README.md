@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老](2026-12-26/2026-12-26-model-8-biology.md) | Model 8 / 罕见病 / 虚拟细胞 / 健康寿命 |
+| [Where Could Model 8 Change Biology First? Rare Diseases, Virtual Cells and Aging](2026-12-26/2026-12-26-model-8-biology-en.md) | Model 8 / rare diseases / virtual cells / healthspan |
 | [Model 8 到底强在哪？比「领先两代」更值得盯的是下一次训练](2026-12-26/2026-12-26-model-8.md) | Anthropic / 算子优化 / 研发限速 / 研究决策 |
 | [Where Is Model 8 Stronger? Watch the Next Training Run](2026-12-26/2026-12-26-model-8-en.md) | Anthropic / kernels / research automation / recursive improvement |
 
