@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [30 元的 ESP32 就能做 AI 桌宠？先看它待机时还在传什么](2026-12-25/2026-12-25-openai-live-esp32.md) | OpenAI Live / Waveshare / 语音延迟 / 待机隐私 |
+| [Can a 30-Yuan ESP32 Power a Voice Companion? Check What It Sends on Standby](2026-12-25/2026-12-25-openai-live-esp32-en.md) | OpenAI Live / Waveshare / voice latency / standby privacy |
 | [Skypro 能让 AI 点击 Mac，凭什么说任何软件都认不出来？](2026-12-25/2026-12-25-skypro-macos.md) | DriverKit / 虚拟 HID / 屏幕录制 / 任务验收 |
 | [Skypro Can Click on a Mac. Does That Make AI Undetectable?](2026-12-25/2026-12-25-skypro-macos-en.md) | DriverKit / virtual HID / screen recording / task verification |
 

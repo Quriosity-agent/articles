@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 嵌入式语音：桌宠、待机与通话延迟
+
+- [[2026-12-25/2026-12-25-openai-live-esp32|30 元的 ESP32 就能做 AI 桌宠？先看它待机时还在传什么]]
+- [[2026-12-25/2026-12-25-openai-live-esp32-en|Can a 30-Yuan ESP32 Power a Voice Companion? Check What It Sends on Standby]]
+
 ## Mac 桌面自动化：权限与任务验证
 
 - [[2026-12-25/2026-12-25-skypro-macos|Skypro 能让 AI 点击 Mac，凭什么说任何软件都认不出来？]]
