@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Mac 桌面自动化：权限与任务验证
+
+- [[2026-12-25/2026-12-25-skypro-macos|Skypro 能让 AI 点击 Mac，凭什么说任何软件都认不出来？]]
+- [[2026-12-25/2026-12-25-skypro-macos-en|Skypro Can Click on a Mac. Does That Make AI Undetectable?]]
+
 ## AI 影视：从单镜头复刻到换机位补拍
 
 - [[2026-12-24/2026-12-24-codex-muse-orange|剥一个橘子，怎样才算 AI 超过了专家？]]
