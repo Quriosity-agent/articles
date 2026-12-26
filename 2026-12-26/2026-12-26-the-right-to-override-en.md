@@ -43,6 +43,16 @@ The province tried subsidizing apprenticeships, paying for each hire kept on for
 
 University graduates were now competing for field jobs once reserved for technical school students. In 2033 the first apprentice He had taken on in six years was twenty-seven. He had studied accounting.
 
+## April 2031 | The laboratory that stayed lit
+
+The provincial children’s hospital converted its old laundry into a drug screening room. The floor could carry the load and the plumbing and wiring were already there. From the ward opposite, children could watch a robotic arm travel between a row of refrigerators and microscopes at night. For three months they crowded the windowsills to guess which door it would open next.
+
+Doctors encountering a rare inherited illness used to wait for colleagues elsewhere to assemble enough similar cases to interest a research funder. Now a computer model of a cell ranked existing drugs for another look. Researchers reserved scarce laboratory time for the most promising candidates and a small sample drawn at random. Machines worked through the night. In the morning the staff went straight to the tables where the predictions were furthest off.
+
+The first finding to change clinical practice came from the random sample. The model had ranked an old drug near the bottom because it had grouped together children with similar symptoms but different underlying illnesses.
+
+The pharmacy kept the old laundry logbook. Page one gives the number of samples the machines could examine overnight. Tucked into the fourth year is a letter asking if families in the trial would be able to make their follow-up visits during the school holidays. The parents needed to buy discounted train tickets in advance.
+
 ## 2032–35 | Power in the old industrial districts
 
 During North America’s first big wave of computing campus expansion, several developers offered to surrender their entire load when power was scarce. A summer test in Virginia established that “entire” covered the training halls enrolled in the test. The neighboring halls serving banks and hospitals in real time drew power through the same substation under a separate agreement.
@@ -67,6 +77,14 @@ The center tried letting the system rank jobs by expected return. Two months lat
 
 The union won the researchers a fixed monthly allocation. That group went on to produce some of the first transformer insulation components qualified for sustained operation at those temperatures. The archive has nothing to say about what the projects displaced by that allocation might have yielded.
 
+## May 2038 | The first order to discontinue treatment
+
+The drug the old laundry had ranked so poorly seven years earlier eventually proved useful for one small group of children. In several homes the most conspicuous change was that parents no longer took turns staying awake to watch for seizures. Other children got no better. The hospital sent their files back to the researchers.
+
+That month the province began paying in installments for several one-time therapies that corrected specific genetic defects. A first payment followed treatment. The balance depended on whether children could come off their previous treatment over the following years. The first dispute concerned an eleven-year-old girl. She could stop the infusions that had kept her alive, but she still needed a wheelchair. The damage already done had outlasted its cause.
+
+The hospital submitted the discontinuation order to the claims office. Her father enclosed an estimate for a ramp at her school. The second document came back with a note directing him to the education bureau.
+
 ## January 12, 2039 | The first blackout blamed on insubordination
 
 During a cold snap the joint dispatch office for the six river cities, including Jiangbei’s district, ordered a battery station in the western suburbs to supply an extra forty megawatts immediately. The station controller refused three times. Two city neighborhoods went through a scheduled forty-minute blackout. Someone filmed the dispatcher repeating the order into his microphone. That night the clip ran under the headline “For the First Time, a Machine Won’t Take Orders.”
@@ -76,6 +94,14 @@ The inquiry took two days. The station had received word that another line had t
 The man responsible for merging the posts was away caring for his wife after surgery. He was disciplined on his return. The controller was left as it was.
 
 The six cities reinstated the second desk and ordered quarterly drills without automated scheduling. The first took five and a half hours. Two factories still failed to receive the next day’s curtailment notices. They had long since disconnected their landlines and the software that took delivery of their power schedules did not accept faxes.
+
+## November 2041 | The people who got nine years younger
+
+A hospital along the river reported the results of an experimental treatment to rejuvenate a small area of tissue. In samples of treated skin, a panel of molecular markers in older patients had returned, on average, to levels recorded nine years earlier. Newspapers dropped the words “in samples of treated skin.” The hospital switchboard was busy for a week.
+
+What persuaded the surgeons to continue was a stack of dressing charts. Some stubborn wounds had finally closed. A few patients were back in ordinary shoes. The following year two participants developed abnormal growths in the treated areas that required removal. The follow-up team was divided over the cause. The hospital suspended plans to treat larger areas but continued its wound repair program.
+
+The six cities also established a health registry that year. The clerks asked the same questions annually. Can you bathe without help? How often did you fall last year? Were you hospitalized? For how many days? Insurers later offered more for the use of those columns than for the entire collection of molecular age reports.
 
 ## September 2042 | Who pays for a signature
 
@@ -140,6 +166,16 @@ The ordinance ran to 190 pages. Its most consequential provision barred any one 
 
 An audit the following year found that two of the three winning bidders shared a foundation model. The third rented power in the same facility that housed the other two.
 
+## September 2050 | Lin Suqin’s third kidney
+
+Lin Suqin, born in 1991, taught piano. At fifty-nine she filled her Tuesday, Thursday and Saturday afternoons with pupils again. For three years she had taken none on those afternoons. Those were her appointments for dialysis.
+
+For the first time the regional transplant register offered three entries for kidney source: human donor, animal source and grown outside the body. Lin’s operation went in the third column. The surgeons left both her original kidneys in place. By the eighth month the new one was doing enough work for her to come off dialysis. She still took medication and made frequent visits to the infectious diseases clinic. Five of the twenty-four people in her group were back on dialysis by the end of the year.
+
+Some hospitals could now graft a patch of functioning liver tissue to buy patients time for a transplant or for their own livers to recover. Whole organ replacements remained scarce. Cardiac wards had more options. Some patients received assist pumps, others total artificial hearts. Patients in the latter group had to register two addresses where they could charge spare batteries before discharge.
+
+The list soon reached the joint dispatch center. A single resident dependent on life support could take an entire apartment block off the rotating outage schedule. The utility noticed that rents rose first in the neighborhoods around the transplant center.
+
 ## April–July 2051 | Two votes
 
 An electrical equipment factory with a tradition of employee ownership in the six cities left us the complete record of two ballots.
@@ -154,6 +190,20 @@ The same electorate voted to reconnect, with 584 in favor.
 
 The votes were 106 days apart. Documentary filmmakers later liked to cut between two shots of workers raising their hands. The union wrote in with a correction. Both ballots had been secret, on paper. The show of hands concerned a proposal to extend canteen hours.
 
+## January 2052 | The first annual maintenance contracts
+
+The six cities invited 12,000 residents aged sixty to sixty-nine from the registry. There were 6,000 places in the first year. A notary supervised a lottery. The other half kept their regular insurance and checkups. Lin drew a place.
+
+The original appropriation would have bought a batch of new equipment. The cities rewrote the tender to buy twenty years of service from the hospitals instead. Each year the same team reviewed a decade of changes for each patient, arranging cancer follow-up, vascular and immune assessments, strength training and referrals for organ repair where needed. A research system reordered the work list quarterly. Physicians crossed off the risks they judged not worth taking.
+
+The largest new expense in year one was dentistry. Many residents could no longer chew the food in their nutrition program. Their families had been eating it.
+
+Several papers called it the Immortality Plan. The actuary who first used the phrase gave a talk at city hall. He drew a horizontal line on the blackboard. Suppose medicine could repair each year’s additional damage within that year. At ninety, someone might still face the same risk of dying of illness in the coming year as at eighty.
+
+“How high is that line?” someone asked.
+
+At a steady two percent annual risk, he said, about thirteen percent of the group would still be alive a hundred years later. He drew another line near the bottom edge of the board. For most people to live for centuries, the first line would have to come down a long way.
+
 ## October 2054 | Rotterdam and Singapore, nine days of empty containers
 
 A marine insurer changed its terms for covering port congestion. Within a week the dispatch systems of six shipping lines independently decided to send empty containers first to the large ports where they were surest of filling them.
@@ -165,6 +215,18 @@ The lines initially suspected collusion. Investigators examined communications a
 On the ninth day Indonesian exporters pooled funds to charter a ship to collect boxes. The government guaranteed the cost of an empty return voyage. Two ports subsequently began paying each month for the right to redirect a small reserve of containers even if they never exercised it.
 
 Similar standby contracts already covered electricity and rail service in North America. Several cash-strapped counties let theirs lapse. Researchers studying household power reliability later found that for two families of similar means on opposite sides of a street, the difference in outage hours could come down to where the county line ran.
+
+## December 2056 | Tapes from the piano lessons
+
+Lin’s left hand had begun to slow five years earlier. After her Parkinson’s diagnosis she took on more beginners. For pieces where the hands crossed she played a recording of the left-hand part and demonstrated the right herself.
+
+At sixty-five she received a graft of dopamine-producing neural cells. The new cells restored some of the function lost with the old ones. In a home visit video two years later she could button her own cuffs and demonstrate with both hands again. She was still taking medication. What pleased her most was putting the left-hand recording away.
+
+The following spring a new medical summary arrived. Under history it said, “Brain cells replaced once.” She took it to her surgeon. At this rate, she asked, how long would it take to replace the whole brain?
+
+He struck out “replaced” and wrote “supplemented.” Nobody in the operating room had gone looking for the cell that held her first public performance, he told her. She remembered that recital with the brain she had brought into surgery.
+
+Lin kept the corrected sheet. When a company later used footage of her playing to market a whole-brain renewal package, the sheet helped her win her case.
 
 ## June 2058 | Seventy-two hours back in human hands
 
@@ -183,6 +245,12 @@ The note survives. A deputy division chief from the finance bureau wrote the gua
 The test ended on schedule on the evening of day three. No forced outages occurred in any of the six cities. A newspaper that favored returning dispatch to human hands devoted its entire front page to the result.
 
 The final accounts published the following year listed two further expenses: interest on advance inventories at eleven companies and generating capacity bought from the neighboring province and held out of all other service for the duration. The neighboring province asked that future exercises avoid its irrigation season.
+
+## March 2060 | A second list for the power company
+
+Complaints came in after the seventy-two-hour exercise. Households with artificial hearts had backup arrangements, yet some patients on home ventilation were missing. The list came from the transplant center. Ventilators were rented through another office whose accounts carried equipment numbers alone. Nobody had thought to reconcile the records.
+
+The new list ranked households by how long a person could manage without power. Some received batteries. Others got a card bearing a neighbor’s telephone number. The neighbors designated to knock on doors wanted to know when they could take a holiday.
 
 ## 2061–65 | The extra years
 
@@ -210,6 +278,20 @@ The project lost a year. A university ran scale tests in a wave tank. A shipyard
 
 The bridge opened in the autumn of 2069. At press time it had seen seven full winters. Its design life was 120 years.
 
+## August 2067 | A second exam for the hippocampus trial
+
+Most early brain repair funding went toward keeping blood flowing through small vessels, repairing the myelin around nerve fibers and keeping surviving neurons at work. Only in the sixties did a few centers receive permission to attempt something else in patients with impaired memory: letting new neurons gradually take over from a small failing area of the hippocampus. No center was authorized to try it in healthy people.
+
+Nine of the first sixteen patients improved on tests of learning new routes. In footage initially submitted for review, a retired postal worker walked alone from the back entrance of the hospital to a new bakery three streets away. He did it again the next day.
+
+His wife asked why they hadn’t shown the other recording.
+
+In that one he recognized the old post office and knew where every colleague had sat. Asked who had picked him up on retirement day, he named his wife. She had been in hospital. Their son had come. He had answered correctly twice before surgery. There were other family stories he had already been getting wrong.
+
+Nobody could establish whether surgery had caused this change or his illness had progressed. Reviewing the original exam sheets, a physician discovered that the hospital had combined learning new things and retaining past experiences in a single score. A net gain counted as improvement.
+
+Families secured a second exam. They also secured a right: even a perfect score on the first would not dispense with the patient’s renewed consent to another graft.
+
 ## February 2069 | A veto that worked
 
 Lanpu, the least populous county along the river, had a debt coming due. Its fiscal planning system offered three ways to cut spending. All three closed the only maternity unit in the mountains. Eighty-three babies had been born there the previous year.
@@ -222,13 +304,54 @@ The county rezoned land earmarked for a sports hall to let the campus expand. Th
 
 Abroad, the case was often cited as a human victory over machines. A receipt in the county archive shows that the retiree paid for a legal model by the hour to find the clause in more than four hundred pages of contracts. He had remembered there was an annex. He had the wrong one.
 
+## January 2072 | Had anyone stopped aging?
+
+When the twenty-year contract expired, the notary brought out the lottery register. Two participating hospitals had merged, one had withdrawn and several hundred residents had moved away. The authors insisted on counting everyone by their original draw, including those who had stopped treatment. Tracing the last seventeen delayed publication by four months.
+
+| Assignment in 2052 | Enrolled | Alive twenty years later | Alive and independent in daily activities |
+|---|---:|---:|---:|
+| Long-term service | 6,000 | 4,086 | 3,112 |
+| Usual insurance and checkups | 6,000 | 3,462 | 2,401 |
+
+The difference of 624 lives soon appeared on election posters. The trial could not say how much of it came from new drugs, organ replacement or brain repair. Both groups had access to treatments that became widely available over those decades. People who drew a place also got a phone call whenever they missed an appointment.
+
+It was a small graph in the appendix that caused an argument abroad. Among people who had undergone repeated rounds of repair and were still living independently at seventy-five, annual mortality fluctuated around one percent for the next eight years with no visible upward trend.
+
+Some called them the first ageless generation. The statisticians sent the page back three times. To enter the graph you had to reach seventy-five in good enough health to continue treatment. Nobody who had withdrawn early with complications appeared on it. Across all 6,000 participants in the service group, mortality still rose with age, though more slowly.
+
+The cities signed for a second twenty years. For the first time the pension fund asked its actuaries to run a stress test previously confined to academic conferences. Suppose that from some year onward a generation could use repeated repairs to **postpone death from aging indefinitely**. What would become of years of service, premiums and the duration of pension payments?
+
+A repair center was first to revise its contracts. It had sold “lifetime maintenance.” New contracts said “price subject to renegotiation every twenty years.” Existing customers refused to switch.
+
+## 2073 | Living to see the next treatment
+
+When negotiations over the second contract opened, Lin brought two discharge summaries to the hearing. The first kidney transplant was dated 2050. The second was dated 2067. The kidney she received the second time had only been approved for use in the six cities in 2064.
+
+“When you worked out what the first kidney was worth, did you know there would be a second one?”
+
+The physician who had done the original assessment said they had counted only the dialysis sessions saved over ten years. Even knowing another generation of organs was in development, they could hardly base reimbursement on something that might never exist.
+
+The exchange was often quoted in the debate over “longevity escape velocity.” Lin’s first graft had bought her seventeen years. The next generation had caught up in fourteen. If each round of treatment could buy enough healthy time for a better round to arrive, the first person to live past two hundred could have been born long before anyone knew how to keep a person alive for two centuries.
+
+That autumn a retired ship’s cook we had interviewed in the same series died. His artificial heart still worked. So did his transplanted kidney. In his final two years a neurological illness had gradually taken away his ability to swallow. When he died, the most promising treatment was still awaiting follow-up results from its first patients.
+
+Putting the interviews side by side, we noticed a small difference in timing. Both families had asked the hospital the same question: “When will the next one be available?” Lin’s family had the answer three years before she needed it. The cook’s widow received her letter eleven months after the funeral.
+
 ## 2073–76 | Change of shift
 
-In the end the six cities funded seven days of independent operation without agents for water, emergency care, basic electricity and grain transport alone. Normal industrial output was excluded. Each autumn companies had to declare which production line they would keep if they could keep only one.
+In the end the six cities funded seven days of independent operation without agents for water, emergency care, basic electricity, home life support and grain transport alone. Normal industrial output was excluded. Each autumn companies had to declare which production line they would keep if they could keep only one.
 
 The returns from those years repay a close reading. One factory that used to specialize in advanced robots chose the oldest row of machine tools in the shop. Its lathes could turn pump shafts for three nearby waterworks. A standby contract paid for twelve apprentices. They took small parts jobs between drills. Once a quarter the county sent someone to pick a drawing at random and watch the students make the part.
 
-In the summer of 2076 we met the accounting graduate who had learned to repair pumps at Yongdong. He was seventy and came in twice a week in retirement. He told us the students could look up drawings faster than he could and their measurements were accurate. He wished they’d ask customers how many pumps back at the warehouse still ran.
+In the autumn of 2076 Lin Suqin was eighty-five. We visited her and asked how long the new kidney had lasted. Seventeen years for the first one, she said. She was on her second. Asked the name of her first piano teacher, she tapped the music stand twice with a pencil. That was what her teacher used to do when she played a wrong note. Only then did she give us the name.
+
+A boy came for his first lesson that afternoon. Early next morning Lin called our office to ask if the photographer had caught his face. His name was Xu Dong and his family did not want his picture published. We pulled out the form his parent had signed the day before. She had the name and the restriction right.
+
+She also wanted a mistake in our interview notes corrected. We had asked what her daughter would decide if Lin were offered another neural graft.
+
+“You have my number,” she said.
+
+In the winter of 2076 we visited the robotics factory with the old lathes and met the accounting graduate who had learned to repair pumps at Yongdong. He was seventy and came in twice a week in retirement. He told us the students could look up drawings faster than he could and their measurements were accurate. He wished they’d ask customers how many pumps back at the warehouse still ran.
 
 We asked why that particular question mattered.
 
@@ -239,5 +362,9 @@ Two of his students went to the waterworks that afternoon. Only one came back at
 On the payroll the factory sent us, that night counted as twelve hours. The hours asleep counted too.
 
 ---
+
+**Where the fiction begins.** A real [2025 phase I trial in Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/40240592/) reported imaging evidence of graft survival at eighteen months. That does not establish that new neurons can inherit a person’s memories. The [US National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/total-artificial-heart/benefits) describes the total artificial heart as a bridge to transplantation. Lin, the lottery, the outcomes and the prospect of indefinite repair belong to this fictional timeline.
+
+*Related essays: [Repairing the brain without losing its memories](2026-12-26-brain-repair-and-memory-en.md) · [AI in biology and drug research](2026-12-26-model-8-biology-en.md).*
 
 *An earlier story on this subject: [The Return Ticket](2026-12-26-return-ticket-en.md).*
