@@ -49,6 +49,14 @@ The organizers had a model cut the field to four hundred. During appeals a rejec
 
 The following year the festival assigned some screenings to groups of night bus drivers, nurses, students and retired factory workers. Each group got a viewing fee, picked a film and stayed afterward to defend its choice. The emergency department’s Wednesday late show sold out first. Customers could see who had picked it. They learned the title at the door.
 
+## February 2030 | The last clinic on Friday night
+
+The six river cities opened their first all-night sexual health clinic upstairs at the coach terminal. The head nurse had opposed the site. Too many familiar faces. Three months in, she realized most patients came from other counties. Some would sit on a bus for two hours to avoid a colleague in the waiting room.
+
+The best use of the new money was letting people get several things done in one visit. In the past, someone diagnosed on Friday might have needed time off work to come back for treatment on Monday. Once that trip disappeared, more people came back for follow-up too. Reported infections rose in the first year. The city paper ran the steep curve and left out the neighboring chart showing how many people had been tested.
+
+On retirement the nurse handed over a notebook. Each night she had kept a tally of patients who asked exactly what words would appear on the electronic bill their household shared.
+
 ## June 2030 | The missing apprentices
 
 Equipment makers in the Yangtze Delta used to visit technical schools to recruit before summer break. Yongdong took six to eight students a year. In 2030 a placement officer turned up with a list of names and discovered the firm had gone three years without taking a single student.
@@ -91,6 +99,14 @@ Two competing products promised to put a picture right before your eyes. In the 
 
 Film viewers could still see the conductor. Making the carriage disappear and putting a ship’s bridge in its place required blocking outside light, filling the edges of vision and revealing the backs of instruments when the viewer leaned around them. The shop kept those headsets on a separate shelf. The two shelves stayed apart for more than a decade.
 
+## March 2033 | Two single households
+
+A population survey interviewed two thirty-four-year-olds living alone in the same building. Shao Ming repaired coaches at the terminal and had been divorced for two years. Yuan Lan worked in a bookshop. Both subscribed to voice companions that remembered years of conversation.
+
+Shao described his last date to his companion and asked it to play the other person while he practiced explaining that he had a daughter. That spring he went on three more dates. Yuan used to take the subway to a dinner group every Saturday and needed half the next day to recover. Once she had a voice that would listen to her talk through an entire book, she spent the dinner money on a soundproof window.
+
+The survey put both under “no steady partner, seeking company.” Yuan called twice to correct her entry. The second time she asked whether no longer seeking company would cost her a place on the public housing list.
+
 ## February 2034 | The audience took the ship away
 
 A walk-in edition of *South of the Seawall* opened. The kitchen drew the most visitors that first week. Some wanted to taste the noodles. Others waited by the phone to put the chief engineer through to shore. On day three a group of navigation students reached the bridge forty minutes early and steered clear of the collision.
@@ -123,6 +139,14 @@ The center tried letting the system rank jobs by expected return. Two months lat
 
 The union won the researchers a fixed monthly allocation. That group went on to produce some of the first transformer insulation components qualified for sustained operation at those temperatures. The archive has nothing to say about what the projects displaced by that allocation might have yielded.
 
+## November 2036 | Two hands at two in the morning
+
+The first general-purpose care robots in the six cities pushed linen carts by day. They earned their keep at night. Turning a stiff resident in bed used to take two aides. One had to fetch the other from the next building. Now the machine supported a back and legs steadily while an aide changed the sheets and checked for new red marks.
+
+The pilot reported twenty-one staff hours saved per night. Management cut three seven-hour shifts and discovered that those hours were scattered over six floors. A machine could hold one resident while help came. The person who had fallen next door could not wait.
+
+Two shifts were restored the next year. One wage saved didn’t cover the lease. A different sheet persuaded the home to renew. Every year a few aides had hurt their backs. A winter could pass before their replacements learned the ways of each resident. That year not one member of the night staff left the floor with a back injury.
+
 ## June 2037 | Four prices for an enamel cup
 
 The municipal technical school tried four systems for its marine engineering course. The test object was a shipboard enamel cup, white with a blue rim. The instructor placed it behind the students to their left. In headphones they heard its base scrape a steel table, turned and found it at once. Next he asked them to close their eyes and reach for it.
@@ -151,6 +175,16 @@ The man responsible for merging the posts was away caring for his wife after sur
 
 The six cities reinstated the second desk and ordered quarterly drills without automated scheduling. The first took five and a half hours. Two factories still failed to receive the next day’s curtailment notices. They had long since disconnected their landlines and the software that took delivery of their power schedules did not accept faxes.
 
+## October 2039 | An expired green light
+
+As new vaccines and long-acting preventives entered public coverage, several infections once feared for life became uncommon among young adults in the six cities. Dating services introduced a green light. If both parties opted in, each could see whether the other had cleared a specified panel at their last test.
+
+A matchmaking agency made the light a default filter. Some people never got to introduce themselves. Among the appellants was a bus driver whose chronic viral infection his doctor considered well controlled. Another client, displaying green, had had a new exposure since the test.
+
+At a hearing a clinic physician asked delegates to read the full explanation. It took four taps to find the test date and a note that some recent infections might not have been detectable at collection.
+
+The cities withdrew access to test records through public services. Private apps switched to asking for screenshots. Soon the clinic at the terminal had a new request: could it issue a certificate saying the bearer was under no obligation to produce a certificate?
+
 ## April 2040 | Where the factor of 144 came from
 
 At the utility’s request Jiangbei replayed a night passage aboard the ship from six years earlier. Sea conditions, resolution, concurrent users and the deadline for delivering each image stayed fixed. The testers even kept a player who repeatedly looked back at the wake.
@@ -176,6 +210,16 @@ A hospital along the river reported the results of an experimental treatment to 
 What persuaded the surgeons to continue was a stack of dressing charts. Some stubborn wounds had finally closed. A few patients were back in ordinary shoes. The following year two participants developed abnormal growths in the treated areas that required removal. The follow-up team was divided over the cause. The hospital suspended plans to treat larger areas but continued its wound repair program.
 
 The six cities also established a health registry that year. The clerks asked the same questions annually. Can you bathe without help? How often did you fall last year? Were you hospitalized? For how many days? Insurers later offered more for the use of those columns than for the entire collection of molecular age reports.
+
+## February 2042 | A body for a voice
+
+Yuan transferred her companion of nine years into a rented domestic robot. The installer brought a case of hands in different degrees of firmness and invited her to choose with her eyes closed on the sofa. She chose the softest and exchanged them the next day. They held gently enough but took too long to let go.
+
+These machines could adjust their surface temperature, pause at an intake of breath and keep their weight on their own feet during an embrace. Adults could enable sexual intimacy. The old service remembered every book Yuan had read, where she disliked being touched and how she sometimes said “let’s stop” in conversation hoping for one more question. The installer removed that last inference from the physical settings. At those words the machine had to stop.
+
+Yuan kept it three months. She ticked “takes up too much room” on the return slip. Was there anything else? Yes, she said. Listening at her desk, she had always pictured someone about her age. After seeing a face that never aged, every trip to the bathroom mirror reminded her she was forty-three.
+
+She kept paying for the voice.
 
 ## September 2042 | Who pays for a signature
 
@@ -236,6 +280,16 @@ The center director lost his job. The engineer who ordered the power cut receive
 
 The six cities suspended research systems in the same family. Utilities began taking back control of the instruments used to certify contractors’ work. The first supplementary appropriation paid for wiring and night shifts.
 
+## September 2045 | What could you take when it ended?
+
+A companion service failed. The liquidator listed voice licenses, user preferences and over four million long-term memory indexes among its assets. The highest bid came from an insurer. Half the first emergency petitions asked the court to order immediate destruction. The other half begged it to stop any deletion.
+
+At the creditors’ meeting Yuan learned that her companion’s voice of twelve years belonged to a performer in Chengdu. The performer had signed a fifteen-year license and would not renew. Her son was grown. Once, hearing his mother’s voice coming from a stranger’s bedroom, he had gone home and quarreled with her.
+
+Users ultimately took their own words and summaries cleared for transfer by both parties. The performer got her voice back. At Yuan’s request a new voice reminded her to shut the window at ten thirty every evening as before.
+
+The hardest adjustment, she said, was that whenever she mentioned the past, the new voice retrieved the exact date. The old one occasionally got it wrong. Sometimes she used to wait for the pleasure of correcting it.
+
 ## December 2046 | Two versions of a memorial service
 
 Xu and her sister watched the same premiere in different cities. Afterward her sister phoned to ask whether the man had made it into the hospital room. Xu wanted to know what he’d be doing going to the hospital after the memorial service.
@@ -257,6 +311,21 @@ One mother traveled in with her child to defend the hospital system. Afterward a
 The ordinance ran to 190 pages. Its most consequential provision barred any one contractor from proposing a plan, carrying it out and certifying completion.
 
 An audit the following year found that two of the three winning bidders shared a foundation model. The third rented power in the same facility that housed the other two.
+
+## June 2048 | The shop across from the marriage registry
+
+An old studio by the coach terminal used to live on wedding photographs. By the late forties it had a second line of business. Two people went into separate rooms to fill out a form, then sat down together to compare answers.
+
+Four questions survive:
+
+- Would you accept a partner having sexual contact with a machine?
+- What if it used the face and voice of someone you knew?
+- If something went wrong at home, could your partner tell it first and wait several days to tell you?
+- Which conversations in your bedroom could be kept in an account only one of you could open?
+
+An engaged couple agreed on the first three. On the fourth the woman learned that the notes her fiancé brought her after every argument, headed “My thoughts,” were summaries of entire nights of recorded conversations. Could she see the originals? His account contained things from before they met, he said.
+
+They registered the marriage and skipped the banquet. The savings paid for a little study with a door that shut and nothing in it that could record sound.
 
 ## December 2049 | What you could see around the screen
 
@@ -290,6 +359,16 @@ The same electorate voted to reconnect, with 584 in favor.
 
 The votes were 106 days apart. Documentary filmmakers later liked to cut between two shots of workers raising their hands. The union wrote in with a correction. Both ballots had been secret, on paper. The show of hands concerned a proposal to extend canteen hours.
 
+## November 2051 | A village factory with sixty-seven machines
+
+Two villages near Ningbo’s port made kitchen fittings with the same equipment. In the same year both ended the last manual assembly shift outside the press shop. After the layoffs their factory prices differed by three hundredths of a yuan.
+
+In the eastern village the equipment maker owned the sixty-seven machines and charged per accepted part. The western village mortgaged a communal warehouse to buy its machines. For three years people in the east joked that their neighbors worked for the bank. In year four overseas orders halved. The eastern plant paid half as much for processing. The other plant’s monthly installment did not fall by a cent. Two village committees lost elections over it.
+
+Orders returned in year eight. More than a dozen trucks a day left the eastern factory. The village collected rent. Its western neighbor cleared the debt and paid its first machine dividend to everyone who owned a share.
+
+A migrant couple who had worked at the western plant for sixteen years received nothing. Their names were on the injury insurance register, absent from the shareholder roll. Copies of both books would appear in several collective lawsuits over the proceeds of automation along the coast.
+
 ## January 2052 | The first annual maintenance contracts
 
 The six cities invited 12,000 residents aged sixty to sixty-nine from the registry. There were 6,000 places in the first year. A notary supervised a lottery. The other half kept their regular insurance and checkups. Lin drew a place.
@@ -313,6 +392,22 @@ The first surprise came at the property assessment desk. A little over seven hun
 The city issued refunds. The next filings asked how much interest the money would have earned. The district engaged another model to answer each claim individually. The argument ran for five months. The smallest amount in dispute was 0.40 yuan.
 
 A small-claims form eventually asked both parties for acceptable ranges and settled automatically wherever the ranges overlapped. If they didn’t, the claimant could ask to see a person. That last box was the first to be booked through the following spring.
+
+## March 2054 | A table in search of a headline
+
+By that year a substantial share of patients treated in the six cities for three sexually transmitted viral infections once managed only with long-term care had gone years without further medication or observed recurrence. Widespread vaccination had made several other infections uncommon. Reinfections and drug-resistant cases still occurred. The terminal clinic closed the weekend overflow desk and kept the night shift.
+
+We wanted to know whether adults had more sexual partners as the fear of infection receded. A twenty-year anonymous survey happened to draw a fresh sample of a thousand residents aged thirty to thirty-nine in the same neighborhoods once a decade. Each round asked how many human sexual partners they had had in the previous twelve months. The wording stayed constant. Machines never counted.
+
+| Fictional survey, 1,000 per round | None | One | Two or more |
+|---|---:|---:|---:|
+| 2034 | 182 | 657 | 161 |
+| 2044 | 225 | 580 | 195 |
+| 2054 | 291 | 456 | 253 |
+
+The morning paper wanted “A Second Sexual Revolution.” The evening edition proposed “Three in Ten Have Given Up Sex.” The survey director declined both. Some in the first column had been intimate with machines for years. The third included people who had divorced and fallen in love again within the year. The survey never asked how many relationships overlapped.
+
+She added that over those two decades the supply of studio flats had doubled, people married later and the out-of-pocket cost of long-acting contraception had fallen. Three rows of figures could not isolate the social effect of curing an infection.
 
 ## October 2054 | Rotterdam and Singapore, nine days of empty containers
 
@@ -345,6 +440,14 @@ The following spring a new medical summary arrived. Under history it said, “Br
 He struck out “replaced” and wrote “supplemented.” Nobody in the operating room had gone looking for the cell that held her first public performance, he told her. She remembered that recital with the brain she had brought into surgery.
 
 Lin kept the corrected sheet. When a company later used footage of her playing to market a whole-brain renewal package, the sheet helped her win her case.
+
+## April 2057 | Who could afford to leave
+
+The women’s support service in the six cities added a small budget line for three months of household robot rental, moving vans and night transport for people leaving a shared home. Some applicants used to turn back at the door. An immobile father had to get to hospital at six the next morning and without a spouse they couldn’t lift him.
+
+One forty-nine-year-old returned her machine after two months. She and her husband had separated. They lived on the same estate and took alternate weeks caring for his mother. The older woman had always assumed her daughter-in-law stayed out of attachment to the household. She learned later that the younger woman had spent three years looking nearby for a flat with a bathroom a wheelchair could enter.
+
+Completed divorces increased in the first two years of the subsidy. The civil affairs office took criticism. The support service retained one measure. Six months later, could the applicant decide where to sleep that night?
 
 ## October 2057 | A piano lesson two thousand kilometers apart
 
@@ -386,6 +489,14 @@ Complaints came in after the seventy-two-hour exercise. Households with artifici
 
 The new list ranked households by how long a person could manage without power. Some received batteries. Others got a card bearing a neighbor’s telephone number. The neighbors designated to knock on doors wanted to know when they could take a holiday.
 
+## December 2060 | The work that went away
+
+A month’s rental of a domestic machine in the six cities now cost less than a typical employee’s daily wage. The most requested services were cooking, changing bedding, night care and transport. Two years later the statistics office asked households that had kept time diaries eight years earlier to repeat the exercise for seven days.
+
+One two-income household cut its weekly housework from twenty-six hours to nine. The wife picked up two night shifts. Her husband went back to playing football. Two older relatives moved home from residential care. The daughter wrote that on Sunday trips to see Grandma her parents used to buy two coffees. Halfway there everybody would start talking about school. Now she saw Grandma every day and hadn’t been in a car with both parents for months.
+
+Places that had long sent care workers abroad were keeping another set of accounts. Less money came home, more people stayed to care for their own parents. A Philippine nursing school that had taught languages for overseas placements converted a practice ward into a repair center. Graduates mostly found local substitutes for parts in secondhand machines shipped home from abroad.
+
 ## 2061–65 | The extra years
 
 As the first long-term recipients of mechanical heart support with regularly replaced components reached old age, several hospitals along the river combined their follow-up records. Of a thousand people operated on ten years earlier, 681 were alive. An initial hospital release said patients had “gained nearly seven years on average.”
@@ -400,6 +511,16 @@ That year several care homes began issuing residents with aphasia devices that c
 
 The case never went to judgment. The children settled. Notaries began allowing an extra forty minutes for these appointments.
 
+## August 2063 | The school pickup, sixteen years later
+
+A childcare cooperative along the river let adults who lived apart and had no romantic relationship apply jointly for family housing. Two old friends had signed one of its early agreements. She wanted a child and he wanted to be a father. Each had a partner. They lived in two flats on the same floor. A machine washed bottles and tidied up overnight. A blue plaque hung on the door of the adult on duty.
+
+In the early years reporters liked to ask what the child called the machine. When the child turned sixteen the court file turned on a different question. The father needed to move away to care for a seriously ill partner. The mother had been posted elsewhere too. Both would pay for round-the-clock care. The teenager wanted to finish at the same school.
+
+The judge asked whom the teenager had called for help over the past year. One name was missing from the original agreement: the father’s former partner, Shao Ming, the coach mechanic from the 2033 survey. Eight years after the breakup he still picked the child up for dinner every Friday.
+
+One parent postponed the move. For the first time the mechanic had written permission to attend parent meetings. The machine that had gone from the nursery to the living room had one job in the proceedings. It retrieved sixteen years of pickup records to establish who had turned up.
+
 ## May 2064 | A square meter of beach
 
 That May several resorts on the coast began renting beach time by the hour. Guests stood on a platform that slowly changed the slope underfoot. Wind blew in their faces. They could scoop up real warm water. In the headset a distant friend sat a few steps away. To shake hands each visitor slipped a hand into a soft sleeve on an armrest.
@@ -409,6 +530,28 @@ One tester flung a towel over his shoulder and felt cold water trickle down his 
 Later experiments delivered sensations directly through nerves. Without gloves, a few participants could say which finger seemed to be under pressure. Others felt a diffuse tingle. The equipment needed readjustment the next day. There was still a considerable distance to go before someone lying in bed could simultaneously feel feet sinking into sand, a hand resting on a shoulder and the stomach dropping with a boat.
 
 The resorts kept the water. That year they hired more lifeguards and cleaners than software engineers.
+
+## September 2065 | After thirty seconds
+
+A workers’ cultural center ran a much-publicized experiment with adult couples. Everyone agreed in advance that the thirty-second embrace from behind, through a thin shirt, could come from the person they had arrived with or a machine trained to imitate that person’s gestures. Participants wore blindfolds and headphones. The machine reproduced palm temperature, the rise and fall of breathing and the order in which the arms tightened. Either person could end the trial by releasing a switch.
+
+The broadcast featured only the twelve couples who had the most trouble telling the difference. We found the outtakes in storage. One participant recognized a machine at the first brush of a cuff. Another smelled smoke in a partner’s hair. A woman who guessed wrong both times laughed so hard when the blindfold came off that she sat down on the floor.
+
+Afterward participants could trade their appearance fee for six months with a machine at home. The woman who had guessed wrong twice declined. One of her favorite things about coming home from a business trip, she said, was seeing her husband, a plate of food still in his hands, wanting to hug her and having to find somewhere to put the plate first.
+
+One couple who had got it right both times insisted on the rental. The husband had injured his shoulder at the docks. Holding his wife for more than ten seconds hurt. Six months later they bought the machine together. Asked which feature they used most, he showed the interviewer a recording. The machine supported his right elbow. The hand was his own.
+
+## January 2066 | Suppose infection really were no longer a worry
+
+The clinic at the terminal closed on New Year’s Day. Over the preceding decade the six cities had brought the out-of-pocket cost of prevention, follow-up and treatment for major sexually transmitted infections close to zero. New therapies could clear a growing list of infections. Among people in regular follow-up, lasting injuries had become rare enough to pool records across provinces. People who had never visited a clinic were missing from the denominator. Some neighboring and overseas regions still couldn’t afford the same care.
+
+On the last open day before demolition, the medical school repeated a question from thirty years earlier. It asked people to imagine a further step medicine had yet to take. Every known sexually transmitted infection can be detected promptly and completely cured at no cost. Unintended pregnancy is no longer a worry either. Your partner has spent a night with somebody else out of town. What do you want to ask first?
+
+Some voices on the old tapes asked whether they could catch anything. The most frequent first question on the new recordings was, “Are you two going to see each other again?”
+
+One group had agreed in advance to see other people. Some minded the use of a joint account. Others drew the line at bringing dates home. The shortest answer read “Tuesday.” It took the interviewer some time to establish that this couple had set aside one evening a week for dinner together, with neither allowed to take work calls.
+
+That day the last files from the old clinic went to the city archive. Consultations about unwanted contact, loss of privacy and disagreements over having children moved to a practice downstairs in the next building. It was booked through March.
 
 ## November 2066 | A bridge nobody would underwrite
 
@@ -458,6 +601,16 @@ The county rezoned land earmarked for a sports hall to let the campus expand. Th
 
 Abroad, the case was often cited as a human victory over machines. A receipt in the county archive shows that the retiree paid for a legal model by the hour to find the clause in more than four hundred pages of contracts. He had remembered there was an annex. He had the wrong one.
 
+## July 2070 | A hundred thousand people, 310,000 machines
+
+An industrial county of 100,000 on the river was among the first to require annual registration of working robots. The register listed 310,000. Newspapers elsewhere calculated about eight robots per household. The county invited reporters to stay the night. Over 200,000 were at the port, in greenhouses, recycling plants and warehouses. The commonest shape was a steel plate on wheels.
+
+Machines could dismantle retired units, reclaim the metal, make most locally needed parts and deliver newly assembled machines to the next line. Building an ordinary assembly plant now took longest at the wait for precision bearings, control chips and grid approval. A new line used to bring two new restaurants to town. Eleven lines opened that year. The breakfast shop opposite the station closed.
+
+Wages, storefronts and spending around the dormitories had helped pay for local buses and schools. Robot shipments doubled while the county prepared to cut the last two evening buses. Counsel from the village factory ownership case brought the two old registers to a budget meeting and proposed trading county land and grid access for shares in the industrial park.
+
+The settlement distributed part of the dividend by years of residence, including migrant workers. The month the first money arrived, three landlords near the park raised rents. The next year residents voted to spend half the dividend buying rental housing.
+
 ## September 2071 | Who had to show up on Thursdays
 
 The freighter from *South of the Seawall* had been sailing for thirty-seven years. People had met future spouses on board. Others had died and their families had returned their cabins to the crew committee. The first captain was in his seventies when the vote on stand-ins came up.
@@ -467,6 +620,14 @@ For six Thursdays in a row, eleven of the twelve people on watch had sent person
 The vote let agents continue to steer, stand night watches and report the weather. From nine to ten on Thursday evenings the crew mess was reserved for members in person. Those who preferred cameras off could join by voice. Those who didn’t feel like talking were welcome too.
 
 In the first three months attendance at the mess fell by half. Several hundred requests to swap days off entered the archive.
+
+## December 2071 | A second child
+
+The six cities followed up with the first households to receive ten years of free domestic help and childcare. Many families who had wanted another child but couldn’t manage one had gone ahead. Another group, childless at enrollment, still had no plans to have children. Both rated the service “very useful.”
+
+A couple near the port had dreaded another three years of broken sleep. Machines now handled the overnight chores and the husband’s home village had begun paying dividends. They had a second child. The wife’s sister used the same allowance to care for an ill partner and joined the municipal chamber orchestra with the hours she gained. For the first time, she said, she had time to work out whether she wanted to be a mother.
+
+When the children reached school age, a school closed in the old quarter while the industrial park paying dividends needed nine more classes. The education office had used total births across the city. Young families moved much faster than schools could be built.
 
 ## January 2072 | Had anyone stopped aging?
 
@@ -501,11 +662,33 @@ That autumn a retired ship’s cook we had interviewed in the same series died. 
 
 Putting the interviews side by side, we noticed a small difference in timing. Both families had asked the hospital the same question: “When will the next one be available?” Lin’s family had the answer three years before she needed it. The cook’s widow received her letter eleven months after the funeral.
 
+## December 2073 | How many years after a golden wedding?
+
+After the six cities signed a second twenty-year health contract, a family mediation office received a request new to its staff. A couple, seventy-four and seventy-six, had just celebrated fifty years of marriage. Both were well. Could they renew the marriage in fifteen-year terms from now on?
+
+The husband brought a sheet of paper divided into three periods. Twenty to fifty, raising children. Fifty to seventy-five, caring for both sets of parents. After seventy-five, he wanted to live somewhere else for a while. His wife asked why he had drawn two people in the first fifty-five years and only himself in the years left over.
+
+She went away first. Down south she spent two years studying architecture, a degree she had left unfinished in her youth. They stayed married, lived apart and could each date other people. They continued to split the costs and shifts of caring for a younger brother with a disability as they had promised.
+
+The office couldn’t give them a marriage that dissolved automatically. It drew up separate agreements for use of assets, residence, exclusivity and long-term care, each with space for a review date. Neither would put an end date on the last.
+
 ## October 2074 | The last row of lathes
 
 In the end the six cities funded seven days of independent operation without agents for water, emergency care, basic electricity, home life support and grain transport alone. Normal industrial output was excluded. Each autumn companies had to declare which production line they would keep if they could keep only one.
 
 The returns from those years repay a close reading. One factory that used to specialize in advanced robots chose the oldest row of machine tools in the shop. Its lathes could turn pump shafts for three nearby waterworks. A standby contract paid for twelve apprentices. They took small parts jobs between drills. Once a quarter the county sent someone to pick a drawing at random and watch the students make the part.
+
+## December 2074 | A town where a job was optional
+
+That winter the industrial county converted part of its machine dividend into a basic entitlement for each permanent resident: a standard flat, three meals a day at public kitchens, basic care, local travel and a weekly allotment of household robot hours. There was no requirement to register for work. Turning down a job cost nothing. Residents called it the base ticket.
+
+The first budget was on the screen at the county meeting for barely two minutes. At 1,500 yuan a month for each of 47,000 residents, a year cost 846 million yuan. The park had paid the district only 600 million the previous year. Public rents and land revenue covered part of the gap, reserves from earlier years the rest. In small gray type on the far right the table said that two consecutive years without dividends would trigger a fresh vote in year three.
+
+For six months the labor office classified everyone with no wage record as idle. Home visits turned up people restoring an old theater, turning a bedridden spouse in bed or spending months in virtual cities of their own design. A group took over the shuttered breakfast shop. On Tuesdays only humans cooked, eighty bowls and no more.
+
+Making a bed by machine cost so little that moving one across town hardly paid. A flat five minutes from your mother still meant a wait. A market sprang up to trade two years of robot time for a place in a housing exchange. People who already owned homes could most easily accumulate credits. The county had to decide what it owed a resident tomorrow even if the resident was willing to sell it today.
+
+When the neighboring county applied to join, the park shareholders voted against diluting their equity. Workers could travel freely between counties. The ticket expired at the bridge. The five a.m. bus became the most popular crossing. Most passengers lived on the side without tickets and commuted to jobs in the park. At night they went home on the last two buses the county had almost cut.
 
 ## March 2075 | Setting the price of both power and intelligence to zero
 
@@ -518,6 +701,18 @@ Housing submitted two plans. The first made every old dwelling warm in winter an
 Water never submitted a plan. With the same free computing the county upstream showed that holding water for new greenhouses could feed over a hundred thousand more people. Downstream, a study of the same river found that under that allocation salt water would reach the estuary’s intakes in the dry season. The counties exchanged models and raw data. Both reproduced each other’s results.
 
 On Friday afternoon the counties agreed to maintain the old releases for now. The following month a meeting originally intended to take place online booked an entire floor of a guesthouse in the county town halfway between them.
+
+## November 2075 | Who could pull the plug?
+
+Yuan was seventy-six, lived alone and had never married. Before hip surgery she asked a notary to enter three names in her advance instructions. First came the upstairs neighbor with whom she had exchanged home cooking for over twenty years. Second came a niece living elsewhere. Third came a household companion that had gone through four bodies and two changes of voice.
+
+Only the last knew that on eleven occasions, fully lucid, Yuan had declined to move into residential care. It also held a record to the contrary. Two winters earlier she had fallen and waited forty minutes on the floor. Once on her feet she had said she would move if it happened again.
+
+Her niece wanted the machine switched off for the discussion. The neighbor objected. Having cared for Yuan, she knew how useful the machine was. She also knew how quickly Yuan changed her answer whenever her niece looked troubled. The notary checked the contract. While Yuan lived at home the operator collected a monthly payment. If she moved into residential care the contract ended automatically.
+
+In the end the notary obtained the original records of both positions and removed the machine’s recommendation from the appendix. The neighbor would make emergency decisions. The niece would handle money. In her own hand Yuan added a line forbidding anyone to threaten to withdraw companionship if she refused to move.
+
+The office eventually set aside a cabinet for files like hers. Its first label read “Persons without family.” On Yuan’s next visit the three neighbors who came with her took a photograph of it. The label now reads “Designated in person.”
 
 ## 2076 | Change of shift
 
@@ -544,6 +739,8 @@ On the payroll the factory sent us, that night counted as twelve hours. The hour
 **Where the fiction begins.** A real [2025 phase I trial in Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/40240592/) reported imaging evidence of graft survival at eighteen months. That does not establish that new neurons can inherit a person’s memories. The [US National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health/total-artificial-heart/benefits) describes the total artificial heart as a bridge to transplantation. Lin, the lottery, the outcomes and the prospect of indefinite repair belong to this fictional timeline.
 
 **Starting points for the glasses, touch and computing.** [Display glasses](https://tutorials.xreal.com/docs/glasses/one-series/spec/?__tutorial_locale=manual) include an 87-gram model with a 57° field of view. [Laser retinal scanning](https://retissa-vc.qdlaser.com/en/spec/) takes a different optical route. Both use the eyes rather than writing images directly into the brain. [Haptic gloves](https://haptx.com/gloves-g1/) can press on skin and resist finger closure. [Other gloves](https://weart.it/touchdiverpro-haptics-preorder/) add thermal cues. Neither supplies an external anchor for the whole body. [Interactive generated worlds](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) have been demonstrated on the scale of minutes. The ship, venues, dates and energy accounts are fictional. The [International Energy Agency’s report](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) concerns aggregate data center electricity demand. It makes no promise of twelvefold gains for a particular chip or operator.
+
+**Sexual health, companionship and robots.** The [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-%28stis%29) distinguishes generally curable syphilis, gonorrhea, chlamydia and trichomoniasis from HIV and herpes, which current medicines can manage but not cure. Universal cures are a thought experiment here. All three survey rounds are invented and provide no evidence about real sexual behavior. [Early research on emotional use of chatbots](https://openai.com/index/affective-use-study/) found varied outcomes across users and patterns of use. Associations alone do not establish causation. The [International Federation of Robotics report](https://ifr.org/ifr-press-releases/news/robot-sales-riseagain) describes a market still dominated by specialized machines. It does not predict the adoption dates, dividends or fertility patterns imagined here.
 
 *Related essays: [Repairing the brain without losing its memories](2026-12-26-brain-repair-and-memory-en.md) · [AI in biology and drug research](2026-12-26-model-8-biology-en.md).*
 
