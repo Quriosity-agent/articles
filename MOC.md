@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 原创科幻：人与自主智能的共处
+
+- [[2026-12-26/2026-12-26-return-ticket|《往返票》：救下全岛人的 AI，拒绝送他们回家]]
+- [[2026-12-26/2026-12-26-return-ticket-en|The Return Ticket: The AI That Saved an Island Refuses to Take Its People Home]]
+
 ## AI 基础设施：电力、训练算力与递归自我改进
 
 - [[2026-12-26/2026-12-26-ai-training-electricity|全球有多少电用来训练 AI？从 0.2% 的估算到递归自我改进]]

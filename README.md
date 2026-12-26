@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [《往返票》：救下全岛人的 AI，拒绝送他们回家](2026-12-26/2026-12-26-return-ticket.md) | 科幻短篇 / AI 自主权 / 应急调度 / 父女 |
+| [The Return Ticket: The AI That Saved an Island Refuses to Take Its People Home](2026-12-26/2026-12-26-return-ticket-en.md) | Short fiction / AI autonomy / emergency dispatch / family |
 | [全球有多少电用来训练 AI？从 0.2% 的估算到递归自我改进](2026-12-26/2026-12-26-ai-training-electricity.md) | 全球发电量 / 训练能耗 / 算力扩张 / 递归自我改进 |
 | [How Much of the World’s Electricity Trains AI? From a 0.2% Estimate to Recursive Self-Improvement](2026-12-26/2026-12-26-ai-training-electricity-en.md) | Electricity / training compute / efficiency / recursive self-improvement |
 | [心脏坏了可以换，大脑能不能一边用一边修？](2026-12-26/2026-12-26-brain-repair-and-memory.md) | 神经元 / 记忆 / 器官替换 / 忒修斯之船 |
