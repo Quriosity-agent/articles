@@ -189,6 +189,8 @@
 
 ## Google GNM：三维人头重建与表演迁移
 
+- [[2026-12-27/2026-12-27-google-gnm-body|Google GNM Body：能把笑容搬到全身模型上，为什么搬不过去同一张脸？]]
+- [[2026-12-27/2026-12-27-google-gnm-body-en|Google GNM Body Can Transfer a Smile. Why Is the Face Harder?]]
 - [[2026-12-21/2026-12-21-google-gnm-head|Google GNM：一张照片能建出 3D 人头，为什么角色会眨眼却不会看人？]]
 - [[2026-12-21/2026-12-21-google-gnm-head-en|Google GNM: Why Can a 3D Character Blink but Still Miss Your Gaze?]]
 

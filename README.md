@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-27
+
+| 文章 | 主题 |
+|------|------|
+| [Google GNM Body：能把笑容搬到全身模型上，为什么搬不过去同一张脸？](2026-12-27/2026-12-27-google-gnm-body.md) | GNM Body / 表情迁移 / 身份拟合 / 骨骼扭转 |
+| [Google GNM Body Can Transfer a Smile. Why Is the Face Harder?](2026-12-27/2026-12-27-google-gnm-body-en.md) | GNM Body / expression transfer / identity fitting / twist joints |
+
 ## 📅 2026-12-26
 
 | 文章 | 主题 |
