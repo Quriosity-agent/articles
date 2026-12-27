@@ -42,6 +42,8 @@
 
 ## AI 与生物学：从旧数据到临床证据
 
+- [[2026-12-26/2026-12-26-ai-drug-discovery-clinical-evidence|AI 能设计分子了，为什么新药还得等？两款候选药的 52 周考题]]
+- [[2026-12-26/2026-12-26-ai-drug-discovery-clinical-evidence-en|AI Can Design a Molecule. What Takes Another 52 Weeks?]]
 - [[2026-12-26/2026-12-26-model-8-biology|Model 8 会先改变哪一段生物医药研发？从罕见病到虚拟细胞和抗衰老]]
 - [[2026-12-26/2026-12-26-model-8-biology-en|Where Could Model 8 Change Biology First? Rare Diseases, Virtual Cells and Aging]]
 

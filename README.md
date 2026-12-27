@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 能设计分子了，为什么新药还得等？两款候选药的 52 周考题](2026-12-26/2026-12-26-ai-drug-discovery-clinical-evidence.md) | AI 制药 / 湿实验反馈 / 虚拟细胞 / 临床终点 |
+| [AI Can Design a Molecule. What Takes Another 52 Weeks?](2026-12-26/2026-12-26-ai-drug-discovery-clinical-evidence-en.md) | AI drug discovery / lab-in-the-loop / virtual cells / clinical endpoints |
 | [大模型下棋只赢 19%，它写的程序为什么能赢 75%？](2026-12-26/2026-12-26-code-beats-its-author.md) | 启发式学习、围棋自弈与 ImageNet 逐图复核 |
 | [The Model Won 19% of Its Go Games. How Did Its Code Win 75%?](2026-12-26/2026-12-26-code-beats-its-author-en.md) | Heuristic learning, Go self-play and an ImageNet recount |
 | [FTLC 把 RocksDB 构建压到 1.98 秒，AI 写代码能快多少？](2026-12-26/2026-12-26-ftlc-compiler-build-time.md) | C/C++ 编译器 / RocksDB / 并行构建 / AI 编程 |
