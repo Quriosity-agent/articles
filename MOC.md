@@ -189,6 +189,11 @@
 - [[2026-12-21/2026-12-21-openai-voyager-gpt-ada|OpenAI Voyager 与 GPT-Ada：一小时跑通一个游戏任务，两周做出的又是什么？]]
 - [[2026-12-21/2026-12-21-openai-voyager-gpt-ada-en|OpenAI Voyager and GPT-Ada: One Hour for a Quest, Two Weeks for a Game Prototype]]
 
+## Nobody：浏览器里的交互式数字人
+
+- [[2026-12-28/2026-12-28-nobody-webgpu-face|Nobody 的脸藏在哪？四行数据占了 18.4% 的源码]]
+- [[2026-12-28/2026-12-28-nobody-webgpu-face-en|Where Does Nobody Keep His Face? Four Lines Take Up 18.4% of the Source]]
+
 ## Google GNM：三维人头重建与表演迁移
 
 - [[2026-12-27/2026-12-27-google-gnm-body|Google GNM Body：能把笑容搬到全身模型上，为什么搬不过去同一张脸？]]
