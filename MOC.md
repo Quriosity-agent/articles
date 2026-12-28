@@ -194,6 +194,11 @@
 - [[2026-12-28/2026-12-28-nobody-webgpu-face|Nobody 的脸藏在哪？四行数据占了 18.4% 的源码]]
 - [[2026-12-28/2026-12-28-nobody-webgpu-face-en|Where Does Nobody Keep His Face? Four Lines Take Up 18.4% of the Source]]
 
+## Astra Hand：程序化手部动画与接触形变
+
+- [[2026-12-27/2026-12-27-astra-hand|Astra Hand：把手做得更逼真，为什么要改那颗球？]]
+- [[2026-12-27/2026-12-27-astra-hand-en|Astra Hand: Why Changing the Ball Makes the Hand Look More Real]]
+
 ## Google GNM：三维人头重建与表演迁移
 
 - [[2026-12-27/2026-12-27-google-gnm-body|Google GNM Body：能把笑容搬到全身模型上，为什么搬不过去同一张脸？]]

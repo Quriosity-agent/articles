@@ -17,6 +17,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Astra Hand：把手做得更逼真，为什么要改那颗球？](2026-12-27/2026-12-27-astra-hand.md) | Astra Hand / 程序化建模 / 泡沫形变 / C++ 对照实测 |
+| [Astra Hand: Why Changing the Ball Makes the Hand Look More Real](2026-12-27/2026-12-27-astra-hand-en.md) | Astra Hand / procedural modeling / foam deformation / C++ ablation |
 | [Google GNM Body：能把笑容搬到全身模型上，为什么搬不过去同一张脸？](2026-12-27/2026-12-27-google-gnm-body.md) | GNM Body / 表情迁移 / 身份拟合 / 骨骼扭转 |
 | [Google GNM Body Can Transfer a Smile. Why Is the Face Harder?](2026-12-27/2026-12-27-google-gnm-body-en.md) | GNM Body / expression transfer / identity fitting / twist joints |
 
