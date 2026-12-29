@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [365 字节让宇树灵巧手转笔：我们把第一拍拨快了 20 毫秒](2026-12-29/2026-12-29-dex5s-365-byte-pen.md) | Dex5-S / 启发式学习 / MuJoCo / 转笔节拍对照 |
+| [A 365-Byte Pen Spinner: What Happens If the Hand Starts One Tick Ahead?](2026-12-29/2026-12-29-dex5s-365-byte-pen-en.md) | Dex5-S / heuristic learning / MuJoCo / phase sensitivity |
 | [Anime Meadow：9 张贴图，怎么长出一整片能走进去的草地？](2026-12-29/2026-12-29-anime-meadow.md) | Clay Engine / Three.js / 程序化植被 / WebGL 移植 |
 | [Anime Meadow: How Nine Textures Become a Landscape You Can Walk Through](2026-12-29/2026-12-29-anime-meadow-en.md) | Clay Engine / Three.js / procedural foliage / WebGL port |
 | [匿名朗兰兹证明的「4/8」：MIT 的数学家到底验证了什么？](2026-12-29/2026-12-29-langlands-lean-gln.md) | 朗兰兹纲领 / Lean / 模性定理 / 形式化核验 |
