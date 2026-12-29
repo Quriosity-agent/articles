@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Anime Meadow：9 张贴图，怎么长出一整片能走进去的草地？](2026-12-29/2026-12-29-anime-meadow.md) | Clay Engine / Three.js / 程序化植被 / WebGL 移植 |
+| [Anime Meadow: How Nine Textures Become a Landscape You Can Walk Through](2026-12-29/2026-12-29-anime-meadow-en.md) | Clay Engine / Three.js / procedural foliage / WebGL port |
 | [匿名朗兰兹证明的「4/8」：MIT 的数学家到底验证了什么？](2026-12-29/2026-12-29-langlands-lean-gln.md) | 朗兰兹纲领 / Lean / 模性定理 / 形式化核验 |
 | [The Anonymous Langlands Proof: What Did Four of Eight Checks Verify?](2026-12-29/2026-12-29-langlands-lean-gln-en.md) | Langlands program / Lean / modularity / proof verification |
 | [Meta Stem Fission 拆一首歌：为什么轻量版快，为什么 other 不是伴奏？](2026-12-29/2026-12-29-meta-stem-fission.md) | 音乐分轨 / 人声盲听 / 分离器计算量 / 去混响 |

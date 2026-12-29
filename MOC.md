@@ -22,6 +22,8 @@
 
 ## 程序化材质与游戏渲染
 
+- [[2026-12-29/2026-12-29-anime-meadow|Anime Meadow：9 张贴图，怎么长出一整片能走进去的草地？]]
+- [[2026-12-29/2026-12-29-anime-meadow-en|Anime Meadow: How Nine Textures Become a Landscape You Can Walk Through]]
 - [[2026-12-26/2026-12-26-matsynth-procedural-materials|Matsynth 把 28 MB 石板路存成 85 KB，显卡还要画什么？]]
 - [[2026-12-26/2026-12-26-matsynth-procedural-materials-en|Matsynth Fits a 28 MB Pavement Into 85 KB. What Does the GPU Still Have to Draw?]]
 
