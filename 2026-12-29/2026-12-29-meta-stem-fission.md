@@ -52,13 +52,59 @@ Large 每块要分别处理三个目标，每个目标再迭代三次。Small �
 
 [论文第 7 节](https://arxiv.org/pdf/2612.27694#page=8)给出的三分钟四轨耗时是 B300 上 26.4 秒、RTX PRO 6000 上 71.8 秒。它没有给出同一张卡上 Small 的配对计时。想知道自己的机器能省多久，先缓存权重，再分别测“只取人声”和“全部四轨”，不要拿上述时间直接除以 40。
 
+## 和 Logic Pro、Photon、Demucs 比，差多少？
+
+最有说服力的是三款工具在同一套评分代码下的结果。[论文表 1](https://arxiv.org/html/2612.27694v1#S5.T1)用 MUSDB18-HQ 的 50 首测试歌曲，对照已知原轨计算分段信号失真比（cSDR，单位 dB，越高越好）。逐轨剔除静音片段时，Stem Fission 四轨平均比 Logic Pro 高 **2.83 dB**，比 Photon 高 **3.15 dB**。这衡量的是信号与参考轨的接近程度，不能换算成听感好多少个百分点。
+
+| 系统 | 人声 | 鼓 | 贝斯 | 其他 | 四轨平均 |
+|---|---:|---:|---:|---:|---:|
+| **Stem Fission** | 15.30 | 16.84 | 15.68 | 12.05 | 14.97 |
+| Apple Logic Pro 13.0.1 | 12.25 | 13.49 | 12.27 | 10.56 | 12.14 |
+| iZotope Photon (4 Stem Ultra) | 12.06 | 13.03 | 12.02 | 10.19 | 11.82 |
+| BS-RoFormer L=12 | 12.72 | 12.91 | 13.32 | 9.01 | 11.99 |
+| AudioShake | 13.50 | 12.10 | 11.90 | 9.20 | 11.68 |
+| ACE Studio | 11.67 | 10.93 | 11.83 | 9.26 | 10.92 |
+| Sparse HT Demucs (FT) | 9.37 | 10.83 | 10.47 | 6.41 | 9.27 |
+
+前三行由论文团队用相同的 museval 0.4.1 代码评分。改成四轨共同筛选有效片段后，三者均分依次为 **14.48、11.72、11.40 dB**，排名没变。对想抽人声的剪辑师，第一列比均分更有用：同一套逐轨评分下，Stem Fission 的人声比 Logic Pro 高 3.05 dB。
+
+后四行只作参考。BS-RoFormer 未披露静音处理方式，AudioShake 是厂商自报且未披露指标口径，ACE Studio 的成绩来自有损 Opus 导出，Demucs 用的是四轨共同筛选。不能把整张表当作七款软件在相同设置下的复测。
+
+## MVSEP 第三方榜单：Large 还是 Small？
+
+2026 年 12 月 29 日查阅 [MVSEP Multisong 人声榜](https://mvsep.com/quality_checker/multisong_leaderboard?sort=vocals)和[非集成榜](https://mvsep.com/quality_checker/multisong_leaderboard?ensemble=0)时，按人声排序的前四行是原始分轨及其压缩版本。排在这些参照项之后的第一个分离模型是 **Large · Highest**。下表按提交编号选列，省略重复配置。这里是另一套数据上的 SDR，不能和上表的 cSDR 相减。
+
+| 模型与质量档 | 提交 ID | 人声 SDR (dB) | 伴奏 SDR (dB) |
+|---|---:|---:|---:|
+| **Stem Fission V1 Large · Highest** | 11617 | 13.1840 | 19.4911 |
+| Stem Fission V1 Large · High | 11618 | 13.1065 | 19.4138 |
+| Stem Fission V1 Large · Medium | 11619 | 12.7120 | 19.0193 |
+| MVSEP Ensemble (2026-11-20) | 11330 | 12.4823 | 18.7900 |
+| BS RoFormer 124 bands | 10197 | 12.3339 | 18.6414 |
+| MVSEP SubRoFormer | 11329 | 12.2332 | 18.5409 |
+| Stem Fission V1 Small · Highest | 11609 | 11.5818 | 17.8892 |
+| Stem Fission V1 Small · Medium | 11611 | 11.5482 | 17.8557 |
+
+这张表能帮你做两个决定：
+
+- **先选模型。** Large 即使用 Medium，人声和伴奏也都超过表中的 MVSEP 集成方案。Small 即使用 Highest，两项仍低于 BS RoFormer 124 bands。“快 40 倍”和“榜首音质”说的是不同版本。
+- **再选质量档。** Large 从 High 调到 Highest，人声和伴奏各涨约 0.08 dB；同样是 Highest，从 Small 换到 Large 则各涨约 1.60 dB。批量剪辑可以先用 Large · High，拿最难的一句对比 Highest，听听镲片有没有混进齿音、尾音有没有断，再决定要不要整批重跑。
+
 ## 盲听接近原轨，能直接替换吗？
 
 ![论文图 4：三组人声的评分分布与均值](imgs/meta-stem-fission/scores.png)
 
-[论文第 5.1 节与图 4](https://arxiv.org/html/2612.27694v1#S5.F4)里，11 人分别听 10 首歌的三个匿名版本，每段 10 秒，共 330 次评分。听众考虑串音、失真和自然度，满分五星。Stem Fission 平均 3.89，真实人声分轨 3.86，Demucs 2.85。
+[论文第 5.1 节与图 4](https://arxiv.org/html/2612.27694v1#S5.F4)让 11 位听众各听 10 首歌的三个匿名版本，每段 10 秒，随机播放。听众根据串音、失真和自然度打分，每组 110 次，共 330 次。这里听的只有人声，不包括伴奏。
 
-前两者的平均差只有 0.03 星，95% 置信区间从 −0.15 到 +0.21。实验问的是听起来好不好，没有要求听众辨认真伪。它支持这批人声片段平均听感接近，不能推广成 Small、去混响模型或电影对白都能恢复录音棚原轨。
+| 人声来源 | 平均分（满分 5 星） | 获得 4 或 5 星的比例 |
+|---|---:|---:|
+| Stem Fission | 3.89 | 65% |
+| 真实独立人声 | 3.86 | 62% |
+| Demucs v4 (`htdemucs_ft`) | 2.85 | 32% |
+
+同一位听众给同一首歌的两个版本打分，结果更容易理解：对上 Demucs，Stem Fission 有 **70 次得分更高、31 次打平、9 次更低**。换成真实人声，结果是 **30 次更高、47 次打平、33 次更低**。与原轨的平均差为 0.03 星，95% 置信区间为 −0.15 到 +0.21，差异不显著（p = 0.85）。
+
+也就是说，在这批短片段上，Stem Fission 比 Demucs 更受好评，和原始人声的平均听感接近。听众没有做真假辨认，实验也没有单独证明 Small、去混响模型或电影对白能达到同样水平。
 
 ## 剪辑台上的三步
 
@@ -77,4 +123,4 @@ stem-fission final/mix/vocals.wav --model dereverb-v1-Large --output-dir dry
 
 [代码和权重采用 MIT 许可](https://github.com/facebookresearch/stem-fission/blob/68b464ecb92f6d6b60747e52a46279b77e401db5/LICENSE)，编码器还附带 [PupuM2D 的 MIT 声明](https://github.com/facebookresearch/stem-fission/blob/68b464ecb92f6d6b60747e52a46279b77e401db5/LICENSE_PupuM2D)。工具许可不授予输入歌曲或录音的发行权。另据[设备选择代码](https://github.com/facebookresearch/stem-fission/blob/68b464ecb92f6d6b60747e52a46279b77e401db5/stem_fission/pipeline.py#L74-L96)，默认优先使用 CUDA，否则使用 CPU。不能把 4 GB 的 BF16 指标直接当成 Mac 上的速度保证。
 
-*本文核对了论文、[权重清单](https://huggingface.co/facebook/stem-fission/tree/main)和代码版本 68b464e，复算了调用次数，未在本机运行权重、计时或组织盲听。*
+*本文核对了论文、MVSEP 榜单、[权重清单](https://huggingface.co/facebook/stem-fission/tree/main)和代码版本 68b464e，复算了调用次数，未在本机运行权重、计时或组织盲听。*
