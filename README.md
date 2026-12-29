@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [匿名朗兰兹证明的「4/8」：MIT 的数学家到底验证了什么？](2026-12-29/2026-12-29-langlands-lean-gln.md) | 朗兰兹纲领 / Lean / 模性定理 / 形式化核验 |
+| [The Anonymous Langlands Proof: What Did Four of Eight Checks Verify?](2026-12-29/2026-12-29-langlands-lean-gln-en.md) | Langlands program / Lean / modularity / proof verification |
 | [Meta Stem Fission 拆一首歌：为什么轻量版快，为什么 other 不是伴奏？](2026-12-29/2026-12-29-meta-stem-fission.md) | 音乐分轨 / 人声盲听 / 分离器计算量 / 去混响 |
 | [Meta Stem Fission: Why Small Runs Faster and “Other” Is Not a Backing Track](2026-12-29/2026-12-29-meta-stem-fission-en.md) | Music separation / listening test / inference cost / dereverb |
 | [MAGI-2 能拍 30 秒 1080p，为什么下载权重后只能选到 720p？](2026-12-29/2026-12-29-magi-2-open-weights.md) | MAGI-2 / 参考图超分 / 声画同步 / 本地部署 |

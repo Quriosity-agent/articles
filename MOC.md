@@ -97,6 +97,11 @@
 - [[2026-12-24/2026-12-24-video-rendering|视频渲染到底慢在哪？从 fframes 的 30 倍加速到一次 97 毫秒的 4K 拼接]]
 - [[2026-12-24/2026-12-24-video-rendering-en|Where Video Rendering Loses Time: A 30× Benchmark and a 97 ms 4K Join]]
 
+## 朗兰兹纲领与 Lean 证明核验
+
+- [[2026-12-29/2026-12-29-langlands-lean-gln|匿名朗兰兹证明的「4/8」：MIT 的数学家到底验证了什么？]]
+- [[2026-12-29/2026-12-29-langlands-lean-gln-en|The Anonymous Langlands Proof: What Did Four of Eight Checks Verify?]]
+
 ## 量子拓扑：Lean 证明与定义审计
 
 - [[2026-12-23/2026-12-23-lean-golden-library|17 条定理都成立，研究对象却不存在？走进 Lean 的量子拓扑库]]
