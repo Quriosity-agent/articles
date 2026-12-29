@@ -13,18 +13,76 @@ type: article
 
 Tykoo 把翁家翌（Jiayi Weng）关于启发式学习的讨论整理成了 19 条。里面有两个想法值得放在一起读：代码也能存储学到的知识；如果学习变成改代码，或许就能靠回归测试保住旧本事。翁家翌自己公开的实验，恰好能让我们看看这两件事之间隔着多远。
 
+## 不用神经网络，怎么认出一座山？
+
+![CIFAR-100 测试集第 1 张照片，山峰](imgs/heuristic-learning-code-as-model/mountain.png)
+
+*图源：[翁家翌仓库里的放大图](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/example.png)。实际输入是 [32 × 32 的 RGB 数据](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/example.rgb)。*
+
+这张照片的标准答案是「山」。文章开头那个 21 KB 的新版分类器 `pairs256`，选的是「蜘蛛」。先看看它看到了什么。
+
+**第一步，量出明暗交界。** 原图有 1,024 个像素，每个像素有红、绿、蓝三个数。把左上角记作 `(0, 0)`，坐标 `(20, 7)` 的颜色是 `(212, 205, 209)`，紧挨着的下一行是 `(122, 109, 114)`。用 `(红 + 2 × 绿 + 蓝) / 4` 算亮度，两个点分别是 207.75 和 113.5。只挪一个像素，亮度就降了 94.25。这是边缘的线索，至于边缘属于山脊还是屋顶，单靠它还分不出来。
+
+[程序](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.s#L154-L230)在水平、垂直和两条对角线上都做比较。它既看两侧的亮度差，也看中间的点是否比两侧格外亮或暗。再加上亮度、红减绿、蓝减绿和到画面中心的相对位置，一共是 **8 张特征图**。
+
+**第二步，看哪些线索经常一起出现。** 想象拿一个 4 × 4 的取样框在照片上移动。每个框里看 16 个位置，每个位置读 8 个数，一个框就有 128 个读数。程序在 256 处放这个框，比较各项读数在哪些地方一起变强或变弱，得到一张 128 × 128 的关联表。比如，某个位置有明显斜边时，旁边的颜色是否也经常偏蓝？
+
+它用三种尺度取样，把结果合起来，反复计算这些关联，再从表中分散地取四分之一。原图和左右镜像各走一遍，合成 **4,096 个数**。[取样和运算源码](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.s#L326-L508)
+
+**第三步，用有答案的照片学会打分。** 哪些数对认山有用？这得看 [5 万张带标签的训练图](https://www.cs.toronto.edu/~kriz/cifar.html)。程序把 4,096 个数分成 256 组，每组 16 个。对每一个类别，它都在每组里试 32 种办法：选哪个数？加上它，还是减去它？[训练程序](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.c#L117-L165)对照正确标签，反复调整选择和各类的起始分。
+
+来了新照片，每一类从自己的起始分出发，累加 256 组投票，分最高的类别获胜。**没有神经网络，仍然有监督学习。** 这里用公式规定了怎样量图像，再从样本中学习怎样计分。典型的卷积神经网络还会从数据中学习提取特征的滤波器。两者做这道题时，都只需从 100 个名字里选一个，不要求指出物体的位置，更不要求描述整张照片。
+
+## 21 KB 到底装了什么？
+
+不用把每张训练图都带走，连这 4,096 个数也不用存。换张照片就重新算。要留下的是[打分时查的表](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.c#L53-L86)。
+
+16 选 1 用 4 位就够了，再用 1 位表示加减。每个类别、每组只占 5 位。
+
+| 内容 | 计算方式 | 字节数 |
+|---|---|---:|
+| 选择表 | 100 类 × 256 组 × 5 位 ÷ 8 | 16,000 |
+| 起始分 | 100 类 × 2 字节 | 200 |
+| 可执行程序 | [作者发布的文件清单](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/payloads.tsv)中的 `run` | 4,992 |
+| 合计 | 16,200 字节学习结果 + 4,992 字节程序 | **21,192** |
+
+所以，**21 KB 是部署文件的大小**。它没算运行时展开的矩阵和临时数据。[原生版本](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/README.md#hardware)还用到 Intel AMX 矩阵指令。文件能塞进手表，跟手表能不能高效地跑它，是两个问题。
+
+## 「山」输在哪一票？
+
+作者的[逐图记录](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/predictions.csv.gz)给了正确标签和最后的选择，没有公布每一票。我们用 [NumPy 脚本](sources/heuristic-learning-code-as-model/mountain.py)按源码重算了这张图，读入作者的 [16,200 字节模型](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/weights/pairs256)。下面是复算的分数，不是概率。第一名与作者记录一致；矩阵运算和取整的细节可能使分数与原生程序略有不同。
+
+| 类别 | 起始分 | 第 2 至 256 组之和 | 第一组 | 总分 | 去掉第一组 |
+|---|---:|---:|---:|---:|---:|
+| 蜘蛛 | −62 | +398 | +5 | **341** | 336 |
+| 火箭 | −243 | +519 | −2 | 274 | 276 |
+| 山 | −145 | +486 | −85 | 256 | **341** |
+| 男人 | −487 | +648 | +85 | 246 | 161 |
+
+这是第一组的 16 个读数，按顺序排开：
+
+```text
+1   5   2   0   1   3  -2   1   0  -3   0   1   0   85   5   3
+```
+
+「蜘蛛」选第 2 个，做加法，得 5 分。「山」对应的 5 位正好是 `11101`：最高位 `1` 表示减，后四位 `1101` 是 13，从 0 数起就指向第 14 个数，扣 85 分。「男人」对应的是 `01101`，同一个数却加了 85 分。**这就是那张 16,000 字节的表在做的事。**
+
+把第一组暂时盖住，「山」以 341 比 336 领先「蜘蛛」5 分。把这组放回来，双方的分差往反方向移动了 90 分，「山」落到第三。
+
+第一组有多特殊？我们对这张图做了 256 次试验，每次对全部 100 类都去掉同一组，下一次先恢复再换一组。252 次选了蜘蛛，2 次选了火箭，1 次选了男人，**只有去掉第一组的那次选中了山**。这能解释这一张图怎样判错，却不能据此断定删掉这组就能提高整体准确率。
+
 ## 两版代码差在哪儿？
 
-假设一个程序在看照片。它把颜色、笔画等线索组合成一张大表，但预算只够检查其中一部分。旧版每行都去看相同的几列。新版看的格子一样多，却把位置分散开了。两版都可以用相同的空间，接触到的信息却不同。
+作者实际改的是取样位置，256 组投票一组没少。回到那张 128 × 128 的关联表：旧版 `columns256` 反复从固定的列取样，新版 `pairs256` 取的格子一样多，却把位置分散开了。两版各自训练了打分表，部署大小完全一样。
 
-这就是 [`pairs.s` 里两个采样分支](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.s#L480-L519)的差别。我们拿作者公布的[逐图预测](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/predictions.csv.gz)，按图像编号把 `columns256` 和 `pairs256` 配起来，再和标准答案比较。
+我们核对了 [`pairs.s` 的两个采样分支](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/native/pairs.s#L463-L508)，再拿作者公布的[逐图预测](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/results/predictions.csv.gz)，按图像编号把两版的答案配起来，与标准答案比较。
 
 | 一万张测试图 | 新版答对 | 新版答错 |
 |---|---:|---:|
 | 旧版答对 | 3,793 | 656 |
 | 旧版答错 | 1,216 | 4,335 |
 
-净增 560 张，准确率从 44.49% 升到 50.09%。实际上，有 4,486 张图换了预测标签。除了表中一进一出的 1,872 张，另外 2,614 张只是从一个错答案换到了另一个错答案。
+净增 560 张，准确率从 44.49% 升到 50.09%。实际上，有 4,486 张图换了预测标签。除了表中一进一出的 1,872 张，另外 2,614 张只是从一个错答案换到了另一个错答案。开头那张山峰图就在其中：旧版选了「床」（5 号），新版选了「蜘蛛」（79 号），正确答案是「山」（49 号）。
 
 换一档体积再做一遍。把同为 69,240 字节的 `columns1024` 和 `pairs1024` 配起来，准确率从 52.25% 升到 56.96%，改对 1,147 张，改错 676 张。两次都能看到同一个现象：总分在涨，一部分原来拿到的分也丢了。
 
@@ -80,3 +138,5 @@ Tykoo 把翁家翌（Jiayi Weng）关于启发式学习的讨论整理成了 19 
 ---
 
 **复算范围**：按 [`bbf62bc` 版本](https://github.com/Trinkle23897/beating-neural-nets/blob/bbf62bc062c414a93d293769867ca0a9adfae2ae/cifar100/no-imports/README.md)的预测文件，重算了 16 个方案在官方测试集上的正确数，核对预测列摘要，并按文件清单加总部署字节。没有重新训练或运行原生分类器，也没有独立验证预测生成时间。作者说明早期实验用过同一测试集。[复算脚本](sources/heuristic-learning-code-as-model/audit.py)只需要 Python 3.10 以上的标准库。
+
+**复算山峰图**：装好 NumPy 后，在 [mountain.py](sources/heuristic-learning-code-as-model/mountain.py) 所在目录运行 `python3 mountain.py`。脚本从同一版本下载原始像素、模型和预测表，校验文件，输出前四名的分数明细和 256 次逐组移除投票的结果。无需下载整套训练图。
