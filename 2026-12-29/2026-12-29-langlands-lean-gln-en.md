@@ -6,6 +6,8 @@ A GitHub repository signed “anonymous” puts Langlands reciprocity over numbe
 
 One detail in the verification table changes the story. **There is one row for the challenge and eight columns for checks.** One of the passes records that the challenge was successfully exported. That matters, but it does not settle a conjecture.
 
+**The record does not establish the full Langlands program, and 4/8 does not mean it is halfway done.** The central claim here concerns GLₙ reciprocity over number fields across dimensions, together with related results. If the claims hold in their classical sense, the payoff is a method that can be used again and again on different equations.
+
 ![The anonymous README and its two dates, as pictured in the original post](imgs/langlands-lean-gln/post.jpg)
 
 ## Why would these connections matter?
@@ -22,7 +24,17 @@ The coefficient of q⁵ is 1. Our point count gives the same number: **5 + 1 −
 
 Two examples illustrate the pattern. Modularity tells us that for this curve the correspondence holds at every prime except the bad prime 11. On one side we count solutions to an equation. On the other we read coefficients of a function. A hard question on one side can become tractable on the other.
 
-That was the decisive move in [Andrew Wiles’s proof of Fermat’s Last Theorem](https://abelprize.no/abel-prize-laureates/2016). A hypothetical counterexample would yield a semistable elliptic curve that could not be modular. Wiles proved that such curves must be modular. This example stands independently of the new repository. The [Langlands program](https://www.ias.edu/ideas/modern-mathematics-and-langlands-program) seeks much broader correspondences. The anonymous author claims a substantial part of that territory for GLₙ, the groups of invertible matrices of varying dimensions, over number fields. That still falls short of unifying all mathematics.
+That was the decisive move in [Andrew Wiles’s proof of Fermat’s Last Theorem](https://abelprize.no/abel-prize-laureates/2016). A hypothetical counterexample would yield a semistable elliptic curve that could not be modular. Wiles proved that such curves must be modular. This example stands independently of the new repository.
+
+## What does a correspondence buy you?
+
+Suppose you want to understand the curve at all primes. You cannot just keep counting. Mathematicians package the data from the primes into a single object called an **L-function**. The catch is that the infinite series used to define it converges in only part of the complex plane. Outside that region, the original summation formula is no longer enough.
+
+Modularity gives us another route. The curve and its modular form have the same L-function, and analysts already know how to work with the latter. We can extend the curve’s L-function beyond the region where its series converges and obtain a symmetry relating values at different points. These are [analytic continuation and a functional equation](https://math.mit.edu/classes/18.783/2025/LectureNotes24.pdf#page=14). **One correspondence lets us bring back a whole set of results proved on the other side.** Knowing how far a function extends, however, does not tell us where all its zeros lie.
+
+The [Langlands program](https://www.ias.edu/ideas/modern-mathematics-and-langlands-program) asks how far that strategy can travel. On the arithmetic side, Galois representations use matrices to describe symmetries such as permutations of the roots of equations that preserve algebraic relations. On the analytic side, automorphic representations organize highly symmetric functions such as modular forms. **Reciprocity** asks which objects on the two sides match and which data agree. **Functoriality** asks a further question: given a suitable link between two groups, can we transfer an automorphic representation from one to the other and predict its new data?
+
+This is why GLₙ matters. It is the group of invertible n-by-n matrices. The modularity example above belongs to the world of GL₂. A systematic correspondence over number fields in arbitrary dimensions would let researchers tackle whole families of problems without guessing a new matching rule for each dimension.
 
 ## Reading the eight columns
 
@@ -47,6 +59,25 @@ Consider [`grandRiemann` on line 37,736](https://github.com/constantterm/gln/blo
 The line also ends in `sorry`, Lean’s placeholder for a proof. Here we are looking at the **challenge**. A different module, `Results.All`, supplies the solution. Calling the project an empty submission because the question sheet has blanks would miss the point of the comparison: does the solution prove the exact statements on that sheet using only the permitted axioms?
 
 Sutherland explicitly leaves a further question open: **Do the formal statements say what mathematicians expect from their names?** In our example, a flawless proof covering only 5 and 7 would not justify the title “All primes of good reduction.” That illustrates why definitions need review. It is not an allegation about the repository.
+
+## What does this submission cover?
+
+**The public record confirms that some machine checks passed. It does not certify any particular classical conjecture as solved.** Here are four groups of targets from the challenge, not four independently confirmed breakthroughs.
+
+| Area | What the author asks the proof to establish | What a reader still needs to check |
+|---|---|---|
+| GLₙ reciprocity over number fields | Separate statements run [from Galois to automorphic](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37661-L37662) and [from automorphic to Galois](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37672-L37676), including compatibility between local and global data. | Which representations qualify in each direction? Do the maps invert each other on the same domain? |
+| Functoriality and transfer | Clauses cover [base change, induction and strong Artin](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37639-L37642), alongside [functorial lifts](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37658-L37659). | Which groups and maps are included? The name `all_representations` cannot settle that. |
+| Ramanujan and Selberg | [One entry](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37630-L37632) combines properties of representations, the Laplacian and spectral bounds for classical forms. | Which forms and groups qualify? Are the bounds as strong as the classical conjectures require? |
+| Riemann-type questions about zeros | [`grandRiemann`](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37736) joins two statements. [A separate entry](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37732) concerns motives. | Which L-functions, normalizations and zeros are covered? Reciprocity alone does not settle those questions. |
+
+Take the first direction of reciprocity. [Line 37,661](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37661) states what follows given data satisfying `IsLocalLanglandsData`. Do such data exist? At [line 8,289](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L8289-L8292), the definition of `LLC` explicitly includes an existence claim. At [line 37,621](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37621), the theorem `Results.words` lists `LLC` as a required conclusion. **The challenge separates existence from what follows once the data are in hand.** That explains where the premise comes from. Whether the formal definitions capture their classical counterparts still needs review.
+
+### Which questions does this leave open?
+
+- **The program for general groups.** Even when n runs over all positive integers, GLₙ is still one family. Symplectic and special orthogonal groups preserve additional structure. [Functoriality for general reductive groups](https://abelprize.no/sites/default/files/2021-04/citation_English_Abel_2018%20Robert%20Langlands.pdf) calls for a wider range of transfers. Even a proof of all the GLₙ claims would need further arguments to cover those groups and maps.
+- **The classical Riemann hypothesis.** To establish from this library that [every nontrivial zero of the Riemann zeta function lies on the critical line](https://www.claymath.org/millennium/riemann-hypothesis/), a reader needs to trace that precise statement through the library’s definitions and conclusions. The verification table does not supply that derivation or certify the classical claim separately.
+- **Geometric Langlands has its own history.** A result outside this submission’s scope need not be an open problem. A series by Gaitsgory, Raskin and collaborators gives a proof of the geometric Langlands conjecture in characteristic zero. See [the setting in Part I](https://arxiv.org/abs/2405.03599) and [the conclusion in Part V](https://arxiv.org/abs/2409.09856). That result and the number-field questions here are related, but neither substitutes for the other.
 
 ## The sixty-year signature
 
