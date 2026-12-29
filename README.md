@@ -6,6 +6,13 @@
 
 ---
 
+## 📅 2026-12-29
+
+| 文章 | 主题 |
+|------|------|
+| [MAGI-2 能拍 30 秒 1080p，为什么下载权重后只能选到 720p？](2026-12-29/2026-12-29-magi-2-open-weights.md) | MAGI-2 / 参考图超分 / 声画同步 / 本地部署 |
+| [MAGI-2 Can Deliver 30 Seconds at 1080p. Why Do the Downloadable Weights Stop at 720p?](2026-12-29/2026-12-29-magi-2-open-weights-en.md) | MAGI-2 / reference-guided upscaling / audiovisual sync / local inference |
+
 ## 📅 2026-12-28
 
 | 文章 | 主题 |

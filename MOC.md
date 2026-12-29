@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## MAGI-2：有声视频生成与开放权重
+
+- [[2026-12-29/2026-12-29-magi-2-open-weights|MAGI-2 能拍 30 秒 1080p，为什么下载权重后只能选到 720p？]]
+- [[2026-12-29/2026-12-29-magi-2-open-weights-en|MAGI-2 Can Deliver 30 Seconds at 1080p. Why Do the Downloadable Weights Stop at 720p?]]
+
 ## 启发式学习与程序搜索
 
 - [[2026-12-26/2026-12-26-code-beats-its-author|大模型下棋只赢 19%，它写的程序为什么能赢 75%？]]
