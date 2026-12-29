@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Stem Fission：音乐分轨与人声去混响
+
+- [[2026-12-29/2026-12-29-meta-stem-fission|Meta Stem Fission 拆一首歌：为什么轻量版快，为什么 other 不是伴奏？]]
+- [[2026-12-29/2026-12-29-meta-stem-fission-en|Meta Stem Fission: Why Small Runs Faster and “Other” Is Not a Backing Track]]
+
 ## MAGI-2：有声视频生成与开放权重
 
 - [[2026-12-29/2026-12-29-magi-2-open-weights|MAGI-2 能拍 30 秒 1080p，为什么下载权重后只能选到 720p？]]

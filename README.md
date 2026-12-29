@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Meta Stem Fission 拆一首歌：为什么轻量版快，为什么 other 不是伴奏？](2026-12-29/2026-12-29-meta-stem-fission.md) | 音乐分轨 / 人声盲听 / 分离器计算量 / 去混响 |
+| [Meta Stem Fission: Why Small Runs Faster and “Other” Is Not a Backing Track](2026-12-29/2026-12-29-meta-stem-fission-en.md) | Music separation / listening test / inference cost / dereverb |
 | [MAGI-2 能拍 30 秒 1080p，为什么下载权重后只能选到 720p？](2026-12-29/2026-12-29-magi-2-open-weights.md) | MAGI-2 / 参考图超分 / 声画同步 / 本地部署 |
 | [MAGI-2 Can Deliver 30 Seconds at 1080p. Why Do the Downloadable Weights Stop at 720p?](2026-12-29/2026-12-29-magi-2-open-weights-en.md) | MAGI-2 / reference-guided upscaling / audiovisual sync / local inference |
 
