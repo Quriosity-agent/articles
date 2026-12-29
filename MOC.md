@@ -12,6 +12,8 @@
 
 ## 启发式学习与程序搜索
 
+- [[2026-12-29/2026-12-29-heuristic-learning-code-as-model|代码也是模型：翁家翌的启发式学习改对了 1,216 张图，又改错了 656 张]]
+- [[2026-12-29/2026-12-29-heuristic-learning-code-as-model-en|Code Is a Model Too: One Edit Fixed 1,216 Predictions and Broke 656]]
 - [[2026-12-29/2026-12-29-dex5s-365-byte-pen|365 字节让宇树灵巧手转笔：我们把第一拍拨快了 20 毫秒]]
 - [[2026-12-29/2026-12-29-dex5s-365-byte-pen-en|A 365-Byte Pen Spinner: What Happens If the Hand Starts One Tick Ahead?]]
 - [[2026-12-26/2026-12-26-code-beats-its-author|大模型下棋只赢 19%，它写的程序为什么能赢 75%？]]

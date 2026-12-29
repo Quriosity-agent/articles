@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [代码也是模型：翁家翌的启发式学习改对了 1,216 张图，又改错了 656 张](2026-12-29/2026-12-29-heuristic-learning-code-as-model.md) | 启发式学习 / 模型体积 / 逐图对照 / 回归测试 |
+| [Code Is a Model Too: One Edit Fixed 1,216 Predictions and Broke 656](2026-12-29/2026-12-29-heuristic-learning-code-as-model-en.md) | Heuristic learning / model size / CIFAR-100 / regression testing |
 | [365 字节让宇树灵巧手转笔：我们把第一拍拨快了 20 毫秒](2026-12-29/2026-12-29-dex5s-365-byte-pen.md) | Dex5-S / 启发式学习 / MuJoCo / 转笔节拍对照 |
 | [A 365-Byte Pen Spinner: What Happens If the Hand Starts One Tick Ahead?](2026-12-29/2026-12-29-dex5s-365-byte-pen-en.md) | Dex5-S / heuristic learning / MuJoCo / phase sensitivity |
 | [Anime Meadow：9 张贴图，怎么长出一整片能走进去的草地？](2026-12-29/2026-12-29-anime-meadow.md) | Clay Engine / Three.js / 程序化植被 / WebGL 移植 |
