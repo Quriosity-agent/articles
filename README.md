@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Suleyman 的 15 个 AI 预测：假如 2027 年十步能自动化八步，产量会涨多少？](2026-12-29/2026-12-29-suleyman-ai-predictions-2027.md) | 2027 年预测 / 训练与推理算力 / 医疗证据 / 工作效率 |
+| [Suleyman’s 15 AI Predictions for 2027: If AI Handles Eight Steps Out of Ten, How Much More Gets Done?](2026-12-29/2026-12-29-suleyman-ai-predictions-2027-en.md) | 2027 forecasts / compute budgets / diagnostic evidence / workplace productivity |
 | [代码也是模型：翁家翌的启发式学习改对了 1,216 张图，又改错了 656 张](2026-12-29/2026-12-29-heuristic-learning-code-as-model.md) | 启发式学习 / 模型体积 / 逐图对照 / 回归测试 |
 | [Code Is a Model Too: One Edit Fixed 1,216 Predictions and Broke 656](2026-12-29/2026-12-29-heuristic-learning-code-as-model-en.md) | Heuristic learning / model size / CIFAR-100 / regression testing |
 | [365 字节让宇树灵巧手转笔：我们把第一拍拨快了 20 毫秒](2026-12-29/2026-12-29-dex5s-365-byte-pen.md) | Dex5-S / 启发式学习 / MuJoCo / 转笔节拍对照 |

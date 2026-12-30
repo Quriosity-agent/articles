@@ -279,6 +279,8 @@
 
 ## AI 十倍加速：数学、生物学与生产效率
 
+- [[2026-12-29/2026-12-29-suleyman-ai-predictions-2027|Suleyman 的 15 个 AI 预测：假如 2027 年十步能自动化八步，产量会涨多少？]]
+- [[2026-12-29/2026-12-29-suleyman-ai-predictions-2027-en|Suleyman’s 15 AI Predictions for 2027: If AI Handles Eight Steps Out of Ten, How Much More Gets Done?]]
 - [[2026-12-18/2026-12-18-ai-tenfold-2027|2027 年，AI 会加速十倍吗？从 30 小时的数学证明到 1 亿美元的生物学赌注]]
 - [[2026-12-18/2026-12-18-ai-tenfold-2027-en|Will AI Speed Up Tenfold in 2027? A 30-Hour Proof and a $100 Million Bet on Biology]]
 
