@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Physika：Blender 布料、软体与烘焙计时
+
+- [[2026-12-30/2026-12-30-physika-blender-cloth-benchmarks|Physika 给 Blender 加速多少？果冻快了 8.5 倍，Mac 上的小手帕却慢了]]
+- [[2026-12-30/2026-12-30-physika-blender-cloth-benchmarks-en|How Much Faster Is Physika in Blender? An 8.5× Win for Jelly, a Loss for a Handkerchief on Mac]]
+
 ## AI 网页游戏开发：20 个仓库、浮力和离线打包
 
 - [[2026-12-30/2026-12-30-ai-game-repos-jet-ski|AI 做水上摩托游戏：20 个 GitHub 项目怎么选，为什么船会飞上天？]]

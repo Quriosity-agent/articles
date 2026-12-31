@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Physika 给 Blender 加速多少？果冻快了 8.5 倍，Mac 上的小手帕却慢了](2026-12-30/2026-12-30-physika-blender-cloth-benchmarks.md) | GPU 物理 / 40 场计时复算 / Apple 芯片 / AI 调参 |
+| [How Much Faster Is Physika in Blender? An 8.5× Win for Jelly, a Loss for a Handkerchief on Mac](2026-12-30/2026-12-30-physika-blender-cloth-benchmarks-en.md) | cloth and soft bodies / 40-scene timing audit / Apple silicon / agent workflows |
 | [AI 做水上摩托游戏：20 个 GitHub 项目怎么选，为什么船会飞上天？](2026-12-30/2026-12-30-ai-game-repos-jet-ski.md) | Three.js / Rapier 施力实测 / 游戏开发选型 / 单文件离线测试 |
 | [Building a Jet Ski Game with AI: 20 GitHub Repos and One Runaway Hull](2026-12-30/2026-12-30-ai-game-repos-jet-ski-en.md) | Three.js / Rapier forces / game development tools / offline HTML test |
 | [Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？](2026-12-30/2026-12-30-qwen-audio-4-live.md) | 全双工语音 / 任务取消 / 千问、Seed 与 ElevenLabs 中英文配音对比 / 声音复刻 / 影视补录 |
