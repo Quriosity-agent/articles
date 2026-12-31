@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## AI 网页游戏开发：20 个仓库、浮力和离线打包
+
+- [[2026-12-30/2026-12-30-ai-game-repos-jet-ski|AI 做水上摩托游戏：20 个 GitHub 项目怎么选，为什么船会飞上天？]]
+- [[2026-12-30/2026-12-30-ai-game-repos-jet-ski-en|Building a Jet Ski Game with AI: 20 GitHub Repos and One Runaway Hull]]
+
 ## Qwen-Audio-4：任务取消、中英文声音复刻与影视配音
 
 - [[2026-12-30/2026-12-30-qwen-audio-4-live|Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？]]

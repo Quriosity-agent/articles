@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [AI 做水上摩托游戏：20 个 GitHub 项目怎么选，为什么船会飞上天？](2026-12-30/2026-12-30-ai-game-repos-jet-ski.md) | Three.js / Rapier 施力实测 / 游戏开发选型 / 单文件离线测试 |
+| [Building a Jet Ski Game with AI: 20 GitHub Repos and One Runaway Hull](2026-12-30/2026-12-30-ai-game-repos-jet-ski-en.md) | Three.js / Rapier forces / game development tools / offline HTML test |
 | [Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？](2026-12-30/2026-12-30-qwen-audio-4-live.md) | 全双工语音 / 任务取消 / 千问、Seed 与 ElevenLabs 中英文配音对比 / 声音复刻 / 影视补录 |
 | [Qwen-Audio-4 Live: When You Say “Don’t Send It,” What Actually Stops?](2026-12-30/2026-12-30-qwen-audio-4-live-en.md) | full-duplex speech / cancellation / Qwen, Seed and ElevenLabs in English and Mandarin / voice cloning / film pickups |
 
