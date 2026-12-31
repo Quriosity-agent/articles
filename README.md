@@ -383,6 +383,15 @@
 
 ---
 
+## 📅 2026-11-19
+
+| 文章 | 主题 |
+|------|------|
+| [NVIDIA SceneAnything：视频重建的 3D 场景，能在 Blender 里单独拆下铲斗吗？](2026-11-19/2026-11-19-nvidia-sceneanything.md) | 视频转 3D / Blender 本地实测 / 参数化建模 / 材质与光照 / 同预算对照 |
+| [NVIDIA SceneAnything: Can You Remove Just the Bucket in a Blender Scene Rebuilt from Video?](2026-11-19/2026-11-19-nvidia-sceneanything-en.md) | video-to-3D / Blender asset test / procedural modeling / materials and light / matched budgets |
+
+---
+
 ## 📅 2026-11-16
 
 | 文章 | 主题 |

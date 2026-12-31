@@ -483,6 +483,11 @@
 - [[2026-11-23/2026-11-23-generalised-superintelligence-verified-discovery|Generalised Superintelligence：科学发现系统，能独立核到哪一步？]]
 - [[2026-11-23/2026-11-23-generalised-superintelligence-verified-discovery-en|Generalised Superintelligence: What Can We Verify About Its Discovery System?]]
 
+## NVIDIA SceneAnything：视频重建、可编辑网格与反打机位
+
+- [[2026-11-19/2026-11-19-nvidia-sceneanything|NVIDIA SceneAnything：视频重建的 3D 场景，能在 Blender 里单独拆下铲斗吗？]]
+- [[2026-11-19/2026-11-19-nvidia-sceneanything-en|NVIDIA SceneAnything: Can You Remove Just the Bucket in a Blender Scene Rebuilt from Video?]]
+
 ## Fable Butterfly：实时 3D、滚动交互与镜头验收
 
 - [[2026-11-16/2026-11-16-fable-butterfly-hidden-layers|Fable Butterfly：六个 Three.js 世界，怎样让观众自由飞又不丢镜头？]]
