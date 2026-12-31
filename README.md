@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Booca 的 1,928 个动作：头球通过了检查，为什么肌肉数据还是黄灯？](2026-12-30/2026-12-30-booca-all-sports.md) | Three.js 头球实测 / 肌肉数据 / AllSports MCP / 24 帧转制 |
+| [Inside Booca’s 1,928 Motions: Why a Checked Header Still Gets a Yellow Light](2026-12-30/2026-12-30-booca-all-sports-en.md) | Three.js header test / muscle data / AllSports MCP / 24 fps retiming |
 | [让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？](2026-12-30/2026-12-30-latent-space-programming.md) | LSP 与 Code as Pixels / 局部重算成本 / 三维白模 / 可编辑的 Latent 影视工程 |
 | [Latent Space Programming: How a Model Removed a Speck Beside a Skater’s Hand](2026-12-30/2026-12-30-latent-space-programming-en.md) | LSP vs. Code as Pixels / local edit costs / 3D blockouts / editable latent projects |
 | [Physika 给 Blender 加速多少？果冻快了 8.5 倍，Mac 上的小手帕却慢了](2026-12-30/2026-12-30-physika-blender-cloth-benchmarks.md) | GPU 物理 / 40 场计时复算 / Apple 芯片 / AI 调参 |

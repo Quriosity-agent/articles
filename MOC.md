@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Booca All Sports：动作验证、肌肉着色与骨骼迁移
+
+- [[2026-12-30/2026-12-30-booca-all-sports|Booca 的 1,928 个动作：头球通过了检查，为什么肌肉数据还是黄灯？]]
+- [[2026-12-30/2026-12-30-booca-all-sports-en|Inside Booca’s 1,928 Motions: Why a Checked Header Still Gets a Yellow Light]]
+
 ## 潜在空间编程：局部重算、三维白模与可编辑的影视工程
 
 - [[2026-12-30/2026-12-30-latent-space-programming|让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？]]
