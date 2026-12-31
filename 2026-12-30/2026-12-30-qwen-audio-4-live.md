@@ -119,19 +119,55 @@ for (const s of runs) {
 
 **全双工六项里五项第一。** [原帖](https://x.com/FishWoWaterA/status/2138132657879814390)称 Live 在 FDB 上领先 GPT-Live-1.2 和 SeedDuplex。我查到的[基准原仓库](https://github.com/DanielLin94144/Full-Duplex-Bench)里，v1 测停顿、附和、接话和打断，v1.5 加入背景人声等重叠场景，v3 则测自然改口下的多步工具调用。没查到能逐项核对这三个模型、版本和配置的原始六项表，这里保留为原帖说法。接话拿高分，也代替不了上面那次发件检查。
 
-**TTS 双榜第一。** 12 月 31 日核对时，Artificial Analysis 的两张榜单确实都把 Qwen-Audio-4-TTS 列在第一行。原帖链接指向 [Preview 模型页](https://artificialanalysis.ai/text-to-speech/models/qwenaudio4-tts-preview)；以下使用当天榜单显示的名称和分数。
+**TTS 双榜第一。** 原帖链接指向 [Preview 模型页](https://artificialanalysis.ai/text-to-speech/models/qwenaudio4-tts-preview)。12 月 31 日核对时，两个默认英语榜单确实都把 Qwen-Audio-4-TTS 列在第一行。但统一音色榜切到普通话，排在第一位的是字节的 Seed TTS 3.0。下文的分数衡量合成对白的听感，不能用来判断 Live 有多会接话。
 
-![Artificial Analysis 自带音色榜，前两名为 1370 和 1365，排名区间均为 1 至 2](imgs/qwen-audio-4-live/provider.png)
+**ASR 支持 153 种语言。** [识别文档](https://help.aliyun.com/zh/model-studio/asr-model)对文件和流式版本都列了 153 种。只看流式识别，把中文及其方言计作一项，按文档清单数下来，3.1-ASR-Flash-Streaming 是 30 种，4-ASR-Streaming 是 153 种。这是覆盖范围的变化，不是识别准确率的变化。另一个容易漏读的限定是，[实时说话人分离](https://help.aliyun.com/zh/model-studio/real-time-speech-recognition-user-guide)当时仍在邀测，不能与文本润色同时开启。句尾可能返回 `sentence.speaker_id`，也可能没有有效编号。它能帮你区分两个人轮流说话，不能证明说“可以发”的那位有审批权。
 
-[自带音色榜](https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice)允许厂商用自己的声音。Qwen-Audio-4-TTS 得到 **1370 ± 18**，上一代 3.1-TTS-Plus 是 **1365 ± 17**。两者的排名区间都是第 1 至 2 名。仅凭这 5 分，我不会把已经配好的对白全部重做。
+## 换成普通话，千问和 Seed 的顺序就反了
 
-![Artificial Analysis 统一音色榜，Qwen 为 1274，第二名为 1245，使用八个英语音色](imgs/qwen-audio-4-live/controlled.png)
+给同一部片子做中英文配音，我会先问制片人：**这个角色还在选声音，还是观众已经认识她了？** 如果还在试音，厂商自带的声音好不好听很重要。若是给已经播了十集的角色补一句台词，拿同一段获授权的演员录音让各家试配，才更接近眼前的任务。
 
-[统一音色榜](https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice)让模型使用相同的八个克隆音色，美式和英式英语各四个。Qwen 得到 **1274 ± 19**，第二名 MOSS-TTS-2.0-Pro-Preview 是 **1245 ± 17**。这是听众对合成结果的偏好，不是声纹相似度。两张榜的参赛条件不同，也不能拿 1370 减去 1274 推断复刻损失。
+下面是 2026 年 12 月 31 日的 Artificial Analysis 榜单快照。第一行让模型各用自己的声音，后两行让参评模型在同一种语言里使用相同的参考声音。只横着比，每一行的 Elo 都是单独计算的。
 
-**ASR 支持 153 种语言。** [识别文档](https://help.aliyun.com/zh/model-studio/asr-model)对文件和流式版本都列了 153 种。另一个容易漏读的限定是，[实时说话人分离](https://help.aliyun.com/zh/model-studio/real-time-speech-recognition-user-guide)当时仍在邀测，不能与文本润色同时开启。句尾可能返回 `sentence.speaker_id`，也可能没有有效编号。它能帮你区分两个人轮流说话，不能证明说“可以发”的那位有审批权。
+| 盲听条件 | 千问 Qwen-Audio-4-TTS | 字节 Seed TTS 3.0 | ElevenLabs Eleven v4 | 千问对 Seed / 对 Eleven v4 的预期偏好率 |
+|---|---:|---:|---:|---:|
+| 英语，自带音色 | **1370** | 未列入 | 1343 | 无数据 / 53.9% |
+| 英语，统一参考音色 | **1274** | 1235 | 1159 | 55.6% / 66.0% |
+| 普通话，统一参考音色 | 1373 | **1413** | 1301 | 44.3% / 60.2% |
 
-## 我会让它先做什么？
+最后一列是两组独立的二选一估算。按[榜单的评分方法](https://artificialanalysis.ai/methodology/text-to-speech)，取同一行千问减去对手的 Elo 分差 Δ，标准换算为 `1 / (1 + 10^(-Δ/400))`。例如英语复刻领先 Eleven v4 115 分，折算约 66%。**这是用榜单分数估计听众会选哪一条，不是实测对战票数，更不是声音像了 66%。** 以下是公开评测分析，我没有让三家模型给同一部片子实际配音。
+
+### 英语自带音色：还不值得整季返工
+
+![英语自带音色榜前六，含两代千问、Fish Audio、Eleven v4 Turbo 和 Eleven v4](imgs/qwen-audio-4-live/provider.png)
+
+[自带音色榜](https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice)上，千问 4 是 1370 ± 18，3.1-TTS-Plus 是 1365 ± 17。两者排名区间都是第 1 至 2 名。代际差距只有 5 分，预期偏好率约 **50.7%**。千问比 Fish Audio S3 Pro 高 25 分，比 Eleven v4 Turbo 和 Eleven v4 分别高 26 和 27 分。若正在用上一代千问配旁白，我会拿下一集试音，不会回头重配前十集。这张榜没有 Seed TTS 3.0 的可比成绩。
+
+### 固定演员的声音：分语言试，不要一套方案包办
+
+![英语统一音色榜前十二，千问 1274、Seed TTS 3.0 为 1235、Eleven v4 为 1159](imgs/qwen-audio-4-live/controlled.png)
+
+[英语统一音色榜](https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice)采用八个参考声音，美式和英式英语各四个。千问 4 得 1274 ± 19，第二名 MOSS-TTS-2.0-Pro-Preview 得 1245 ± 17。千问 4 比 3.1-TTS-Plus 高 **60 分**（1274 对 1214），预期偏好率约 58.5%。对 Seed 只领先 39 分，对 Eleven v4 则领先 115 分。英语补录我会优先试千问，保留现有的 ElevenLabs 版本做盲听对照。听众可能喜欢的是停顿、发音或节奏，**演员本人是否认可这个声音，得另问一次。**
+
+![普通话统一音色榜前六，Seed 第一、MOSS 第二、千问 4 排第三、Eleven v4 第五](imgs/qwen-audio-4-live/mandarin.png)
+
+[普通话统一音色榜](https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice?accent=zh)上，Seed 以 1413 分排第一，MOSS-TTS-2.0-Pro-Preview 为 1394，千问 4 为 1373，Eleven v4 为 1301。千问落后 Seed 40 分，却比自家的 3.1-TTS-Flash 高 71 分。这里的上一代是 **Flash**，不是英语段落里的 Plus。按评测方说明，普通话只有一男一女两个参考声音，不能替一部戏十几个角色做决定。我会先让 Seed 和千问各配同一场戏。
+
+## 一句“就……一会儿”，怎么验收？
+
+设想一个镜头：她在雨里等了两个小时。对方进门问：“等很久了？”她笑了一下：“就……一会儿。”英文版是 “Just… a minute.” 镜头只给 **1.8 秒**，中间那次停顿正好落在她避开对方目光的时候。
+
+单听音频，尾音多留半秒，可能最动人。放回画面，演员已经闭上嘴，下一句也进来了。要是为了对齐把整句加速，那个让观众看穿她在撒谎的停顿又没了。对配音导演来说，最有价值的是能保住这次停顿，只缩短后半句。
+
+我会用同一场 30 句的戏做一次试配，分别验收三件事：
+
+1. **听表演。** 每种语言固定译稿、授权参考录音和响度，隐藏模型名。先盲听哪条自然，再对照演员原声，单独给角色相似度打分。
+2. **看成片。** 按相同的入点、闭口点和对手戏播放，记录多少句首版就能用，多少句需要拉伸、重录或手修。特别回看压低声音、忍哭和抢话的地方。
+3. **隔天补一句。** 只改第 17 句，连着播放第 16 至 18 句。声线、情绪和呼吸一旦断开，就把相邻台词的返工时间也算进去。
+
+最后比较**每分钟可交付对白的成本**：把生成和重试费用、剪辑和审听人工费加起来，除以最终通过的对白分钟数。新片可以按语言选不同的模型；已经定声的连续剧，我更在意补录和原声之间能不能听出接缝。
+
+## 回到 Live：先让它做预览，再考虑发片
 
 我会先让它跟着剪辑师审片：“回到上一句，换个字幕断行，先预览，原版留着。”这里值得测的是，能否连续修改同一条字幕，不把第一版的晚到结果盖回去。
 

@@ -1,6 +1,6 @@
 # 📚 文章导航 (Map of Content)
 
-## Qwen-Audio-4：实时语音、任务改口与取消回执
+## Qwen-Audio-4：任务取消、中英文声音复刻与影视配音
 
 - [[2026-12-30/2026-12-30-qwen-audio-4-live|Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？]]
 - [[2026-12-30/2026-12-30-qwen-audio-4-live-en|Qwen-Audio-4 Live: When You Say “Don’t Send It,” What Actually Stops?]]
