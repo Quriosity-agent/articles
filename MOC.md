@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## PortWatch VI 再测：新旧评分、显卡筛选与 VIrage
+
+- [[2026-12-31/2026-12-31-portwatch-vi-score-retest|再看 PortWatch VI：同一组《GTA VI》数据，为什么能从 94.8 分变成 98.6 分？]]
+- [[2026-12-31/2026-12-31-portwatch-vi-score-retest-en|PortWatch VI Revisited: How the Same GTA VI Numbers Scored 94.8 and 98.6]]
+
 ## Booca All Sports：动作验证、肌肉着色与骨骼迁移
 
 - [[2026-12-30/2026-12-30-booca-all-sports|Booca 的 1,928 个动作：头球通过了检查，为什么肌肉数据还是黄灯？]]
