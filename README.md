@@ -57,6 +57,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [《GTA VI》PC 版真能跑 200 帧？从一张同时写着 40 和 158 的截图说起](2026-12-28/2026-12-28-gta-vi-vodka-frame-audit.md) | VODKA / DLSS 5 / 补帧与延迟 / RTX 3060 |
+| [GTA VI at 200 FPS on PC? Why One Screenshot Shows Both 40 and 158](2026-12-28/2026-12-28-gta-vi-vodka-frame-audit-en.md) | VODKA / DLSS 5 / frame generation and latency / RTX 3060 |
 | [Nobody 的脸藏在哪？四行数据占了 18.4% 的源码](2026-12-28/2026-12-28-nobody-webgpu-face.md) | WebGPU / 程序化数字人 / 软组织 / 离线实测 |
 | [Where Does Nobody Keep His Face? Four Lines Take Up 18.4% of the Source](2026-12-28/2026-12-28-nobody-webgpu-face-en.md) | WebGPU / procedural faces / soft tissue / offline testing |
 

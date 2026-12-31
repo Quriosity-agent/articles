@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## GTA VI 社区版性能核查：分辨率、补帧与显卡门槛
+
+- [[2026-12-28/2026-12-28-gta-vi-vodka-frame-audit|《GTA VI》PC 版真能跑 200 帧？从一张同时写着 40 和 158 的截图说起]]
+- [[2026-12-28/2026-12-28-gta-vi-vodka-frame-audit-en|GTA VI at 200 FPS on PC? Why One Screenshot Shows Both 40 and 158]]
+
 ## Quixel Megascans：从免费扫描素材到可复用的三维场景
 
 - [[2026-12-31/2026-12-31-quixel-megascans-free|一块瓦片 294 MB：Quixel Megascans 再次免费，做游戏和 AI 短片省了哪一步？]]
