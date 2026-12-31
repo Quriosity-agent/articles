@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 潜在空间编程：视频生成与局部修复
+
+- [[2026-12-30/2026-12-30-latent-space-programming|让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？]]
+- [[2026-12-30/2026-12-30-latent-space-programming-en|Latent Space Programming: How a Model Removed a Speck Beside a Skater’s Hand]]
+
 ## Physika：Blender 布料、软体与烘焙计时
 
 - [[2026-12-30/2026-12-30-physika-blender-cloth-benchmarks|Physika 给 Blender 加速多少？果冻快了 8.5 倍，Mac 上的小手帕却慢了]]

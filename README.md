@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？](2026-12-30/2026-12-30-latent-space-programming.md) | LSP / MiniMax-H3 / 对比 Code as Pixels / 物理评测与局部修复 |
+| [Latent Space Programming: How a Model Removed a Speck Beside a Skater’s Hand](2026-12-30/2026-12-30-latent-space-programming-en.md) | LSP / MiniMax-H3 / Code as Pixels / physics benchmarks and local repair |
 | [Physika 给 Blender 加速多少？果冻快了 8.5 倍，Mac 上的小手帕却慢了](2026-12-30/2026-12-30-physika-blender-cloth-benchmarks.md) | GPU 物理 / 40 场计时复算 / Apple 芯片 / AI 调参 |
 | [How Much Faster Is Physika in Blender? An 8.5× Win for Jelly, a Loss for a Handkerchief on Mac](2026-12-30/2026-12-30-physika-blender-cloth-benchmarks-en.md) | cloth and soft bodies / 40-scene timing audit / Apple silicon / agent workflows |
 | [AI 做水上摩托游戏：20 个 GitHub 项目怎么选，为什么船会飞上天？](2026-12-30/2026-12-30-ai-game-repos-jet-ski.md) | Three.js / Rapier 施力实测 / 游戏开发选型 / 单文件离线测试 |
