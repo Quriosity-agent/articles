@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Quixel Megascans：从免费扫描素材到可复用的三维场景
+
+- [[2026-12-31/2026-12-31-quixel-megascans-free|一块瓦片 294 MB：Quixel Megascans 再次免费，做游戏和 AI 短片省了哪一步？]]
+- [[2026-12-31/2026-12-31-quixel-megascans-free-en|A 294 MB Roof Tile: What Free Quixel Megascans Save Game and AI Film Crews]]
+
 ## PortWatch VI 再测：新旧评分、显卡筛选与 VIrage
 
 - [[2026-12-31/2026-12-31-portwatch-vi-score-retest|再看 PortWatch VI：同一组《GTA VI》数据，为什么能从 94.8 分变成 98.6 分？]]

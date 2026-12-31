@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [一块瓦片 294 MB：Quixel Megascans 再次免费，做游戏和 AI 短片省了哪一步？](2026-12-31/2026-12-31-quixel-megascans-free.md) | Fab / 实景扫描 / 三维白模 / AI 训练许可 |
+| [A 294 MB Roof Tile: What Free Quixel Megascans Save Game and AI Film Crews](2026-12-31/2026-12-31-quixel-megascans-free-en.md) | Fab / photogrammetry / 3D blockouts / AI training rights |
 | [再看 PortWatch VI：同一组《GTA VI》数据，为什么能从 94.8 分变成 98.6 分？](2026-12-31/2026-12-31-portwatch-vi-score-retest.md) | GTA VI / 新旧公式复算 / 硬件样本 / VIrage |
 | [PortWatch VI Revisited: How the Same GTA VI Numbers Scored 94.8 and 98.6](2026-12-31/2026-12-31-portwatch-vi-score-retest-en.md) | GTA VI / scoring changes / GPU filters / VIrage |
 
