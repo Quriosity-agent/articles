@@ -235,6 +235,13 @@
 | [VAULT by Toolkit：导演在 0:52 提的意见，说的是哪一版？](2026-12-17/2026-12-17-vault-toolkit.md) | 配乐版本 / 时间码批注 / AI 数据去向 |
 | [VAULT by Toolkit: Which Mix Did the Director Mean at 0:52?](2026-12-17/2026-12-17-vault-toolkit-en.md) | Music versions / timestamped feedback / AI data flows |
 
+## 📅 2026-12-16
+
+| 文章 | 主题 |
+|------|------|
+| [为了让初代 Switch 跑《时之笛》重制版，他们删掉树叶，结果天空漏了进来](2026-12-16/2026-12-16-ocarina-of-time-switch-backport.md) | Ounce2NX / EVT189 / 植被与雨效 / 帧时间 |
+| [The Sky Leaked Through: Getting the Ocarina of Time Remake to Run on the Original Switch](2026-12-16/2026-12-16-ocarina-of-time-switch-backport-en.md) | Ounce2NX / EVT189 / foliage and rain / frame times |
+
 ## 📅 2026-12-15
 
 | 文章 | 主题 |

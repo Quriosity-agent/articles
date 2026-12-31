@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## 《塞尔达传说：时之笛》重制版：初代 Switch 的渲染与内存限制
+
+- [[2026-12-16/2026-12-16-ocarina-of-time-switch-backport|为了让初代 Switch 跑《时之笛》重制版，他们删掉树叶，结果天空漏了进来]]
+- [[2026-12-16/2026-12-16-ocarina-of-time-switch-backport-en|The Sky Leaked Through: Getting the Ocarina of Time Remake to Run on the Original Switch]]
+
 ## MiniMax H3 本地推理：显存预算、权重流式加载与出片时间
 
 - [[2026-12-31/2026-12-31-h3-ncnn-vulkan|128 GB 的视频模型，1.75 GiB 显存怎么跑？拆解 MiniMax H3 的 Vulkan 版]]
