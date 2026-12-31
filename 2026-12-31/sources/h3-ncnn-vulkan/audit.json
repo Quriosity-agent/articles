@@ -1,0 +1,193 @@
+{
+  "post_sources": [
+    "https://x.com/etneng1/status/2138529700897255555",
+    "https://x.com/daca9527/status/2138277426497225056"
+  ],
+  "release": "https://github.com/nihui/h3-ncnn-vulkan/releases/tag/20261222",
+  "package": {
+    "tree": "https://huggingface.co/nihui-szyl/h3-ncnn/tree/61c41b418728c618d89d8626f706f0144a2c3c4c/h3",
+    "api": "https://huggingface.co/api/models/nihui-szyl/h3-ncnn/tree/61c41b418728c618d89d8626f706f0144a2c3c4c/h3?recursive=true",
+    "selection": "https://github.com/nihui/h3-ncnn-vulkan/blob/d91ad3f7e91391324f3dfdfb5fb96c1c5e41735f/README.md#L89-L106",
+    "units": "size in bytes, GB = 10^9 bytes. Sum of listed file sizes, not measured disk allocation or peak paging space.",
+    "all_h3_file_count": 41,
+    "all_h3_bytes": 206041945686,
+    "t2va_file_count": 17,
+    "t2va_bytes": 127498194981,
+    "t2va_files": [
+      {
+        "path": "h3/LICENSE",
+        "size": 17604
+      },
+      {
+        "path": "h3/NOTICE",
+        "size": 412
+      },
+      {
+        "path": "h3/audio_vae/decoder.ncnn.bin",
+        "size": 261417816
+      },
+      {
+        "path": "h3/audio_vae/decoder.ncnn.param",
+        "size": 70145
+      },
+      {
+        "path": "h3/processor/added_tokens.txt",
+        "size": 366
+      },
+      {
+        "path": "h3/processor/merges.txt",
+        "size": 1671839
+      },
+      {
+        "path": "h3/processor/vocab.txt",
+        "size": 1521492
+      },
+      {
+        "path": "h3/text_encoder/embedding.bin",
+        "size": 1555824644
+      },
+      {
+        "path": "h3/text_encoder/text_encoder.ncnn.bin",
+        "size": 48760884200
+      },
+      {
+        "path": "h3/text_encoder/text_encoder.ncnn.param",
+        "size": 87392
+      },
+      {
+        "path": "h3/transformer/fl2va/fixed-build/modulations.ncnn.bin",
+        "size": 26142079912
+      },
+      {
+        "path": "h3/transformer/fl2va/fixed-build/modulations.ncnn.param",
+        "size": 6061
+      },
+      {
+        "path": "h3/transformer/fl2va/fixed-modulations-bf16-steps50-none.bin",
+        "size": 940736283
+      },
+      {
+        "path": "h3/transformer/fl2va/transformer-core.ncnn.bin",
+        "size": 40139518216
+      },
+      {
+        "path": "h3/transformer/fl2va/transformer-core.ncnn.param",
+        "size": 140279
+      },
+      {
+        "path": "h3/vae/decoder.ncnn.bin",
+        "size": 9694134328
+      },
+      {
+        "path": "h3/vae/decoder.ncnn.param",
+        "size": 83992
+      }
+    ]
+  },
+  "estimates": {
+    "source": "https://github.com/nihui/h3-ncnn-vulkan/blob/d91ad3f7e91391324f3dfdfb5fb96c1c5e41735f/README.md#L149-L182",
+    "conditions": "Project planner, T2VA disk streaming, 24 fps, 50 scheduler points, rough mode 0, WebM. Not measured peaks.",
+    "history_640x352_124_frames": [
+      {
+        "date": "2026-11-25",
+        "vram_mib": 3072,
+        "source": "https://github.com/nihui/h3-ncnn-vulkan/blob/2b4fc142676da973f9b1dca8d0ddb13efa392e8c/README.md#requirements"
+      },
+      {
+        "date": "2026-12-10",
+        "vram_mib": 2304,
+        "source": "https://github.com/nihui/h3-ncnn-vulkan/blob/cddc76b661c5ceb1c5df67fc32e474adb7a2028c/README.md#requirements"
+      },
+      {
+        "date": "2026-12-22",
+        "vram_mib": 1792,
+        "source": "https://github.com/nihui/h3-ncnn-vulkan/blob/d91ad3f7e91391324f3dfdfb5fb96c1c5e41735f/README.md#L149-L182"
+      }
+    ],
+    "columns": [
+      "width",
+      "height",
+      "ram_mib",
+      "vram_mib_124_frames",
+      "vram_mib_243_frames"
+    ],
+    "rows": [
+      [
+        640,
+        352,
+        1408,
+        1792,
+        2944
+      ],
+      [
+        832,
+        480,
+        1408,
+        2944,
+        3968
+      ],
+      [
+        1280,
+        736,
+        1664,
+        4608,
+        8320
+      ],
+      [
+        1920,
+        1088,
+        3200,
+        9344,
+        17408
+      ]
+    ]
+  },
+  "timings": {
+    "source": "https://github.com/nihui/h3-ncnn-vulkan/blob/d91ad3f7e91391324f3dfdfb5fb96c1c5e41735f/README.md#L38-L59",
+    "conditions": "Project report: 832x480 T2VA, 124 frames, 14 GiB RAM cap, swap off. DiT step 2 only.",
+    "loop": "https://github.com/nihui/h3-ncnn-vulkan/blob/d91ad3f7e91391324f3dfdfb5fb96c1c5e41735f/src/pipeline.cpp#L266-L294",
+    "scheduler_points": 50,
+    "columns": [
+      "gpu",
+      "requested_vram_mib",
+      "h3_planning_limit_mib",
+      "comfyui_s",
+      "diffsynth_studio_s",
+      "stable_diffusion_cpp_s",
+      "h3_ncnn_vulkan_s"
+    ],
+    "rows": [
+      [
+        "RX 9060 XT",
+        15872,
+        15747,
+        23.02,
+        25.17,
+        19.12,
+        16.52
+      ],
+      [
+        "RTX 3060",
+        11776,
+        11328,
+        41.32,
+        45.87,
+        41.49,
+        40.4
+      ]
+    ],
+    "formulas": {
+      "relative_time_saved_vs_comfyui": "1 - h3_ncnn_vulkan_s / comfyui_s",
+      "illustration_only": "(scheduler_points - 1) * h3_ncnn_vulkan_s; assumes constant step time, not end-to-end measurements"
+    }
+  },
+  "mac_probe": {
+    "device": "Mac mini, Apple M4 Pro, 48 GB unified memory",
+    "asset": "h3-ncnn-vulkan-20261222-macos.zip",
+    "sha256": "17ce280849db22d08711b7737b4fb4bd91326a8c6af44de252e24f1459de48ab",
+    "command": "h3-ncnn-vulkan --estimate-memory --ram-budget 1408 --vram-budget 1792 -p \"A red ceramic teapot rotates on a table.\" -s 640,352 -f 124 -o teapot.webm",
+    "result": "MoltenVK detected the device. With tokenizer and graph descriptions but no weight blobs, preflight failed. No budget confirmed and no render timed.",
+    "exit_code": 1,
+    "error": "cannot read file size models/h3/transformer/fl2va/transformer-core.ncnn.bin: No such file or directory"
+  }
+}

@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## MiniMax H3 本地推理：显存预算、权重流式加载与出片时间
+
+- [[2026-12-31/2026-12-31-h3-ncnn-vulkan|128 GB 的视频模型，1.75 GiB 显存怎么跑？拆解 MiniMax H3 的 Vulkan 版]]
+- [[2026-12-31/2026-12-31-h3-ncnn-vulkan-en|A 128 GB Video Model on a 1.75 GiB VRAM Budget? Inside MiniMax H3 on Vulkan]]
+
 ## GTA VI 社区版性能核查：分辨率、补帧与显卡门槛
 
 - [[2026-12-28/2026-12-28-gta-vi-vodka-frame-audit|《GTA VI》PC 版真能跑 200 帧？从一张同时写着 40 和 158 的截图说起]]

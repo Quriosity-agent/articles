@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [128 GB 的视频模型，1.75 GiB 显存怎么跑？拆解 MiniMax H3 的 Vulkan 版](2026-12-31/2026-12-31-h3-ncnn-vulkan.md) | ncnn / Vulkan / 显存预算 / 单步与整片耗时 |
+| [A 128 GB Video Model on a 1.75 GiB VRAM Budget? Inside MiniMax H3 on Vulkan](2026-12-31/2026-12-31-h3-ncnn-vulkan-en.md) | ncnn / Vulkan / weight streaming / step time vs. render time |
 | [一块瓦片 294 MB：Quixel Megascans 再次免费，做游戏和 AI 短片省了哪一步？](2026-12-31/2026-12-31-quixel-megascans-free.md) | Fab / 实景扫描 / 三维白模 / AI 训练许可 |
 | [A 294 MB Roof Tile: What Free Quixel Megascans Save Game and AI Film Crews](2026-12-31/2026-12-31-quixel-megascans-free-en.md) | Fab / photogrammetry / 3D blockouts / AI training rights |
 | [再看 PortWatch VI：同一组《GTA VI》数据，为什么能从 94.8 分变成 98.6 分？](2026-12-31/2026-12-31-portwatch-vi-score-retest.md) | GTA VI / 新旧公式复算 / 硬件样本 / VIrage |
