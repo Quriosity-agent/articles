@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Qwen-Audio-4：实时语音、任务改口与取消回执
+
+- [[2026-12-30/2026-12-30-qwen-audio-4-live|Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？]]
+- [[2026-12-30/2026-12-30-qwen-audio-4-live-en|Qwen-Audio-4 Live: When You Say “Don’t Send It,” What Actually Stops?]]
+
 ## Stem Fission：音乐分轨与人声去混响
 
 - [[2026-12-29/2026-12-29-meta-stem-fission|Meta Stem Fission 拆一首歌：为什么轻量版快，为什么 other 不是伴奏？]]

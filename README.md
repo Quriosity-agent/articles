@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2026-12-30
+
+| 文章 | 主题 |
+|------|------|
+| [Qwen-Audio-4 实时语音：我说“先别发”，后台的邮件会停吗？](2026-12-30/2026-12-30-qwen-audio-4-live.md) | 全双工语音 / 任务委派与取消 / 乱序回包实验 / 语音合成榜 / 说话人分离 |
+| [Qwen-Audio-4 Live: When You Say “Don’t Send It,” What Actually Stops?](2026-12-30/2026-12-30-qwen-audio-4-live-en.md) | full-duplex speech / delegation and cancellation / stale callbacks / TTS leaderboards / speaker diarization |
+
+---
+
 ## 📅 2026-12-29
 
 | 文章 | 主题 |
