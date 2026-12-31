@@ -1,6 +1,6 @@
 # 📚 文章导航 (Map of Content)
 
-## 潜在空间编程：视频生成与局部修复
+## 潜在空间编程：局部重算、三维白模与可编辑的影视工程
 
 - [[2026-12-30/2026-12-30-latent-space-programming|让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？]]
 - [[2026-12-30/2026-12-30-latent-space-programming-en|Latent Space Programming: How a Model Removed a Speck Beside a Skater’s Hand]]
