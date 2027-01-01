@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## LLaDA3.0-Live 与 Agent-Venus：语音打断和桌面操作的边界
+
+- [[2026-12-31/2026-12-31-llada-live|LLaDA3.0-Live 的 94.3 分：打断 AI 说话，能拦住它点鼠标吗？]]
+- [[2026-12-31/2026-12-31-llada-live-en|LLaDA3.0-Live Scored 94.3. Can You Stop a Click by Interrupting the AI?]]
+
 ## smear 与 FFmpeg：换封装、转码和回退实测
 
 - [[2026-12-30/2026-12-30-smear-ffmpeg|smear 比 FFmpeg 快 14.3 倍？两条 WebM 转 MP4 命令，跑出了两种答案]]
