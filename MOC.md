@@ -5,6 +5,11 @@
 - [[2027-01-01/2027-01-01-unreal-fab-assistant|Fab 一键领完免费素材？UnrealFabAssistant 为什么漏了第四页]]
 - [[2027-01-01/2027-01-01-unreal-fab-assistant-en|Can One Click Claim Every Free Fab Asset? Why UnrealFabAssistant Missed Page Four]]
 
+## Wardrobe：程序化服装、风动数据与 GLB 导出
+
+- [[2026-12-31/2026-12-31-wardrobe-667-physika|Wardrobe 的 667 件单品：删掉贴图，为什么百褶裙上的月亮还在？]]
+- [[2026-12-31/2026-12-31-wardrobe-667-physika-en|Inside Wardrobe’s 667 Pieces: Why the Moons Survive When You Remove the Textures]]
+
 ## Blood 与 Rust：性能上限、计算微内核与 AI 软硬件协同优化
 
 - [[2026-12-31/2026-12-31-blood-rust-performance|Blood 跑赢 Rust 之后，离这块芯片的性能极限还有多远？]]

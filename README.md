@@ -19,6 +19,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Wardrobe 的 667 件单品：删掉贴图，为什么百褶裙上的月亮还在？](2026-12-31/2026-12-31-wardrobe-667-physika.md) | 程序化服装 / Physika 局部交互 / GLB 结构 / Blender 实测 |
+| [Inside Wardrobe’s 667 Pieces: Why the Moons Survive When You Remove the Textures](2026-12-31/2026-12-31-wardrobe-667-physika-en.md) | Procedural garments / Physika cloth / GLB inspection / Blender renders |
 | [Blood 跑赢 Rust 之后，离这块芯片的性能极限还有多远？](2026-12-31/2026-12-31-blood-rust-performance.md) | 伦敦寻路 / M4 Pro 矩阵乘法实测 / 两种微内核 / AI 软硬件协同优化 |
 | [Blood Beat Rust on Three Routes. How Much Faster Can the Same Chip Go?](2026-12-31/2026-12-31-blood-rust-performance-en.md) | London routes / M4 Pro matrix benchmark / two kinds of microkernel / AI co-design |
 | [DeFormer-S 实测：能拆 12 轨，为什么单独关不掉主唱？](2026-12-31/2026-12-31-deformer-s-vocals.md) | 官方权重 / M4 Pro 实测 / 主唱与和声 / 微调数据 |
