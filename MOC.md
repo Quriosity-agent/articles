@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Blood 与 Rust：性能上限、计算微内核与 AI 软硬件协同优化
+
+- [[2026-12-31/2026-12-31-blood-rust-performance|Blood 跑赢 Rust 之后，离这块芯片的性能极限还有多远？]]
+- [[2026-12-31/2026-12-31-blood-rust-performance-en|Blood Beat Rust on Three Routes. How Much Faster Can the Same Chip Go?]]
+
 ## DeFormer-S 实测：Mac 推理、主唱与和声、增加第 13 轨
 
 - [[2026-12-31/2026-12-31-deformer-s-vocals|DeFormer-S 实测：能拆 12 轨，为什么单独关不掉主唱？]]

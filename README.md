@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Blood 跑赢 Rust 之后，离这块芯片的性能极限还有多远？](2026-12-31/2026-12-31-blood-rust-performance.md) | 伦敦寻路 / M4 Pro 矩阵乘法实测 / 两种微内核 / AI 软硬件协同优化 |
+| [Blood Beat Rust on Three Routes. How Much Faster Can the Same Chip Go?](2026-12-31/2026-12-31-blood-rust-performance-en.md) | London routes / M4 Pro matrix benchmark / two kinds of microkernel / AI co-design |
 | [DeFormer-S 实测：能拆 12 轨，为什么单独关不掉主唱？](2026-12-31/2026-12-31-deformer-s-vocals.md) | 官方权重 / M4 Pro 实测 / 主唱与和声 / 微调数据 |
 | [DeFormer-S on a Mac: Twelve Stems, but No Mute Button for the Lead Singer](2026-12-31/2026-12-31-deformer-s-vocals-en.md) | official weights / M4 Pro benchmark / lead vs. backing vocals / fine-tuning |
 | [LLaDA3.0-Live 的 94.3 分：打断 AI 说话，能拦住它点鼠标吗？](2026-12-31/2026-12-31-llada-live.md) | 全双工语音 / 论文表 8 / Agent-Venus / 桌面取消测试 |
