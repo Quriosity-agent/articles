@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="sans-serif" font-size="12"><rect width="640" height="330" fill="#fff"/>
+<text x="40" y="22" font-size="14" font-weight="bold" fill="#222">Front / 正面</text><path d="M40 40V290H280" stroke="#999" fill="none"/><path d="M40 200h240" stroke="#ddd"/><text x="40" y="310" fill="#555">midline 0</text><text x="280" y="310" text-anchor="end" fill="#555">outer (left) 外側 → x</text>
+<circle cx="85.1" cy="76.6" r="3.5" fill="#1d4ed8"/><text x="91.1" y="71.6" fill="#222">T1</text>
+<circle cx="126.3" cy="77.6" r="3.5" fill="#1d4ed8"/><text x="132.3" y="72.6" fill="#222">T2</text>
+<circle cx="75.2" cy="96.7" r="3.5" fill="#1d4ed8"/><text x="81.2" y="91.7" fill="#222">U1</text>
+<circle cx="121.9" cy="94.8" r="3.5" fill="#1d4ed8"/><text x="127.9" y="89.8" fill="#222">U2</text>
+<circle cx="176.6" cy="100.6" r="3.5" fill="#1d4ed8"/><text x="182.6" y="95.6" fill="#222">U3</text>
+<circle cx="218.3" cy="108.1" r="3.5" fill="#1d4ed8"/><text x="224.3" y="103.1" fill="#222">U4</text>
+<circle cx="246.5" cy="108.0" r="3.5" fill="#1d4ed8"/><text x="252.5" y="103.0" fill="#222">U5</text>
+<circle cx="79.4" cy="162.4" r="3.5" fill="#1d4ed8"/><text x="85.4" y="157.4" fill="#222">M1</text>
+<circle cx="123.6" cy="156.6" r="3.5" fill="#1d4ed8"/><text x="129.6" y="151.6" fill="#222">M2</text>
+<circle cx="187.1" cy="154.7" r="3.5" fill="#1d4ed8"/><text x="193.1" y="149.7" fill="#222">M3</text>
+<circle cx="239.2" cy="156.2" r="3.5" fill="#1d4ed8"/><text x="245.2" y="151.2" fill="#222">M4</text>
+<circle cx="248.1" cy="167.6" r="3.5" fill="#1d4ed8"/><text x="254.1" y="162.6" fill="#222">M5</text>
+<circle cx="79.2" cy="201.1" r="3.5" fill="#1d4ed8"/><text x="85.2" y="196.1" fill="#222">N1</text>
+<circle cx="129.8" cy="200.4" r="3.5" fill="#1d4ed8"/><text x="135.8" y="195.4" fill="#222">N2</text>
+<circle cx="192.6" cy="200.3" r="5" fill="#c2410c"/><text x="198.6" y="195.3" fill="#222">N3</text>
+<circle cx="243.9" cy="201.6" r="3.5" fill="#1d4ed8"/><text x="223.9" y="195.6" fill="#222">N4</text>
+<circle cx="245.1" cy="203.3" r="3.5" fill="#1d4ed8"/><text x="251.1" y="219.3" fill="#222">N5</text>
+<circle cx="136.1" cy="264.1" r="3.5" fill="#1d4ed8"/><text x="142.1" y="259.1" fill="#222">B2</text>
+<circle cx="189.3" cy="256.0" r="3.5" fill="#1d4ed8"/><text x="195.3" y="251.0" fill="#222">B3</text>
+<text x="380" y="22" font-size="14" font-weight="bold" fill="#222">Side / 横</text><path d="M380 40V290H620" stroke="#999" fill="none"/><path d="M380 200h240" stroke="#ddd"/><text x="380" y="310" fill="#555">back 奥</text><text x="620" y="310" text-anchor="end" fill="#555">forward 前 → z</text>
+<circle cx="490.0" cy="76.6" r="3.5" fill="#1d4ed8"/>
+<circle cx="490.2" cy="77.6" r="3.5" fill="#1d4ed8"/><text x="496.2" y="72.6" fill="#222">T2</text>
+<circle cx="499.2" cy="96.7" r="3.5" fill="#1d4ed8"/>
+<circle cx="501.4" cy="94.8" r="3.5" fill="#1d4ed8"/>
+<circle cx="496.9" cy="100.6" r="3.5" fill="#1d4ed8"/><text x="502.9" y="95.6" fill="#222">U3</text>
+<circle cx="475.5" cy="108.1" r="3.5" fill="#1d4ed8"/>
+<circle cx="438.3" cy="108.0" r="3.5" fill="#1d4ed8"/>
+<circle cx="529.2" cy="162.4" r="3.5" fill="#1d4ed8"/>
+<circle cx="538.0" cy="156.6" r="3.5" fill="#1d4ed8"/><text x="544.0" y="151.6" fill="#222">M2</text>
+<circle cx="526.4" cy="154.7" r="3.5" fill="#1d4ed8"/>
+<circle cx="474.2" cy="156.2" r="3.5" fill="#1d4ed8"/>
+<circle cx="410.8" cy="167.6" r="3.5" fill="#1d4ed8"/><text x="416.8" y="162.6" fill="#222">M5</text>
+<circle cx="537.9" cy="201.1" r="3.5" fill="#1d4ed8"/>
+<circle cx="554.4" cy="200.4" r="3.5" fill="#1d4ed8"/><text x="562.4" y="204.4" fill="#222">N2</text>
+<circle cx="544.9" cy="200.3" r="5" fill="#c2410c"/><text x="524.9" y="192.3" fill="#222">N3</text>
+<circle cx="483.4" cy="201.6" r="3.5" fill="#1d4ed8"/>
+<circle cx="415.4" cy="203.3" r="3.5" fill="#1d4ed8"/><text x="421.4" y="198.3" fill="#222">N5</text>
+<circle cx="542.8" cy="264.1" r="3.5" fill="#1d4ed8"/><text x="548.8" y="259.1" fill="#222">B2</text>
+<circle cx="534.9" cy="256.0" r="3.5" fill="#1d4ed8"/>
+</svg>

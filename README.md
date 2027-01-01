@@ -57,6 +57,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [NatuPy 实测：19 个点模拟胸部运动，为什么节奏对了，幅度却少了 18%？](2026-12-29/2026-12-29-natupy-breast-motion.md) | 有限元降阶 / 角色蒙皮 / 52 组复算 / M4 Pro 测速 |
+| [NatuPy’s 19-Point Breast Simulation: Why a 0.985 Correlation Still Leaves an 18% Gap](2026-12-29/2026-12-29-natupy-breast-motion-en.md) | Reduced-order simulation / skinning / 52 validation cases / M4 Pro timings |
 | [Suleyman 的 15 个 AI 预测：假如 2027 年十步能自动化八步，产量会涨多少？](2026-12-29/2026-12-29-suleyman-ai-predictions-2027.md) | 2027 年预测 / 训练与推理算力 / 医疗证据 / 工作效率 |
 | [Suleyman’s 15 AI Predictions for 2027: If AI Handles Eight Steps Out of Ten, How Much More Gets Done?](2026-12-29/2026-12-29-suleyman-ai-predictions-2027-en.md) | 2027 forecasts / compute budgets / diagnostic evidence / workplace productivity |
 | [代码也是模型：翁家翌的启发式学习改对了 1,216 张图，又改错了 656 张](2026-12-29/2026-12-29-heuristic-learning-code-as-model.md) | 启发式学习 / 模型体积 / 逐图对照 / 回归测试 |
