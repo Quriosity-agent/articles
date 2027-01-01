@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [MatDuet 实测：把 Blender 的「锈蚀覆盖率」调高，为什么锈反而少了？](2027-01-01/2027-01-01-matduet-blender-materials.md) | MatDuet / 程序化材质 / Blender 节点 / 锈蚀遮罩实测 |
+| [Testing MatDuet in Blender: Why More “Rust Coverage” Left Less Rust](2027-01-01/2027-01-01-matduet-blender-materials-en.md) | MatDuet / procedural materials / Blender nodes / rust mask measurements |
 | [Fab 一键领完免费素材？UnrealFabAssistant 为什么漏了第四页](2027-01-01/2027-01-01-unreal-fab-assistant.md) | Fab / Quixel Megascans / 离线实测 / 入库与许可 |
 | [Can One Click Claim Every Free Fab Asset? Why UnrealFabAssistant Missed Page Four](2027-01-01/2027-01-01-unreal-fab-assistant-en.md) | Fab / Quixel Megascans / offline browser tests / library and licensing |
 

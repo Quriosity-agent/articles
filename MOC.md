@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## MatDuet：Blender 程序化材质与可微渲染
+
+- [[2027-01-01/2027-01-01-matduet-blender-materials|MatDuet 实测：把 Blender 的「锈蚀覆盖率」调高，为什么锈反而少了？]]
+- [[2027-01-01/2027-01-01-matduet-blender-materials-en|Testing MatDuet in Blender: Why More “Rust Coverage” Left Less Rust]]
+
 ## UnrealFabAssistant：Fab 免费资产入库与脚本边界
 
 - [[2027-01-01/2027-01-01-unreal-fab-assistant|Fab 一键领完免费素材？UnrealFabAssistant 为什么漏了第四页]]

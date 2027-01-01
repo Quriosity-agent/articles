@@ -1,0 +1,119 @@
+{
+  "blender": "5.2.0 LTS",
+  "engine": "Cycles CPU",
+  "width": 640,
+  "height": 640,
+  "seed": 17,
+  "samples": 24,
+  "mask_samples": 8,
+  "mask_cutoff": 0.5,
+  "counts": "Unmodified material graphs",
+  "rust": {
+    "url": "https://matduet-agent.github.io/assets/video-gallery/ab9bfab7767200b2/material.blend",
+    "sha256": "abce5aef5fac78b4c50e7cd48de8280b7bd8ff4fdac18b2648d287b2a56264e3",
+    "nodes": 168,
+    "links": 229,
+    "reachable": 168,
+    "params": 20,
+    "image_textures": 0,
+    "node_groups": 0,
+    "images": 0,
+    "control": "PARAM rust coverage",
+    "trials": [
+      {
+        "file": "rust-0.png",
+        "beam_edge": true,
+        "value": 0.41999998688697815,
+        "mask": {
+          "mean": 0.40824779868125916,
+          "pixels_gt_half": 167938,
+          "pixels": 409600
+        }
+      },
+      {
+        "file": "rust-1.png",
+        "beam_edge": true,
+        "value": 0.5200300216674805,
+        "mask": {
+          "mean": 0.1454583704471588,
+          "pixels_gt_half": 59080,
+          "pixels": 409600
+        }
+      },
+      {
+        "file": "rust-2.png",
+        "beam_edge": true,
+        "value": 0.6200000047683716,
+        "mask": {
+          "mean": 0.054009996354579926,
+          "pixels_gt_half": 22399,
+          "pixels": 409600
+        }
+      },
+      {
+        "file": "rust-3.png",
+        "beam_edge": false,
+        "value": 0.6200000047683716,
+        "mask": {
+          "mean": 0.0,
+          "pixels_gt_half": 0,
+          "pixels": 409600
+        }
+      }
+    ]
+  },
+  "leather": {
+    "url": "https://matduet-agent.github.io/assets/video-gallery/0e15cea2548d6302/material.blend",
+    "sha256": "15613ef53ffb19b8aecf93278c82a0c0e05841ca05d399ee99495648342424aa",
+    "nodes": 103,
+    "links": 137,
+    "reachable": 103,
+    "params": 22,
+    "image_textures": 0,
+    "node_groups": 0,
+    "images": 0,
+    "control": "PARAM leather base color",
+    "trials": [
+      {
+        "file": "leather-0.png",
+        "value": [
+          0.030226999893784523,
+          0.02999899908900261,
+          0.035392001271247864,
+          1.0
+        ]
+      },
+      {
+        "file": "leather-1.png",
+        "value": [
+          0.2199999988079071,
+          0.014000000432133675,
+          0.023000000044703484,
+          1.0
+        ]
+      }
+    ]
+  },
+  "weave": {
+    "url": "https://matduet-agent.github.io/assets/video-gallery/d296d38f25e83c50/material.blend",
+    "sha256": "2332d7b8d6565f30defd3c2f82250c61263239d82f614dc49950bd680e343897",
+    "nodes": 134,
+    "links": 187,
+    "reachable": 134,
+    "params": 24,
+    "image_textures": 0,
+    "node_groups": 0,
+    "images": 0,
+    "control": "PARAM weave scale (threads per tile)",
+    "trials": [
+      {
+        "file": "weave-0.png",
+        "value": 42.0
+      },
+      {
+        "file": "weave-1.png",
+        "value": 21.0
+      }
+    ]
+  }
+}
