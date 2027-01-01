@@ -341,6 +341,8 @@
 
 ## Sculta：程序化建模与几何验收
 
+- [[2026-12-28/2026-12-28-sculta-glb-roundtrip|Sculta 0.6.0 复测：齿轮的 1,024 条开边消失了，为什么读回来还是不水密？]]
+- [[2026-12-28/2026-12-28-sculta-glb-roundtrip-en|Sculta 0.6.0 Fixed 1,024 Boundary Edges. Why Does the Gear Still Fail on Import?]]
 - [[2026-12-17/2026-12-17-sculta|Sculta 实测：四个圆孔变成了缺口，为什么严格模式还会通过？]]
 - [[2026-12-17/2026-12-17-sculta-en|Testing Sculta: Why Did a Plate With Four Broken-Out Holes Pass Strict Mode?]]
 

@@ -59,6 +59,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [Sculta 0.6.0 复测：齿轮的 1,024 条开边消失了，为什么读回来还是不水密？](2026-12-28/2026-12-28-sculta-glb-roundtrip.md) | GLB 导出 / 顶点合并 / 水密性 / AI 建模验收 |
+| [Sculta 0.6.0 Fixed 1,024 Boundary Edges. Why Does the Gear Still Fail on Import?](2026-12-28/2026-12-28-sculta-glb-roundtrip-en.md) | GLB export / vertex welding / watertightness / AI modeling |
 | [《GTA VI》PC 版真能跑 200 帧？从一张同时写着 40 和 158 的截图说起](2026-12-28/2026-12-28-gta-vi-vodka-frame-audit.md) | VODKA / DLSS 5 / 补帧与延迟 / RTX 3060 |
 | [GTA VI at 200 FPS on PC? Why One Screenshot Shows Both 40 and 158](2026-12-28/2026-12-28-gta-vi-vodka-frame-audit-en.md) | VODKA / DLSS 5 / frame generation and latency / RTX 3060 |
 | [Nobody 的脸藏在哪？四行数据占了 18.4% 的源码](2026-12-28/2026-12-28-nobody-webgpu-face.md) | WebGPU / 程序化数字人 / 软组织 / 离线实测 |

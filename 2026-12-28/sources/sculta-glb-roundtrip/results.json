@@ -1,0 +1,423 @@
+{
+  "node": "v22.22.3",
+  "platform": "darwin",
+  "arch": "arm64",
+  "versions": {
+    "old": "0.5.1",
+    "new": "0.6.0"
+  },
+  "runs": {
+    "0.5.1": {
+      "gear0": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 528,
+          "tris": 1052,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 528,
+          "triangles": 1052,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 528,
+          "triangles": 1052,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 528,
+          "tris": 1052,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "gear1": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 1540,
+          "tris": 3076,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 1540,
+          "triangles": 3076,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 1540,
+          "triangles": 3076,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 1540,
+          "tris": 3076,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "gear2": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.22 clamped to 0.0001 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 4840,
+          "tris": 9676,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 4840,
+          "triangles": 9212,
+          "collapsed": 0,
+          "boundary": 1024,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 3168,
+          "triangles": 6308,
+          "collapsed": 2904,
+          "boundary": 72,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 3168,
+          "tris": 6308,
+          "genus": 0,
+          "boundary_edges": 72,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": false
+        }
+      },
+      "gear3": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.22 clamped to 0.0001 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.29 clamped to 0.0000 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 5324,
+          "tris": 10644,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 5324,
+          "triangles": 10180,
+          "collapsed": 0,
+          "boundary": 1024,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 3692,
+          "triangles": 7364,
+          "collapsed": 2816,
+          "boundary": 72,
+          "overused": 8
+        },
+        "glb": {
+          "ok": true,
+          "verts": 3692,
+          "tris": 7364,
+          "genus": 0,
+          "boundary_edges": 72,
+          "non_manifold_edges": 8,
+          "degenerate_faces": 6,
+          "consistent_winding": false,
+          "watertight": false
+        },
+        "stl": {
+          "ok": true,
+          "verts": 5324,
+          "tris": 10644,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 588,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "plate": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 328,
+          "tris": 672,
+          "genus": 5,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "notches": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 272,
+          "tris": 544,
+          "genus": 1,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      }
+    },
+    "0.6.0": {
+      "gear0": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 528,
+          "tris": 1052,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 528,
+          "triangles": 1052,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 528,
+          "triangles": 1052,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 528,
+          "tris": 1052,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "gear1": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 1540,
+          "tris": 3076,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 1540,
+          "triangles": 3076,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 1540,
+          "triangles": 3076,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 1540,
+          "tris": 3076,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "gear2": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.22 clamped to 0.0001 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 4840,
+          "tris": 9676,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 4840,
+          "triangles": 9676,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 3168,
+          "triangles": 6332,
+          "collapsed": 3344,
+          "boundary": 0,
+          "overused": 0
+        },
+        "glb": {
+          "ok": true,
+          "verts": 3168,
+          "tris": 6332,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "gear3": {
+        "ok": true,
+        "warnings": [
+          "line 1 ('x'): bevel: width=0.24 clamped to 0.0021 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.22 clamped to 0.0001 to fit edge geometry",
+          "line 1 ('x'): bevel: width=0.29 clamped to 0.0000 to fit edge geometry"
+        ],
+        "model": {
+          "verts": 5324,
+          "tris": 10644,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        },
+        "exact": {
+          "positions": 5324,
+          "triangles": 10644,
+          "collapsed": 0,
+          "boundary": 0,
+          "overused": 0
+        },
+        "grid": {
+          "positions": 3692,
+          "triangles": 7388,
+          "collapsed": 3256,
+          "boundary": 0,
+          "overused": 8
+        },
+        "glb": {
+          "ok": true,
+          "verts": 3692,
+          "tris": 7388,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 8,
+          "degenerate_faces": 6,
+          "consistent_winding": false,
+          "watertight": false
+        },
+        "stl": {
+          "ok": true,
+          "verts": 5324,
+          "tris": 10644,
+          "genus": 0,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 588,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "plate": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 328,
+          "tris": 672,
+          "genus": 5,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      },
+      "notches": {
+        "ok": true,
+        "warnings": [],
+        "model": {
+          "verts": 272,
+          "tris": 544,
+          "genus": 1,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight": true
+        }
+      }
+    }
+  }
+}
