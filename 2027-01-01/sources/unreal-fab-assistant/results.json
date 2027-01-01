@@ -1,0 +1,81 @@
+{
+  "fixture": "Offline only; no Fab account, purchases or downloads",
+  "cases": {
+    "regular": {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "details": [],
+      "attempts": [],
+      "closed": false,
+      "total": 0
+    },
+    "seller": {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "details": [
+        "roof"
+      ],
+      "attempts": [
+        {
+          "uid": "roof",
+          "offer": "professional-roof",
+          "status": 204,
+          "afterClose": false
+        }
+      ],
+      "closed": false,
+      "total": 1
+    },
+    "offers": {
+      "pages": [
+        1
+      ],
+      "details": [
+        "paid",
+        "roof",
+        "status200"
+      ],
+      "attempts": [
+        {
+          "uid": "roof",
+          "offer": "professional-roof",
+          "status": 204,
+          "afterClose": false
+        },
+        {
+          "uid": "status200",
+          "offer": "professional-status200",
+          "status": 200,
+          "afterClose": false
+        }
+      ],
+      "closed": false,
+      "total": 1
+    },
+    "close": {
+      "pages": [
+        1
+      ],
+      "details": [
+        "roof"
+      ],
+      "attempts": [
+        {
+          "uid": "roof",
+          "offer": "professional-roof",
+          "status": 204,
+          "afterClose": true
+        }
+      ],
+      "closed": true,
+      "total": 1
+    }
+  }
+}

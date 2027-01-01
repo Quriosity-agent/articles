@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## UnrealFabAssistant：Fab 免费资产入库与脚本边界
+
+- [[2027-01-01/2027-01-01-unreal-fab-assistant|Fab 一键领完免费素材？UnrealFabAssistant 为什么漏了第四页]]
+- [[2027-01-01/2027-01-01-unreal-fab-assistant-en|Can One Click Claim Every Free Fab Asset? Why UnrealFabAssistant Missed Page Four]]
+
 ## Blood 与 Rust：性能上限、计算微内核与 AI 软硬件协同优化
 
 - [[2026-12-31/2026-12-31-blood-rust-performance|Blood 跑赢 Rust 之后，离这块芯片的性能极限还有多远？]]
