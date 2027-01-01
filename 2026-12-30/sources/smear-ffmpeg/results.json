@@ -1,0 +1,316 @@
+{
+  "cpu": "Apple M4 Pro",
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v22.22.3",
+  "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "smear_binary_sha256": "d6f53ef4069503bf0695d047dced27c658ef29ef8c4078dbbb9907d68e8f6ae9",
+  "units": "wall-clock ms including process startup, one warm-up per tool and case",
+  "cases": {
+    "copy6": {
+      "input": {
+        "bytes": 728959,
+        "duration": "6.008000",
+        "streams": [
+          {
+            "type": "video",
+            "codec": "vp9",
+            "packets": 180,
+            "first_pts": "0.000000",
+            "last_pts": "5.967000",
+            "payload_sequence": "a1ed49a762f3d07038b7ca8842c2959e80aa35368486c5277cff1006d80aa553"
+          },
+          {
+            "type": "audio",
+            "codec": "opus",
+            "packets": 301,
+            "first_pts": "-0.007000",
+            "last_pts": "5.994000",
+            "payload_sequence": "aa1e1ebdfb3a3b66ab2be132041d7bd802f8890eba45f44afcc8c9a4f9cb2622"
+          }
+        ]
+      },
+      "flags": "-c copy",
+      "ffmpeg": {
+        "route": "ffmpeg",
+        "ms": [
+          26.069,
+          24.27,
+          23.662,
+          24.267,
+          27.512,
+          24.49,
+          23.783,
+          24.172,
+          23.561,
+          23.73,
+          23.83
+        ],
+        "median": 24.172,
+        "output": {
+          "bytes": 731078,
+          "duration": "6.001000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "vp9",
+              "packets": 180,
+              "first_pts": "0.000000",
+              "last_pts": "5.967000",
+              "payload_sequence": "a1ed49a762f3d07038b7ca8842c2959e80aa35368486c5277cff1006d80aa553"
+            },
+            {
+              "type": "audio",
+              "codec": "opus",
+              "packets": 301,
+              "first_pts": "-0.007000",
+              "last_pts": "5.994000",
+              "payload_sequence": "aa1e1ebdfb3a3b66ab2be132041d7bd802f8890eba45f44afcc8c9a4f9cb2622"
+            }
+          ]
+        }
+      },
+      "smear": {
+        "route": "smear: done by smear: remuxed",
+        "ms": [
+          5.496,
+          5.788,
+          5.902,
+          5.059,
+          5.45,
+          4.904,
+          5.496,
+          5.067,
+          5.416,
+          6.533,
+          5.039
+        ],
+        "median": 5.45,
+        "output": {
+          "bytes": 730037,
+          "duration": "6.001000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "vp9",
+              "packets": 180,
+              "first_pts": "0.000000",
+              "last_pts": "5.967000",
+              "payload_sequence": "a1ed49a762f3d07038b7ca8842c2959e80aa35368486c5277cff1006d80aa553"
+            },
+            {
+              "type": "audio",
+              "codec": "opus",
+              "packets": 301,
+              "first_pts": "-0.007000",
+              "last_pts": "5.994000",
+              "payload_sequence": "aa1e1ebdfb3a3b66ab2be132041d7bd802f8890eba45f44afcc8c9a4f9cb2622"
+            }
+          ]
+        }
+      },
+      "ratio": 4.435,
+      "untimedOverwriteRoute": "smear: ffmpeg does it (/opt/homebrew/bin/ffmpeg): the output copy6-smear-11.mp4 has a different owner, group or special attributes"
+    },
+    "copy60": {
+      "input": {
+        "bytes": 7283471,
+        "duration": "60.080000",
+        "streams": [
+          {
+            "type": "video",
+            "codec": "vp9",
+            "packets": 1800,
+            "first_pts": "0.000000",
+            "last_pts": "60.039000",
+            "payload_sequence": "d46a1ffd9b3f6456271397d614f1f34623dc3676a3114412a2c3ae74ee2e4bec"
+          },
+          {
+            "type": "audio",
+            "codec": "opus",
+            "packets": 3001,
+            "first_pts": "-0.007000",
+            "last_pts": "60.066000",
+            "payload_sequence": "4a3b7fc10c45c92a156a2246514d47baf3677b1040d882f544b085ef8f66d419"
+          }
+        ]
+      },
+      "flags": "-c copy",
+      "ffmpeg": {
+        "route": "ffmpeg",
+        "ms": [
+          32.733,
+          32.344,
+          35.403,
+          31.925,
+          31.211,
+          31.822,
+          32.562,
+          31.743,
+          30.935,
+          33.668,
+          31.492
+        ],
+        "median": 31.925,
+        "output": {
+          "bytes": 7298720,
+          "duration": "60.073000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "vp9",
+              "packets": 1800,
+              "first_pts": "0.000000",
+              "last_pts": "60.039000",
+              "payload_sequence": "d46a1ffd9b3f6456271397d614f1f34623dc3676a3114412a2c3ae74ee2e4bec"
+            },
+            {
+              "type": "audio",
+              "codec": "opus",
+              "packets": 3001,
+              "first_pts": "-0.007000",
+              "last_pts": "60.066000",
+              "payload_sequence": "4a3b7fc10c45c92a156a2246514d47baf3677b1040d882f544b085ef8f66d419"
+            }
+          ]
+        }
+      },
+      "smear": {
+        "route": "smear: done by smear: remuxed",
+        "ms": [
+          9.435,
+          9.208,
+          10.161,
+          9.58,
+          9.417,
+          9.276,
+          9.212,
+          8.7,
+          9.094,
+          10.741,
+          9.204
+        ],
+        "median": 9.276,
+        "output": {
+          "bytes": 7289039,
+          "duration": "60.073000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "vp9",
+              "packets": 1800,
+              "first_pts": "0.000000",
+              "last_pts": "60.039000",
+              "payload_sequence": "d46a1ffd9b3f6456271397d614f1f34623dc3676a3114412a2c3ae74ee2e4bec"
+            },
+            {
+              "type": "audio",
+              "codec": "opus",
+              "packets": 3001,
+              "first_pts": "-0.007000",
+              "last_pts": "60.066000",
+              "payload_sequence": "4a3b7fc10c45c92a156a2246514d47baf3677b1040d882f544b085ef8f66d419"
+            }
+          ]
+        }
+      },
+      "ratio": 3.442
+    },
+    "h264": {
+      "input": {
+        "bytes": 728959,
+        "duration": "6.008000",
+        "streams": [
+          {
+            "type": "video",
+            "codec": "vp9",
+            "packets": 180,
+            "first_pts": "0.000000",
+            "last_pts": "5.967000",
+            "payload_sequence": "a1ed49a762f3d07038b7ca8842c2959e80aa35368486c5277cff1006d80aa553"
+          },
+          {
+            "type": "audio",
+            "codec": "opus",
+            "packets": 301,
+            "first_pts": "-0.007000",
+            "last_pts": "5.994000",
+            "payload_sequence": "aa1e1ebdfb3a3b66ab2be132041d7bd802f8890eba45f44afcc8c9a4f9cb2622"
+          }
+        ]
+      },
+      "flags": "-c:v libx264 -crf 23 -preset fast -c:a aac -b:a 128k",
+      "ffmpeg": {
+        "route": "ffmpeg",
+        "ms": [
+          141.231,
+          140.694,
+          141.495,
+          194.675,
+          200.996,
+          183.44,
+          201.319
+        ],
+        "median": 183.44,
+        "output": {
+          "bytes": 598497,
+          "duration": "6.000000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "h264",
+              "packets": 180,
+              "first_pts": "0.000000",
+              "last_pts": "5.933333",
+              "payload_sequence": "0c638671ad136ab8f5695dbd10110219afb00b507fe62330d3a013a3d9149dc9"
+            },
+            {
+              "type": "audio",
+              "codec": "aac",
+              "packets": 283,
+              "first_pts": "-0.021333",
+              "last_pts": "5.994667",
+              "payload_sequence": "d4233dbb6a4da70b4291c2eb08d2f0bf74cce9f77944ef0cbe936c6814818131"
+            }
+          ]
+        }
+      },
+      "smear": {
+        "route": "smear: ffmpeg does it (/opt/homebrew/bin/ffmpeg): the sound also requires ffmpeg",
+        "ms": [
+          142.336,
+          146.599,
+          254.178,
+          223.389,
+          207.405,
+          174.232,
+          172.594
+        ],
+        "median": 174.232,
+        "output": {
+          "bytes": 598497,
+          "duration": "6.000000",
+          "streams": [
+            {
+              "type": "video",
+              "codec": "h264",
+              "packets": 180,
+              "first_pts": "0.000000",
+              "last_pts": "5.933333",
+              "payload_sequence": "0c638671ad136ab8f5695dbd10110219afb00b507fe62330d3a013a3d9149dc9"
+            },
+            {
+              "type": "audio",
+              "codec": "aac",
+              "packets": 283,
+              "first_pts": "-0.021333",
+              "last_pts": "5.994667",
+              "payload_sequence": "d4233dbb6a4da70b4291c2eb08d2f0bf74cce9f77944ef0cbe936c6814818131"
+            }
+          ]
+        }
+      },
+      "ratio": 1.053
+    }
+  }
+}

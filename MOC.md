@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## smear 与 FFmpeg：换封装、转码和回退实测
+
+- [[2026-12-30/2026-12-30-smear-ffmpeg|smear 比 FFmpeg 快 14.3 倍？两条 WebM 转 MP4 命令，跑出了两种答案]]
+- [[2026-12-30/2026-12-30-smear-ffmpeg-en|Is smear 14.3× Faster Than FFmpeg? Two WebM-to-MP4 Commands, Two Different Answers]]
+
 ## 《塞尔达传说：时之笛》重制版：初代 Switch 的渲染与内存限制
 
 - [[2026-12-16/2026-12-16-ocarina-of-time-switch-backport|为了让初代 Switch 跑《时之笛》重制版，他们删掉树叶，结果天空漏了进来]]

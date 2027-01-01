@@ -23,6 +23,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [smear 比 FFmpeg 快 14.3 倍？两条 WebM 转 MP4 命令，跑出了两种答案](2026-12-30/2026-12-30-smear-ffmpeg.md) | Blood / Mac 实测 / 换封装与转码 / FFmpeg 回退 |
+| [Is smear 14.3× Faster Than FFmpeg? Two WebM-to-MP4 Commands, Two Different Answers](2026-12-30/2026-12-30-smear-ffmpeg-en.md) | Blood / Apple silicon tests / remuxing vs. transcoding / FFmpeg fallback |
 | [Booca 的 1,928 个动作：头球通过了检查，为什么肌肉数据还是黄灯？](2026-12-30/2026-12-30-booca-all-sports.md) | Three.js 头球实测 / 肌肉数据 / AllSports MCP / 24 帧转制 |
 | [Inside Booca’s 1,928 Motions: Why a Checked Header Still Gets a Yellow Light](2026-12-30/2026-12-30-booca-all-sports-en.md) | Three.js header test / muscle data / AllSports MCP / 24 fps retiming |
 | [让大模型改视频的中间状态：滑板手旁边的黄点是怎么消失的？](2026-12-30/2026-12-30-latent-space-programming.md) | LSP 与 Code as Pixels / 局部重算成本 / 三维白模 / 可编辑的 Latent 影视工程 |
