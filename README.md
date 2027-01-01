@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [DeFormer-S 实测：能拆 12 轨，为什么单独关不掉主唱？](2026-12-31/2026-12-31-deformer-s-vocals.md) | 官方权重 / M4 Pro 实测 / 主唱与和声 / 微调数据 |
+| [DeFormer-S on a Mac: Twelve Stems, but No Mute Button for the Lead Singer](2026-12-31/2026-12-31-deformer-s-vocals-en.md) | official weights / M4 Pro benchmark / lead vs. backing vocals / fine-tuning |
 | [LLaDA3.0-Live 的 94.3 分：打断 AI 说话，能拦住它点鼠标吗？](2026-12-31/2026-12-31-llada-live.md) | 全双工语音 / 论文表 8 / Agent-Venus / 桌面取消测试 |
 | [LLaDA3.0-Live Scored 94.3. Can You Stop a Click by Interrupting the AI?](2026-12-31/2026-12-31-llada-live-en.md) | full-duplex voice / Table 8 / Agent-Venus / desktop cancellation tests |
 | [128 GB 的视频模型，1.75 GiB 显存怎么跑？拆解 MiniMax H3 的 Vulkan 版](2026-12-31/2026-12-31-h3-ncnn-vulkan.md) | ncnn / Vulkan / 显存预算 / 单步与整片耗时 |

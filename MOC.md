@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## DeFormer-S 实测：Mac 推理、主唱与和声、增加第 13 轨
+
+- [[2026-12-31/2026-12-31-deformer-s-vocals|DeFormer-S 实测：能拆 12 轨，为什么单独关不掉主唱？]]
+- [[2026-12-31/2026-12-31-deformer-s-vocals-en|DeFormer-S on a Mac: Twelve Stems, but No Mute Button for the Lead Singer]]
+
 ## LLaDA3.0-Live 与 Agent-Venus：语音打断和桌面操作的边界
 
 - [[2026-12-31/2026-12-31-llada-live|LLaDA3.0-Live 的 94.3 分：打断 AI 说话，能拦住它点鼠标吗？]]

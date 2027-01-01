@@ -1,0 +1,169 @@
+{
+  "revision": "479901744958475bca09d0c1e52ae088752fb056",
+  "checkpoint_sha256": "b29e871046261030f0d8a589d7d5f6db57b5779897cd9c0c4ede0c9f18dd2718",
+  "checkpoint_bytes": 184163829,
+  "python": "3.12.12",
+  "torch": "2.16.0",
+  "device": "cpu",
+  "threads": 4,
+  "parameters": 46009488,
+  "slots": [
+    "drums",
+    "bass",
+    "vocals",
+    "piano",
+    "ac_guitar",
+    "e_guitar",
+    "wind",
+    "pitched_perc",
+    "keys",
+    "sitar",
+    "sfx",
+    "strings"
+  ],
+  "cpu": "Apple M4 Pro",
+  "mapping": {
+    "rows": 2585,
+    "song_ids": 240,
+    "vocal_rows": 378,
+    "vocal_types": {
+      "lead_male_singer": 179,
+      "lead_female_singer": 69,
+      "background_vocals": 128,
+      "other_(vocoder,_beatboxing_etc)": 2
+    },
+    "song_ids_with_vocals": 239,
+    "song_ids_with_lead_and_backing": 127
+  },
+  "preparation": {
+    "accepted": {
+      "test/vocals_backing.wav": "vocals",
+      "test/vocals_lead.wav": "vocals"
+    },
+    "skipped": [
+      "test/backing_vocals.wav",
+      "test/lead_vocals.wav"
+    ],
+    "present_slots": 1,
+    "max_sum_error": 0
+  },
+  "inference": {
+    "sample_rate": 44100,
+    "input_seconds": 4,
+    "output_shapes": [
+      [
+        1,
+        12,
+        2,
+        176400
+      ],
+      [
+        1,
+        12,
+        2,
+        176400
+      ],
+      [
+        1,
+        12,
+        2,
+        176400
+      ],
+      [
+        1,
+        12,
+        2,
+        176400
+      ]
+    ],
+    "warmup_s": 86.1936,
+    "seconds": [
+      74.61,
+      77.318,
+      74.0871
+    ],
+    "median_s": 74.61
+  },
+  "renamed_slot": {
+    "strict_load": true,
+    "max_sample_difference": 0
+  },
+  "extra_slot": {
+    "parameters": 46297244,
+    "changed": {
+      "bottleneck.embed": [
+        [
+          12,
+          1,
+          1,
+          512
+        ],
+        [
+          13,
+          1,
+          1,
+          512
+        ]
+      ],
+      "bottleneck.affine_scale": [
+        [
+          12,
+          1,
+          1,
+          512
+        ],
+        [
+          13,
+          1,
+          1,
+          512
+        ]
+      ],
+      "bottleneck.affine_shift": [
+        [
+          12,
+          1,
+          1,
+          512
+        ],
+        [
+          13,
+          1,
+          1,
+          512
+        ]
+      ],
+      "bottleneck.expand.weight": [
+        [
+          6144,
+          512
+        ],
+        [
+          6656,
+          512
+        ]
+      ],
+      "bottleneck.expand.bias": [
+        [
+          6144
+        ],
+        [
+          6656
+        ]
+      ]
+    },
+    "missing": [
+      "upsamplers.1.slots.12.band_convs.0.bias",
+      "upsamplers.1.slots.12.band_convs.0.weight",
+      "upsamplers.1.slots.12.band_convs.1.bias",
+      "upsamplers.1.slots.12.band_convs.1.weight",
+      "upsamplers.1.slots.12.band_convs.2.bias",
+      "upsamplers.1.slots.12.band_convs.2.weight"
+    ],
+    "extra_keys": [],
+    "size_errors_by_strict": {
+      "True": 5,
+      "False": 5
+    }
+  }
+}
