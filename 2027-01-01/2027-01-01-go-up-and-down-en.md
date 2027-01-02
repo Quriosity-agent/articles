@@ -32,7 +32,7 @@ Chai adapted the [AlphaGo Zero training method](https://www.nature.com/articles/
 | Compute for one training run | 6.55 × 10¹⁹ FLOPs | About 6.20 × 10¹⁴ FLOPs |
 | Reported GPU use | About 96 H100-hours | About 0.3 H100-hours |
 
-Dividing the [published counts](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/data/headline.json) gives **105,647**, consistent with the headline's rounded 105,600. Rent those H100s at the same hourly rate, though, and the rough ratio is **320**. The new run took 18 minutes on one card; the old run used eight cards, so its total GPU-hours aren't elapsed hours either. FLOPs alone tell us little about how well either program kept its hardware busy. The more than 5,000 experimental runs spent finding the recipe are a separate expense.
+Dividing the [published counts](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/data/headline.json) gives **105,647**, consistent with the headline's rounded 105,600. Rent those H100s at the same hourly rate, though, and the rough ratio is **320**, for reasons I'll get to below. The new run took 18 minutes on one card; the old run used eight cards, so its total GPU-hours aren't elapsed hours either. FLOPs alone tell us little about how well either program kept its hardware busy. The more than 5,000 experimental runs spent finding the recipe are a separate expense.
 
 ![Training compute versus 9×9 strength for the new recipe in black and the reproduction in white](imgs/go-up-and-down/9x9.jpg)
 
@@ -58,6 +58,26 @@ Chai's group held the budget at 6.2 × 10¹⁴ FLOPs, reversed one change at a t
 The biggest loss had little to do with the network. A player that keeps facing itself can get very good at steering games into a familiar opening. Chai randomized the first few moves and started half the games from positions reached partway through other games. Removing both devices cost **373 Elo**. Removing just the midgame branches cost about 10, and just the random starts about 250. Branches matter much more when the opening is predictable.
 
 The other savings came from cheaper evaluations. A four-layer network handled the nearly random early games, then grew to eight layers and finally sixteen. Each intersection uses one expert out of eight. Most layers look only at nearby stones. Chai estimates roughly 160 times fewer forward-pass equivalents over the run and about 670 times less work per pass. Both numbers are approximate. The headline parameter count also leaves out about 3.55 million numbers in lookup tables and input embeddings. Don't use 635,000 to estimate the storage bill.
+
+## Why did GPU time fall only 320-fold?
+
+Divide each FLOP count by its GPU time. The reproduction averaged about 190 trillion operations per second on each H100. The new run managed about 0.57 trillion. **Each card did roughly 330 times less arithmetic per second**, and 105,647 divided by 330 leaves 320.
+
+Those averages include the time a card spent waiting. To see why it waited, look at how much work self-play handed it at once:
+
+| Self-play, per H100 | Reproduction | New recipe |
+|---|---:|---:|
+| Games in play | 16,384 ÷ 8 = 2,048 | 256 |
+| Evaluating one position | About 3.8 billion FLOPs | About 5.7 million FLOPs |
+| One batch | About 7.8 trillion FLOPs | About 1.5 billion FLOPs |
+
+A batch carries about 5,300 times less arithmetic, but the routine around it is still there. For every simulation, the program walks the tree, plays the move, removes captured stones, evaluates the batch and writes the results back. [Only then can it choose where to search next](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/src/agz.py#L2641-L2779). [Chai's FLOP ledger](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/src/calib/train.py#L288-L297) counts the arithmetic of running and training the network. The walking, the captures and the waiting aren't in it. NVIDIA's [performance guide](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/) describes the result: without enough parallel work, a GPU is underused and latency sets the pace.
+
+The card had capacity to spare. [Another 9×9 run](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/runs/flags/9x9-3e16-24x64.txt) also used one H100, 256 games and six simulations per move, but enlarged the network from 16 layers of width 16 to 24 layers of width 64. Going by the [time noted in the script](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/runs/19x19-1e18.sh#L3), the card did more than ten times as much arithmetic per second. The small network [shared its GPU with other runs](https://github.com/wenhaochai/go-up-and-down/blob/1f0ec4937e502e3ccbb6c622d309e39b6e404e90/runs/9x9-6.2e14.sh#L4), so treat that figure, and the 320, as rough.
+
+Why not play more games at once and keep the card busy? Every run starts by filling its boards with games played by an untrained network, so more boards mean more FLOPs spent before learning begins. In [one set of runs with a budget of 10¹⁷ FLOPs](https://wenhaochai.com/exps/agz9.html#h-tf), that step took 24% of the budget with 16,384 boards and 8% with 4,096. This recipe saved arithmetic first, and there is probably GPU time left to save. On an earlier version, [rewriting the GPU kernels](https://wenhaochai.com/exps/agz9.html#h-compute) made training 2.7 times as fast without removing a single FLOP.
+
+Use 105,600 to compare the algorithms and 320 to estimate the rent. I found no timing breakdown in the repository or the experiment log, so I can't say how much of the 330 comes from the tree, memory traffic or waiting.
 
 ## How much survives on a 19×19 board?
 
