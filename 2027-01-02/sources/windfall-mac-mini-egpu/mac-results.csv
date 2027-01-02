@@ -1,0 +1,15 @@
+system,card,geekbench7_metal,geekbench_id,llama32_3b_q4km_pp512_tok_s,llama32_3b_q4km_tg128_tok_s,tg_vs_m4,qwen3next_80b_iq3xxs_tg128_tok_s,qwen_placement,blender_scene_sec,blender_film_70frames_sec,film_speed_vs_m4,hevc_4k_enc_fps,hevc_4k_dec_fps,source_file
+M4 Mac mini,RX 9070 XT,240687,563532,2699.9,205.5,4.48,,,1.6,,,78.1,94.7,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini (split),RX 9070 XT,,,,,,41.44,23/49 on card,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,PRO W7700,157017,566277,2152,148.5,3.23,,,7,,,144.8,95.5,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RX 6700 XT,137433,554414,1180.13,127.66,2.78,,,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RTX PRO 6000 Max-Q,357621,564747,8152,338.4,7.37,108.6,all on card,0.95,686,4.04,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RTX 3060,88869,554923,1800,117.2,2.55,,,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RTX 4080 SUPER,253308,570591,6220,217,4.73,,,1.9,1606,1.72,98.3,133.1,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RTX 3080 Ti,194893,565658,4368,221.9,4.83,,,3.6,2179,1.27,74.6,123.8,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RTX A2000,77418,559022,1209.5,97.7,2.13,,,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini (split),RTX A2000,,,,,,27.96,16/49 on card,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RX 580,45841,554503,424.05,64.07,1.40,,,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,RX 460,23329,554783,202.38,30.94,0.67,,,,,,,,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M4 Mac mini,Built-in GPU,55821,548253,555.12,45.92,1.00,20.37,M4 + CPU,6.8,2770,1.00,57.9,157.2,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html
+M5 Ultra Mac Studio,Built-in GPU,363052,558798,10170.19,284.92,6.20,,,1.1,461,6.01,256.1,225.9,https://github.com/geerlingguy/windfall/blob/8607fbd713211e6e2e3b6c0801b269196ab97c3d/docs/charts/index.html

@@ -6,6 +6,15 @@
 
 ---
 
+## 📅 2027-01-02
+
+| 文章 | 主题 |
+|------|------|
+| [M4 Mac mini 外接显卡追平 M5 Ultra？用 Windfall 渲染 70 帧，结果反过来了](2027-01-02/2027-01-02-windfall-mac-mini-egpu.md) | Windfall / Mac 外接显卡 / Blender 动画 / 本地模型分层推理 |
+| [Can an M4 Mac mini With an eGPU Match an M5 Ultra? A 70-Frame Blender Shot Flips the Result](2027-01-02/2027-01-02-windfall-mac-mini-egpu-en.md) | Windfall / Apple silicon eGPUs / Blender animation / split inference |
+
+---
+
 ## 📅 2027-01-01
 
 | 文章 | 主题 |

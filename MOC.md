@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## Windfall：Mac 外接显卡、动画渲染与双 GPU 推理
+
+- [[2027-01-02/2027-01-02-windfall-mac-mini-egpu|M4 Mac mini 外接显卡追平 M5 Ultra？用 Windfall 渲染 70 帧，结果反过来了]]
+- [[2027-01-02/2027-01-02-windfall-mac-mini-egpu-en|Can an M4 Mac mini With an eGPU Match an M5 Ultra? A 70-Frame Blender Shot Flips the Result]]
+
 ## GO Up and Down：围棋自弈、搜索预算与训练效率
 
 - [[2027-01-01/2027-01-01-go-up-and-down|每手只搜 6 次，围棋 AI 怎么把训练计算量降到十万分之一？]]
