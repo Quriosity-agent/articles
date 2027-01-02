@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="478" viewBox="0 0 1120 478" role="img" aria-labelledby="title desc">
+<title id="title">每次改坏一处，能查出多少？</title><desc id="desc">漏掉一次寄存器写入: 32/140; 只有驱动的地址错一格: 35/156; 驱动和模拟卡错同一格: 13/156; 驱动头文件里两个字段对调: 94/97</desc><rect width="1120" height="478" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" fill="#191919" font-size="21">
+<text x="40" y="56" font-size="31" font-weight="700">每次改坏一处，能查出多少？</text><text x="40" y="94" font-size="20" fill="#666666">跑的是项目自己的模拟显卡，蓝色是查出来的比例。Nvidia 一行含编译时就拦下的 10 处。</text>
+<text x="40" y="154" font-size="19" font-weight="600" fill="#666666">AMD：模拟卡和驱动读同一份 Linux 头文件</text>
+<text x="40" y="200">漏掉一次寄存器写入</text><rect x="420" y="182" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 182h112.6q4 0 4 4v14q0 4 -4 4h-112.6z" fill="#257de0"/>
+<text x="952" y="200" font-weight="700" font-size="24">23%</text><text x="1022" y="200" font-size="18" fill="#666666">32 / 140</text>
+<text x="40" y="256">只有驱动的地址错一格</text><rect x="420" y="238" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 238h110.4q4 0 4 4v14q0 4 -4 4h-110.4z" fill="#257de0"/>
+<text x="952" y="256" font-weight="700" font-size="24">22%</text><text x="1022" y="256" font-size="18" fill="#666666">35 / 156</text>
+<text x="40" y="312">驱动和模拟卡错同一格</text><rect x="420" y="294" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 294h38.5q4 0 4 4v14q0 4 -4 4h-38.5z" fill="#257de0"/>
+<text x="952" y="312" font-weight="700" font-size="24">8%</text><text x="1022" y="312" font-size="18" fill="#666666">13 / 156</text>
+<text x="40" y="394" font-size="19" font-weight="600" fill="#666666">Nvidia：模拟卡自己另抄了一份偏移量</text>
+<text x="40" y="440">驱动头文件里两个字段对调</text><rect x="420" y="422" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 422h490.2q4 0 4 4v14q0 4 -4 4h-490.2z" fill="#257de0"/>
+<text x="952" y="440" font-weight="700" font-size="24">97%</text><text x="1022" y="440" font-size="18" fill="#666666">94 / 97</text>
+</g></svg>

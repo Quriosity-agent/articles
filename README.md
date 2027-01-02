@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [模拟显卡全部通过，真卡一插就停：Claude 写的驱动漏掉了什么？](2027-01-02/2027-01-02-windfall-claude-simulated-cards.md) | Windfall / AI 写驱动 / 模拟显卡 / 改坏代码测检查 / Blender Cycles 编译 |
+| [Every Simulated Card Passed, Then the Real One Stopped: What Did Claude's GPU Driver Miss?](2027-01-02/2027-01-02-windfall-claude-simulated-cards-en.md) | Windfall / AI-written drivers / simulated GPUs / mutation testing / compiling Blender Cycles |
 | [M4 Mac mini 外接显卡追平 M5 Ultra？用 Windfall 渲染 70 帧，结果反过来了](2027-01-02/2027-01-02-windfall-mac-mini-egpu.md) | Windfall / Mac 外接显卡 / Blender 动画 / 本地模型分层推理 |
 | [Can an M4 Mac mini With an eGPU Match an M5 Ultra? A 70-Frame Blender Shot Flips the Result](2027-01-02/2027-01-02-windfall-mac-mini-egpu-en.md) | Windfall / Apple silicon eGPUs / Blender animation / split inference |
 

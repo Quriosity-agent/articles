@@ -1,0 +1,301 @@
+target,kernel,result,code_bytes
+RX 7700 XT (gfx11),cycles_metal_integrator_reset,compiled,188
+RX 7700 XT (gfx11),cycles_metal_integrator_init_from_camera,compiled,28288
+RX 7700 XT (gfx11),cycles_metal_integrator_init_from_bake,compiled,20660
+RX 7700 XT (gfx11),cycles_metal_integrator_intersect_closest,compiled,92168
+RX 7700 XT (gfx11),cycles_metal_integrator_intersect_shadow,compiled,146980
+RX 7700 XT (gfx11),cycles_metal_integrator_intersect_subsurface,compiled,69536
+RX 7700 XT (gfx11),cycles_metal_integrator_intersect_volume_stack,compiled,27784
+RX 7700 XT (gfx11),cycles_metal_integrator_intersect_dedicated_light,compiled,94376
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_background,compiled,1370988
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_light_nee,compiled,797132
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_light_forward,compiled,646744
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_shadow,compiled,4821756
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_surface,compiled,2782568
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_surface_raytrace,compiled,3407080
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_surface_mnee,compiled,7870200
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_volume,compiled,7269476
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_volume_ray_marching,compiled,789660
+RX 7700 XT (gfx11),cycles_metal_integrator_shade_dedicated_light,compiled,258288
+RX 7700 XT (gfx11),cycles_metal_integrator_queued_paths_array,compiled,620
+RX 7700 XT (gfx11),cycles_metal_integrator_queued_shadow_paths_array,compiled,620
+RX 7700 XT (gfx11),cycles_metal_integrator_active_paths_array,compiled,620
+RX 7700 XT (gfx11),cycles_metal_integrator_terminated_paths_array,compiled,684
+RX 7700 XT (gfx11),cycles_metal_integrator_terminated_shadow_paths_array,compiled,684
+RX 7700 XT (gfx11),cycles_metal_integrator_sorted_paths_array,compiled,428
+RX 7700 XT (gfx11),cycles_metal_integrator_sort_bucket_pass,compiled,24
+RX 7700 XT (gfx11),cycles_metal_integrator_sort_write_pass,compiled,24
+RX 7700 XT (gfx11),cycles_metal_integrator_compact_paths_array,compiled,620
+RX 7700 XT (gfx11),cycles_metal_integrator_compact_states,compiled,7228
+RX 7700 XT (gfx11),cycles_metal_integrator_compact_shadow_paths_array,compiled,620
+RX 7700 XT (gfx11),cycles_metal_integrator_compact_shadow_states,compiled,4976
+RX 7700 XT (gfx11),cycles_metal_prefix_sum,compiled,256
+RX 7700 XT (gfx11),cycles_metal_adaptive_sampling_convergence_check,compiled,972
+RX 7700 XT (gfx11),cycles_metal_adaptive_sampling_filter_x,compiled,600
+RX 7700 XT (gfx11),cycles_metal_adaptive_sampling_filter_y,compiled,600
+RX 7700 XT (gfx11),cycles_metal_cryptomatte_postprocess,compiled,536
+RX 7700 XT (gfx11),cycles_metal_film_convert_depth,compiled,844
+RX 7700 XT (gfx11),cycles_metal_film_convert_depth_half_rgba,compiled,1124
+RX 7700 XT (gfx11),cycles_metal_film_convert_mist,compiled,828
+RX 7700 XT (gfx11),cycles_metal_film_convert_mist_half_rgba,compiled,1108
+RX 7700 XT (gfx11),cycles_metal_film_convert_volume_majorant,compiled,944
+RX 7700 XT (gfx11),cycles_metal_film_convert_volume_majorant_half_rgba,compiled,1228
+RX 7700 XT (gfx11),cycles_metal_film_convert_sample_count,compiled,628
+RX 7700 XT (gfx11),cycles_metal_film_convert_sample_count_half_rgba,compiled,888
+RX 7700 XT (gfx11),cycles_metal_film_convert_float,compiled,824
+RX 7700 XT (gfx11),cycles_metal_film_convert_float_half_rgba,compiled,1104
+RX 7700 XT (gfx11),cycles_metal_film_convert_light_path,compiled,1228
+RX 7700 XT (gfx11),cycles_metal_film_convert_light_path_half_rgba,compiled,1476
+RX 7700 XT (gfx11),cycles_metal_film_convert_rgbe,compiled,732
+RX 7700 XT (gfx11),cycles_metal_film_convert_rgbe_half_rgba,compiled,984
+RX 7700 XT (gfx11),cycles_metal_film_convert_float3,compiled,832
+RX 7700 XT (gfx11),cycles_metal_film_convert_float3_half_rgba,compiled,1096
+RX 7700 XT (gfx11),cycles_metal_film_convert_motion,compiled,696
+RX 7700 XT (gfx11),cycles_metal_film_convert_motion_half_rgba,compiled,940
+RX 7700 XT (gfx11),cycles_metal_film_convert_cryptomatte,compiled,780
+RX 7700 XT (gfx11),cycles_metal_film_convert_cryptomatte_half_rgba,compiled,1040
+RX 7700 XT (gfx11),cycles_metal_film_convert_shadow_catcher,compiled,1428
+RX 7700 XT (gfx11),cycles_metal_film_convert_shadow_catcher_half_rgba,compiled,1696
+RX 7700 XT (gfx11),cycles_metal_film_convert_shadow_catcher_matte_with_shadow,compiled,1932
+RX 7700 XT (gfx11),cycles_metal_film_convert_shadow_catcher_matte_with_shadow_half_rgba,compiled,2200
+RX 7700 XT (gfx11),cycles_metal_film_convert_combined,compiled,928
+RX 7700 XT (gfx11),cycles_metal_film_convert_combined_half_rgba,compiled,1196
+RX 7700 XT (gfx11),cycles_metal_film_convert_float4,compiled,880
+RX 7700 XT (gfx11),cycles_metal_film_convert_float4_half_rgba,compiled,1140
+RX 7700 XT (gfx11),cycles_metal_shader_eval_displace,compiled,719252
+RX 7700 XT (gfx11),cycles_metal_shader_eval_background,compiled,566736
+RX 7700 XT (gfx11),cycles_metal_shader_eval_curve_shadow_transparency,compiled,1867232
+RX 7700 XT (gfx11),cycles_metal_shader_eval_volume_density,compiled,628844
+RX 7700 XT (gfx11),cycles_metal_filter_color_preprocess,compiled,520
+RX 7700 XT (gfx11),cycles_metal_filter_guiding_preprocess,compiled,1140
+RX 7700 XT (gfx11),cycles_metal_filter_guiding_set_fake_albedo,compiled,440
+RX 7700 XT (gfx11),cycles_metal_filter_color_postprocess,compiled,752
+RX 7700 XT (gfx11),cycles_metal_filter_color_flip_y,compiled,648
+RX 7700 XT (gfx11),cycles_metal_integrator_shadow_catcher_count_possible_splits,compiled,340
+RX 7700 XT (gfx11),cycles_metal_volume_guiding_filter_x,compiled,4992
+RX 7700 XT (gfx11),cycles_metal_volume_guiding_filter_y,compiled,7456
+RX 9070 XT (gfx12),cycles_metal_integrator_reset,compiled,200
+RX 9070 XT (gfx12),cycles_metal_integrator_init_from_camera,compiled,29104
+RX 9070 XT (gfx12),cycles_metal_integrator_init_from_bake,compiled,21464
+RX 9070 XT (gfx12),cycles_metal_integrator_intersect_closest,compiled,94520
+RX 9070 XT (gfx12),cycles_metal_integrator_intersect_shadow,compiled,147264
+RX 9070 XT (gfx12),cycles_metal_integrator_intersect_subsurface,compiled,73640
+RX 9070 XT (gfx12),cycles_metal_integrator_intersect_volume_stack,compiled,28864
+RX 9070 XT (gfx12),cycles_metal_integrator_intersect_dedicated_light,compiled,94484
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_background,compiled,1375984
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_light_nee,compiled,692492
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_light_forward,compiled,667256
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_shadow,compiled,4691004
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_surface,compiled,2977352
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_surface_raytrace,compiled,3637536
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_surface_mnee,compiled,8396788
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_volume,compiled,6903732
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_volume_ray_marching,compiled,779048
+RX 9070 XT (gfx12),cycles_metal_integrator_shade_dedicated_light,compiled,244976
+RX 9070 XT (gfx12),cycles_metal_integrator_queued_paths_array,compiled,804
+RX 9070 XT (gfx12),cycles_metal_integrator_queued_shadow_paths_array,compiled,804
+RX 9070 XT (gfx12),cycles_metal_integrator_active_paths_array,compiled,800
+RX 9070 XT (gfx12),cycles_metal_integrator_terminated_paths_array,compiled,868
+RX 9070 XT (gfx12),cycles_metal_integrator_terminated_shadow_paths_array,compiled,868
+RX 9070 XT (gfx12),cycles_metal_integrator_sorted_paths_array,compiled,444
+RX 9070 XT (gfx12),cycles_metal_integrator_sort_bucket_pass,compiled,24
+RX 9070 XT (gfx12),cycles_metal_integrator_sort_write_pass,compiled,24
+RX 9070 XT (gfx12),cycles_metal_integrator_compact_paths_array,compiled,864
+RX 9070 XT (gfx12),cycles_metal_integrator_compact_states,compiled,7624
+RX 9070 XT (gfx12),cycles_metal_integrator_compact_shadow_paths_array,compiled,864
+RX 9070 XT (gfx12),cycles_metal_integrator_compact_shadow_states,compiled,5188
+RX 9070 XT (gfx12),cycles_metal_prefix_sum,compiled,252
+RX 9070 XT (gfx12),cycles_metal_adaptive_sampling_convergence_check,compiled,1176
+RX 9070 XT (gfx12),cycles_metal_adaptive_sampling_filter_x,compiled,628
+RX 9070 XT (gfx12),cycles_metal_adaptive_sampling_filter_y,compiled,624
+RX 9070 XT (gfx12),cycles_metal_cryptomatte_postprocess,compiled,580
+RX 9070 XT (gfx12),cycles_metal_film_convert_depth,compiled,924
+RX 9070 XT (gfx12),cycles_metal_film_convert_depth_half_rgba,compiled,1216
+RX 9070 XT (gfx12),cycles_metal_film_convert_mist,compiled,908
+RX 9070 XT (gfx12),cycles_metal_film_convert_mist_half_rgba,compiled,1200
+RX 9070 XT (gfx12),cycles_metal_film_convert_volume_majorant,compiled,1036
+RX 9070 XT (gfx12),cycles_metal_film_convert_volume_majorant_half_rgba,compiled,1320
+RX 9070 XT (gfx12),cycles_metal_film_convert_sample_count,compiled,660
+RX 9070 XT (gfx12),cycles_metal_film_convert_sample_count_half_rgba,compiled,940
+RX 9070 XT (gfx12),cycles_metal_film_convert_float,compiled,904
+RX 9070 XT (gfx12),cycles_metal_film_convert_float_half_rgba,compiled,1196
+RX 9070 XT (gfx12),cycles_metal_film_convert_light_path,compiled,1332
+RX 9070 XT (gfx12),cycles_metal_film_convert_light_path_half_rgba,compiled,1592
+RX 9070 XT (gfx12),cycles_metal_film_convert_rgbe,compiled,768
+RX 9070 XT (gfx12),cycles_metal_film_convert_rgbe_half_rgba,compiled,1028
+RX 9070 XT (gfx12),cycles_metal_film_convert_float3,compiled,912
+RX 9070 XT (gfx12),cycles_metal_film_convert_float3_half_rgba,compiled,1184
+RX 9070 XT (gfx12),cycles_metal_film_convert_motion,compiled,740
+RX 9070 XT (gfx12),cycles_metal_film_convert_motion_half_rgba,compiled,1004
+RX 9070 XT (gfx12),cycles_metal_film_convert_cryptomatte,compiled,852
+RX 9070 XT (gfx12),cycles_metal_film_convert_cryptomatte_half_rgba,compiled,1120
+RX 9070 XT (gfx12),cycles_metal_film_convert_shadow_catcher,compiled,1576
+RX 9070 XT (gfx12),cycles_metal_film_convert_shadow_catcher_half_rgba,compiled,1856
+RX 9070 XT (gfx12),cycles_metal_film_convert_shadow_catcher_matte_with_shadow,compiled,2164
+RX 9070 XT (gfx12),cycles_metal_film_convert_shadow_catcher_matte_with_shadow_half_rgba,compiled,2444
+RX 9070 XT (gfx12),cycles_metal_film_convert_combined,compiled,1012
+RX 9070 XT (gfx12),cycles_metal_film_convert_combined_half_rgba,compiled,1284
+RX 9070 XT (gfx12),cycles_metal_film_convert_float4,compiled,956
+RX 9070 XT (gfx12),cycles_metal_film_convert_float4_half_rgba,compiled,1224
+RX 9070 XT (gfx12),cycles_metal_shader_eval_displace,compiled,692184
+RX 9070 XT (gfx12),cycles_metal_shader_eval_background,compiled,575600
+RX 9070 XT (gfx12),cycles_metal_shader_eval_curve_shadow_transparency,compiled,2041596
+RX 9070 XT (gfx12),cycles_metal_shader_eval_volume_density,compiled,602424
+RX 9070 XT (gfx12),cycles_metal_filter_color_preprocess,compiled,544
+RX 9070 XT (gfx12),cycles_metal_filter_guiding_preprocess,compiled,1300
+RX 9070 XT (gfx12),cycles_metal_filter_guiding_set_fake_albedo,compiled,460
+RX 9070 XT (gfx12),cycles_metal_filter_color_postprocess,compiled,836
+RX 9070 XT (gfx12),cycles_metal_filter_color_flip_y,compiled,700
+RX 9070 XT (gfx12),cycles_metal_integrator_shadow_catcher_count_possible_splits,compiled,492
+RX 9070 XT (gfx12),cycles_metal_volume_guiding_filter_x,compiled,5456
+RX 9070 XT (gfx12),cycles_metal_volume_guiding_filter_y,compiled,6372
+RTX 30 (sm86),cycles_metal_integrator_reset,compiled,592
+RTX 30 (sm86),cycles_metal_integrator_init_from_camera,compiled,76688
+RTX 30 (sm86),cycles_metal_integrator_init_from_bake,compiled,44192
+RTX 30 (sm86),cycles_metal_integrator_intersect_closest,compiled,519104
+RTX 30 (sm86),cycles_metal_integrator_intersect_shadow,compiled,825392
+RTX 30 (sm86),cycles_metal_integrator_intersect_subsurface,compiled,309200
+RTX 30 (sm86),cycles_metal_integrator_intersect_volume_stack,compiled,77200
+RTX 30 (sm86),cycles_metal_integrator_intersect_dedicated_light,compiled,544752
+RTX 30 (sm86),cycles_metal_integrator_shade_background,compiled,4151296
+RTX 30 (sm86),cycles_metal_integrator_shade_light_nee,compiled,2148592
+RTX 30 (sm86),cycles_metal_integrator_shade_light_forward,compiled,2073456
+RTX 30 (sm86),cycles_metal_integrator_shade_shadow,compiled,14217472
+RTX 30 (sm86),cycles_metal_integrator_shade_surface,compiled,5255072
+RTX 30 (sm86),cycles_metal_integrator_shade_surface_raytrace,compiled,6539488
+RTX 30 (sm86),cycles_metal_integrator_shade_surface_mnee,compiled,13783536
+RTX 30 (sm86),cycles_metal_integrator_shade_volume,compiled,21465024
+RTX 30 (sm86),cycles_metal_integrator_shade_volume_ray_marching,compiled,2348096
+RTX 30 (sm86),cycles_metal_integrator_shade_dedicated_light,compiled,596976
+RTX 30 (sm86),cycles_metal_integrator_queued_paths_array,compiled,2896
+RTX 30 (sm86),cycles_metal_integrator_queued_shadow_paths_array,compiled,2896
+RTX 30 (sm86),cycles_metal_integrator_active_paths_array,compiled,2880
+RTX 30 (sm86),cycles_metal_integrator_terminated_paths_array,compiled,2960
+RTX 30 (sm86),cycles_metal_integrator_terminated_shadow_paths_array,compiled,2960
+RTX 30 (sm86),cycles_metal_integrator_sorted_paths_array,compiled,1248
+RTX 30 (sm86),cycles_metal_integrator_sort_bucket_pass,compiled,16
+RTX 30 (sm86),cycles_metal_integrator_sort_write_pass,compiled,16
+RTX 30 (sm86),cycles_metal_integrator_compact_paths_array,compiled,2928
+RTX 30 (sm86),cycles_metal_integrator_compact_states,compiled,14624
+RTX 30 (sm86),cycles_metal_integrator_compact_shadow_paths_array,compiled,2928
+RTX 30 (sm86),cycles_metal_integrator_compact_shadow_states,compiled,14400
+RTX 30 (sm86),cycles_metal_prefix_sum,compiled,768
+RTX 30 (sm86),cycles_metal_adaptive_sampling_convergence_check,compiled,2464
+RTX 30 (sm86),cycles_metal_adaptive_sampling_filter_x,compiled,1344
+RTX 30 (sm86),cycles_metal_adaptive_sampling_filter_y,compiled,1328
+RTX 30 (sm86),cycles_metal_cryptomatte_postprocess,compiled,1408
+RTX 30 (sm86),cycles_metal_film_convert_depth,compiled,1888
+RTX 30 (sm86),cycles_metal_film_convert_depth_half_rgba,compiled,2336
+RTX 30 (sm86),cycles_metal_film_convert_mist,compiled,1856
+RTX 30 (sm86),cycles_metal_film_convert_mist_half_rgba,compiled,2304
+RTX 30 (sm86),cycles_metal_film_convert_volume_majorant,compiled,2032
+RTX 30 (sm86),cycles_metal_film_convert_volume_majorant_half_rgba,compiled,2480
+RTX 30 (sm86),cycles_metal_film_convert_sample_count,compiled,1504
+RTX 30 (sm86),cycles_metal_film_convert_sample_count_half_rgba,compiled,1984
+RTX 30 (sm86),cycles_metal_film_convert_float,compiled,1856
+RTX 30 (sm86),cycles_metal_film_convert_float_half_rgba,compiled,2304
+RTX 30 (sm86),cycles_metal_film_convert_light_path,compiled,3024
+RTX 30 (sm86),cycles_metal_film_convert_light_path_half_rgba,compiled,3440
+RTX 30 (sm86),cycles_metal_film_convert_rgbe,compiled,2144
+RTX 30 (sm86),cycles_metal_film_convert_rgbe_half_rgba,compiled,2608
+RTX 30 (sm86),cycles_metal_film_convert_float3,compiled,1952
+RTX 30 (sm86),cycles_metal_film_convert_float3_half_rgba,compiled,2416
+RTX 30 (sm86),cycles_metal_film_convert_motion,compiled,1744
+RTX 30 (sm86),cycles_metal_film_convert_motion_half_rgba,compiled,2256
+RTX 30 (sm86),cycles_metal_film_convert_cryptomatte,compiled,1888
+RTX 30 (sm86),cycles_metal_film_convert_cryptomatte_half_rgba,compiled,2368
+RTX 30 (sm86),cycles_metal_film_convert_shadow_catcher,compiled,3424
+RTX 30 (sm86),cycles_metal_film_convert_shadow_catcher_half_rgba,compiled,3888
+RTX 30 (sm86),cycles_metal_film_convert_shadow_catcher_matte_with_shadow,compiled,4704
+RTX 30 (sm86),cycles_metal_film_convert_shadow_catcher_matte_with_shadow_half_rgba,compiled,5168
+RTX 30 (sm86),cycles_metal_film_convert_combined,compiled,2336
+RTX 30 (sm86),cycles_metal_film_convert_combined_half_rgba,compiled,2816
+RTX 30 (sm86),cycles_metal_film_convert_float4,compiled,2160
+RTX 30 (sm86),cycles_metal_film_convert_float4_half_rgba,compiled,2640
+RTX 30 (sm86),cycles_metal_shader_eval_displace,compiled,2194784
+RTX 30 (sm86),cycles_metal_shader_eval_background,compiled,1667200
+RTX 30 (sm86),cycles_metal_shader_eval_curve_shadow_transparency,compiled,3094032
+RTX 30 (sm86),cycles_metal_shader_eval_volume_density,compiled,1874224
+RTX 30 (sm86),cycles_metal_filter_color_preprocess,compiled,1456
+RTX 30 (sm86),cycles_metal_filter_guiding_preprocess,compiled,2416
+RTX 30 (sm86),cycles_metal_filter_guiding_set_fake_albedo,compiled,1216
+RTX 30 (sm86),cycles_metal_filter_color_postprocess,compiled,1808
+RTX 30 (sm86),cycles_metal_filter_color_flip_y,compiled,1664
+RTX 30 (sm86),cycles_metal_integrator_shadow_catcher_count_possible_splits,compiled,1024
+RTX 30 (sm86),cycles_metal_volume_guiding_filter_x,compiled,12256
+RTX 30 (sm86),cycles_metal_volume_guiding_filter_y,compiled,18400
+RTX 50 (sm120),cycles_metal_integrator_reset,compiled,704
+RTX 50 (sm120),cycles_metal_integrator_init_from_camera,compiled,76944
+RTX 50 (sm120),cycles_metal_integrator_init_from_bake,compiled,44352
+RTX 50 (sm120),cycles_metal_integrator_intersect_closest,compiled,442752
+RTX 50 (sm120),cycles_metal_integrator_intersect_shadow,compiled,690576
+RTX 50 (sm120),cycles_metal_integrator_intersect_subsurface,compiled,260032
+RTX 50 (sm120),cycles_metal_integrator_intersect_volume_stack,compiled,77184
+RTX 50 (sm120),cycles_metal_integrator_intersect_dedicated_light,compiled,544896
+RTX 50 (sm120),cycles_metal_integrator_shade_background,compiled,4009184
+RTX 50 (sm120),cycles_metal_integrator_shade_light_nee,compiled,2023968
+RTX 50 (sm120),cycles_metal_integrator_shade_light_forward,compiled,1871136
+RTX 50 (sm120),cycles_metal_integrator_shade_shadow,compiled,15692736
+RTX 50 (sm120),cycles_metal_integrator_shade_surface,compiled,4969040
+RTX 50 (sm120),cycles_metal_integrator_shade_surface_raytrace,compiled,6374560
+RTX 50 (sm120),cycles_metal_integrator_shade_surface_mnee,compiled,13821360
+RTX 50 (sm120),cycles_metal_integrator_shade_volume,compiled,23060656
+RTX 50 (sm120),cycles_metal_integrator_shade_volume_ray_marching,compiled,2305824
+RTX 50 (sm120),cycles_metal_integrator_shade_dedicated_light,compiled,597184
+RTX 50 (sm120),cycles_metal_integrator_queued_paths_array,compiled,2864
+RTX 50 (sm120),cycles_metal_integrator_queued_shadow_paths_array,compiled,2864
+RTX 50 (sm120),cycles_metal_integrator_active_paths_array,compiled,2848
+RTX 50 (sm120),cycles_metal_integrator_terminated_paths_array,compiled,2928
+RTX 50 (sm120),cycles_metal_integrator_terminated_shadow_paths_array,compiled,2928
+RTX 50 (sm120),cycles_metal_integrator_sorted_paths_array,compiled,1360
+RTX 50 (sm120),cycles_metal_integrator_sort_bucket_pass,compiled,16
+RTX 50 (sm120),cycles_metal_integrator_sort_write_pass,compiled,16
+RTX 50 (sm120),cycles_metal_integrator_compact_paths_array,compiled,2896
+RTX 50 (sm120),cycles_metal_integrator_compact_states,compiled,14736
+RTX 50 (sm120),cycles_metal_integrator_compact_shadow_paths_array,compiled,2896
+RTX 50 (sm120),cycles_metal_integrator_compact_shadow_states,compiled,14512
+RTX 50 (sm120),cycles_metal_prefix_sum,compiled,880
+RTX 50 (sm120),cycles_metal_adaptive_sampling_convergence_check,compiled,2448
+RTX 50 (sm120),cycles_metal_adaptive_sampling_filter_x,compiled,1456
+RTX 50 (sm120),cycles_metal_adaptive_sampling_filter_y,compiled,1440
+RTX 50 (sm120),cycles_metal_cryptomatte_postprocess,compiled,1520
+RTX 50 (sm120),cycles_metal_film_convert_depth,compiled,2000
+RTX 50 (sm120),cycles_metal_film_convert_depth_half_rgba,compiled,2448
+RTX 50 (sm120),cycles_metal_film_convert_mist,compiled,1968
+RTX 50 (sm120),cycles_metal_film_convert_mist_half_rgba,compiled,2416
+RTX 50 (sm120),cycles_metal_film_convert_volume_majorant,compiled,2144
+RTX 50 (sm120),cycles_metal_film_convert_volume_majorant_half_rgba,compiled,2592
+RTX 50 (sm120),cycles_metal_film_convert_sample_count,compiled,1616
+RTX 50 (sm120),cycles_metal_film_convert_sample_count_half_rgba,compiled,2096
+RTX 50 (sm120),cycles_metal_film_convert_float,compiled,1968
+RTX 50 (sm120),cycles_metal_film_convert_float_half_rgba,compiled,2416
+RTX 50 (sm120),cycles_metal_film_convert_light_path,compiled,3136
+RTX 50 (sm120),cycles_metal_film_convert_light_path_half_rgba,compiled,3552
+RTX 50 (sm120),cycles_metal_film_convert_rgbe,compiled,2256
+RTX 50 (sm120),cycles_metal_film_convert_rgbe_half_rgba,compiled,2720
+RTX 50 (sm120),cycles_metal_film_convert_float3,compiled,2064
+RTX 50 (sm120),cycles_metal_film_convert_float3_half_rgba,compiled,2528
+RTX 50 (sm120),cycles_metal_film_convert_motion,compiled,1856
+RTX 50 (sm120),cycles_metal_film_convert_motion_half_rgba,compiled,2368
+RTX 50 (sm120),cycles_metal_film_convert_cryptomatte,compiled,2000
+RTX 50 (sm120),cycles_metal_film_convert_cryptomatte_half_rgba,compiled,2480
+RTX 50 (sm120),cycles_metal_film_convert_shadow_catcher,compiled,3520
+RTX 50 (sm120),cycles_metal_film_convert_shadow_catcher_half_rgba,compiled,3984
+RTX 50 (sm120),cycles_metal_film_convert_shadow_catcher_matte_with_shadow,compiled,4784
+RTX 50 (sm120),cycles_metal_film_convert_shadow_catcher_matte_with_shadow_half_rgba,compiled,5280
+RTX 50 (sm120),cycles_metal_film_convert_combined,compiled,2448
+RTX 50 (sm120),cycles_metal_film_convert_combined_half_rgba,compiled,2928
+RTX 50 (sm120),cycles_metal_film_convert_float4,compiled,2272
+RTX 50 (sm120),cycles_metal_film_convert_float4_half_rgba,compiled,2752
+RTX 50 (sm120),cycles_metal_shader_eval_displace,compiled,2140432
+RTX 50 (sm120),cycles_metal_shader_eval_background,compiled,1667856
+RTX 50 (sm120),cycles_metal_shader_eval_curve_shadow_transparency,compiled,3482464
+RTX 50 (sm120),cycles_metal_shader_eval_volume_density,compiled,1722880
+RTX 50 (sm120),cycles_metal_filter_color_preprocess,compiled,1552
+RTX 50 (sm120),cycles_metal_filter_guiding_preprocess,compiled,2512
+RTX 50 (sm120),cycles_metal_filter_guiding_set_fake_albedo,compiled,1312
+RTX 50 (sm120),cycles_metal_filter_color_postprocess,compiled,1904
+RTX 50 (sm120),cycles_metal_filter_color_flip_y,compiled,1760
+RTX 50 (sm120),cycles_metal_integrator_shadow_catcher_count_possible_splits,compiled,1024
+RTX 50 (sm120),cycles_metal_volume_guiding_filter_x,compiled,12352
+RTX 50 (sm120),cycles_metal_volume_guiding_filter_y,compiled,18960

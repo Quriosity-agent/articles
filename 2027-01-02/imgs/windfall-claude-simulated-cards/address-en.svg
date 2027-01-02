@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="title desc">
+<title id="title">One address, two cards, two answers</title><desc id="desc">The driver reads the flag at 0x3b10024. The simulated card keeps it there too, so the check passes. On the real card it is at 0x3b10028, so the start stops.</desc><rect width="1120" height="560" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" fill="#191919" font-size="20">
+<text x="40" y="56" font-size="31" font-weight="700">One address, two cards, two answers</text><text x="40" y="94" fill="#666666">When the RX 7600’s power controller (SMU) is up, it sets one flag. The driver has to look at the right address.</text>
+<rect x="40" y="226" width="216" height="128" rx="10" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="148" y="266" text-anchor="middle" font-size="24" font-weight="700">Driver</text><text x="148" y="293" text-anchor="middle" fill="#666666" font-size="17" font-family="ui-monospace, Menlo, monospace">gfx11.cpp</text>
+<text x="148" y="330" text-anchor="middle" font-size="19">reads 0x3b10024</text>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker></defs>
+<text x="520" y="160" font-size="22" font-weight="700">Simulated card<tspan font-size="17" font-weight="400" fill="#666666" dx="12">gfx11_sim.cpp</tspan></text>
+<rect x="520" y="178" width="150" height="58" rx="4" fill="#f1f1f1"/>
+<text x="595.0" y="214" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#666666">0x3b10020</text>
+<rect x="680" y="178" width="150" height="58" rx="4" fill="#f47230"/>
+<text x="755.0" y="214" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#0b0b0b" font-weight="700">0x3b10024</text>
+<text x="755.0" y="264" text-anchor="middle" font-size="17" fill="#191919">read here, flag here</text>
+<rect x="840" y="178" width="150" height="58" rx="4" fill="#f1f1f1"/>
+<text x="915.0" y="214" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#666666">0x3b10028</text>
+<rect x="675" y="173" width="160" height="68" rx="8" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<text x="520" y="376" font-size="22" font-weight="700">Real RX 7600<tspan font-size="17" font-weight="400" fill="#666666" dx="12">in a Raspberry Pi 5</tspan></text>
+<rect x="520" y="394" width="150" height="58" rx="4" fill="#f1f1f1"/>
+<text x="595.0" y="430" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#666666">0x3b10020</text>
+<rect x="680" y="394" width="150" height="58" rx="4" fill="#f1f1f1"/>
+<text x="755.0" y="430" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#666666">0x3b10024</text>
+<text x="755.0" y="480" text-anchor="middle" font-size="17" fill="#191919">driver reads here</text>
+<rect x="840" y="394" width="150" height="58" rx="4" fill="#f47230"/>
+<text x="915.0" y="430" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#0b0b0b" font-weight="700">0x3b10028</text>
+<text x="915.0" y="480" text-anchor="middle" font-size="17" fill="#191919">the flag is here</text>
+<rect x="675" y="389" width="160" height="68" rx="8" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<path d="M256 262 C330 262 330 207 508 207" fill="none" stroke="#257de0" stroke-width="2" marker-end="url(#m)"/>
+<path d="M256 318 C330 318 330 423 508 423" fill="none" stroke="#257de0" stroke-width="2" marker-end="url(#m)"/>
+<g transform="translate(520,290)"><path d="M0 9l6 6 11-13" fill="none" stroke="#0aac23" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="28" y="15" font-size="20" font-weight="600">“running”: the check passes</text></g>
+<g transform="translate(520,506)"><path d="M2 2l12 12M14 2L2 14" fill="none" stroke="#dc3c3d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="28" y="15" font-size="20" font-weight="600">“NOT RUNNING”: the start stops</text></g>
+</g></svg>

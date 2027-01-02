@@ -1,0 +1,70 @@
+diff --git a/ci/compile.sh b/ci/compile.sh
+index 4bda8a26..1a7405a7 100755
+--- a/ci/compile.sh
++++ b/ci/compile.sh
+@@ -1,7 +1,6 @@
+ #!/bin/bash
+ # SPDX-License-Identifier: MIT
+-# Compiles C++ sources side by side, through ccache if there is one, and links them: given all files at once, clang++
+-# compiles one after the other. Usage: ci/compile.sh OUT FLAGS... -- SOURCES...
++# ci/compile.sh of Windfall 8607fbd7 without "wait -n", which macOS's own bash 3.2 does not have.
+ set -euo pipefail
+ out=$1
+ shift
+@@ -10,14 +9,12 @@ while [ "$1" != -- ]; do flags+=("$1"); shift; done
+ shift
+ obj=$(mktemp -d)
+ trap 'rm -rf "$obj"' EXIT
+-cxx=("${CXX:-clang++}")
+-if command -v ccache >/dev/null; then cxx=(ccache "${cxx[@]}"); fi
+-most=$(getconf _NPROCESSORS_ONLN) n=0 objects=()
++most=$(getconf _NPROCESSORS_ONLN) n=0 objects=() pids=()
+ for source in "$@"; do
+-    if [ "$n" -ge "$most" ]; then wait -n; fi # a failed one ends this script
++    while [ "$(jobs -rp | wc -l)" -ge "$most" ]; do sleep 0.05; done
+     objects+=("$obj/$((n += 1)).o")
+-    "${cxx[@]}" "${flags[@]}" -c "$source" -o "$obj/$n.o" &
++    "${CXX:-clang++}" "${flags[@]}" -c "$source" -o "$obj/$n.o" &
++    pids+=($!)
+ done
+-while [ "$(jobs -rp | wc -l)" -gt 0 ]; do wait -n; done
+-for o in "${objects[@]}"; do [ -s "$o" ] || exit 1; done # one that failed before the first wait
++for pid in "${pids[@]}"; do wait "$pid"; done # a failed one ends this script
+ "${CXX:-clang++}" "${flags[@]}" "${objects[@]}" -o "$out"
+diff --git a/nvidia/gsp_sim.cpp b/nvidia/gsp_sim.cpp
+index 9fa0166e..da05f7bd 100644
+--- a/nvidia/gsp_sim.cpp
++++ b/nvidia/gsp_sim.cpp
+@@ -45,6 +45,10 @@
+ #include <vector>
+ 
+ // macOS's side for kext_bus.hpp: a kernel with a card whose registers are plain memory
++#ifdef __APPLE__ // lab: the system's headers define these as macros
++#undef KERN_SUCCESS
++#undef mach_task_self
++#endif
+ using kern_return_t = int;
+ using io_object_t = unsigned;
+ using io_service_t = unsigned;
+diff --git a/compiler/air2nir.c b/compiler/air2nir.c
+index d2b9fe20..5706d6f2 100644
+--- a/compiler/air2nir.c
++++ b/compiler/air2nir.c
+@@ -3473,7 +3473,7 @@ s32_branch_uniform(struct ctx *c, LLVMBasicBlockRef bb, LLVMValueRef *stack, uns
+    if (LLVMGetNumSuccessors(t) <= 1)
+       return true;
+    const LLVMOpcode op = LLVMGetInstructionOpcode(t);
+-#if LLVM_VERSION_MAJOR >= 22
++#if LLVM_VERSION_MAJOR >= 23
+    if (op == LLVMCondBr)
+ #else
+    if (op == LLVMBr) /* two successors: conditional */
+@@ -6865,7 +6865,7 @@ emit_cfg(struct ctx *c, LLVMValueRef fn, struct outputs *outs)
+          if (multi)
+             nir_goto(b, impl->end_block);
+          break;
+-#if LLVM_VERSION_MAJOR >= 22
++#if LLVM_VERSION_MAJOR >= 23
+       case LLVMUncondBr:
+       case LLVMCondBr: {
+ #else

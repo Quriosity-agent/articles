@@ -1,0 +1,138 @@
+struct,field,swapped_with,result,first_message
+BinHeader,magic,version,noticed by the simulator,"--ad103:   WRONG (a good card): error ""bootloader.bin: not an Nvidia firmware file"", want """""
+BinHeader,version,size,no effect on the driver,
+BinHeader,size,headerOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+BinHeader,headerOffset,dataOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: 0x593c88aa is past its end"", want """""
+BinHeader,dataOffset,dataSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsHeader,sigOffset,sigSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: failed with 0xfd600000 0x8ff"", want """""
+HsHeader,sigSize,patchLoc,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsHeader,patchLoc,patchSig,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: failed with 0xfd600000 0x8ff"", want """""
+HsHeader,patchSig,metaOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: unknown engine 0x2"", want """""
+HsHeader,metaOffset,metaSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsHeader,metaSize,numSig,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: failed with 0xfd600000 0x8ff"", want """""
+HsHeader,numSig,loadOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: no signature or no program"", want """""
+HsHeader,loadOffset,loadSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsLoadHeader,codeOffset,codeSize,no effect on the driver,
+HsLoadHeader,codeSize,dataOffset,noticed by the simulator,--ad103:   WRONG (a good card): line 777: f.reg[0x1210] == p->signature && f.reg[0x119c] == p->engine && f.reg[0x1198] == p->id && f.reg[0x1180] == 1
+HsLoadHeader,dataOffset,dataSize,noticed by the simulator,--ad103:   WRONG (a good card): line 777: f.reg[0x1210] == p->signature && f.reg[0x119c] == p->engine && f.reg[0x1198] == p->id && f.reg[0x1180] == 1
+HsLoadHeader,dataSize,apps,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsLoadHeader,apps,appOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: its layout makes no sense"", want """""
+HsLoadHeader,appOffset,appSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: failed with 0xfd600000 0x8ff"", want """""
+HsLoadHeader,appSize,appDataOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""booter_load: failed with 0xfd600000 0x8ff"", want """""
+HsLoadHeader,appDataOffset,appDataSize,no effect on the driver,
+BootloaderDesc,version,bootloaderOffset,no effect on the driver,
+BootloaderDesc,bootloaderOffset,bootloaderSize,no effect on the driver,
+BootloaderDesc,bootloaderSize,paramOffset,no effect on the driver,
+BootloaderDesc,paramOffset,paramSize,no effect on the driver,
+BootloaderDesc,paramSize,elfOffset,no effect on the driver,
+BootloaderDesc,elfOffset,elfSize,no effect on the driver,
+BootloaderDesc,elfSize,appVersion,noticed by the simulator,"--ad103:   WRONG (a good card): line 918: gsp.reg[0x80] == at<uint32_t>(files_.fw.bootloader, at<uint32_t>(files_.fw.bootloader, 12) + 28)"
+BootloaderDesc,appVersion,manifestOffset,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+BootloaderDesc,manifestOffset,manifestSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+BootloaderDesc,manifestSize,dataOffset,not noticed,
+BootloaderDesc,dataOffset,dataSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+BootloaderDesc,dataSize,codeOffset,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+BootloaderDesc,codeOffset,codeSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+FwsecDesc,header,storedSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""VBIOS: FWSEC's header is 0x00000d80, want version 3"", want """""
+FwsecDesc,storedSize,pkcDataOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: its layout makes no sense"", want """""
+FwsecDesc,pkcDataOffset,interfaceOffset,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: unknown interface table"", want """""
+FwsecDesc,interfaceOffset,imemPhysBase,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: its layout makes no sense"", want """""
+FwsecDesc,imemPhysBase,imemLoadSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: its layout makes no sense"", want """""
+FwsecDesc,imemLoadSize,imemVirtBase,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: its layout makes no sense"", want """""
+FwsecDesc,imemVirtBase,dmemPhysBase,not noticed,
+FwsecDesc,dmemPhysBase,dmemLoadSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: its layout makes no sense"", want """""
+FwsecDesc,ucodeId,signatureCount,noticed by the simulator,"--ad103:   WRONG (a good card): error ""VBIOS: FWSEC has no room for 9 signatures"", want """""
+FwsecDesc,signatureVersions,reserved,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-FRTS ran, but no part of VRAM is protected"", want """""
+DmemMapper,version,size,no effect on the driver,
+DmemMapper,commandOffset,commandSize,noticed by the simulator,"--ad103:   WRONG (a good card): error ""FWSEC-SB: 0xc12d405e is past its end"", want """""
+DmemMapper,commandSize,outOffset,no effect on the driver,
+DmemMapper,outOffset,outSize,no effect on the driver,
+DmemMapper,outSize,imageOffset,no effect on the driver,
+DmemMapper,imageOffset,imageSize,no effect on the driver,
+DmemMapper,imageSize,printfHeader,no effect on the driver,
+DmemMapper,printfHeader,buildTime,no effect on the driver,
+DmemMapper,buildTime,ucodeSignature,no effect on the driver,
+DmemMapper,ucodeSignature,initCommand,noticed by the compiler,a static_assert fails
+DmemMapper,initCommand,features,noticed by the compiler,a static_assert fails
+DmemMapper,features,commandMask0,no effect on the driver,
+DmemMapper,commandMask0,commandMask1,no effect on the driver,
+DmemMapper,commandMask1,targets,no effect on the driver,
+WprMeta,magic,revision,noticed by the simulator,--ad103:   WRONG (a good card): line 836: q(0) == 0xdc3aae21371a60b3 && q(1) == 1
+WprMeta,revision,radix3,noticed by the simulator,--ad103:   WRONG (a good card): line 836: q(0) == 0xdc3aae21371a60b3 && q(1) == 1
+WprMeta,radix3,elfSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 846: q(3) == image.size() && q(10) == signature.size() && host(q(9), signature.size()) == signature"
+WprMeta,elfSize,bootloader,noticed by the simulator,"--ad103:   WRONG (a good card): line 846: q(3) == image.size() && q(10) == signature.size() && host(q(9), signature.size()) == signature"
+WprMeta,bootloader,bootloaderSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 857: q(5) == blSize && host(q(4), blSize) == Bytes(bl.begin() + blData, bl.begin() + blData + blSize)"
+WprMeta,bootloaderSize,bootloaderCode,noticed by the simulator,"--ad103:   WRONG (a good card): line 857: q(5) == blSize && host(q(4), blSize) == Bytes(bl.begin() + blData, bl.begin() + blData + blSize)"
+WprMeta,bootloaderCode,bootloaderData,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+WprMeta,bootloaderData,bootloaderManifest,noticed by the simulator,"--ad103:   WRONG (a good card): line 858: q(6) == at<uint32_t>(bl, desc + 48) && q(7) == at<uint32_t>(bl, desc + 40) && q(8) == at<uint32_t>(bl, desc + 32)"
+WprMeta,bootloaderManifest,signature,noticed by the compiler,a static_assert fails
+WprMeta,signature,signatureSize,noticed by the compiler,a static_assert fails
+WprMeta,signatureSize,reservedStart,noticed by the simulator,"--ad103:   WRONG (a good card): line 846: q(3) == image.size() && q(10) == signature.size() && host(q(9), signature.size()) == signature"
+WprMeta,reservedStart,plainHeap,noticed by the simulator,--ad103: an error from FWSEC                  FWSEC-FRTS: error 0x0042
+WprMeta,plainHeap,plainHeapSize,noticed by the simulator,--ad103:   WRONG (a good card): line 822: reserved == plain && plainSize == M && plain + plainSize == start && !(start & (M - 1))
+WprMeta,plainHeapSize,wprStart,noticed by the simulator,--ad103:   WRONG (a good card): line 822: reserved == plain && plainSize == M && plain + plainSize == start && !(start & (M - 1))
+WprMeta,wprStart,heap,noticed by the simulator,--ad103:   WRONG (a good card): line 822: reserved == plain && plainSize == M && plain + plainSize == start && !(start & (M - 1))
+WprMeta,heap,heapSize,noticed by the simulator,--ad103:   WRONG (a good card): line 823: start + 256 <= heap && !(heap & (M - 1)) && heapSize >= 127 * M && heap + heapSize <= fw && !(fw & 0xffff)
+WprMeta,heapSize,elf,noticed by the simulator,--ad103:   WRONG (a good card): line 823: start + 256 <= heap && !(heap & (M - 1)) && heapSize >= 127 * M && heap + heapSize <= fw && !(fw & 0xffff)
+WprMeta,elf,bootBin,noticed by the simulator,--ad103:   WRONG (a good card): line 823: start + 256 <= heap && !(heap & (M - 1)) && heapSize >= 127 * M && heap + heapSize <= fw && !(fw & 0xffff)
+WprMeta,bootBin,frts,noticed by the compiler,a static_assert fails
+WprMeta,frts,frtsSize,noticed by the compiler,a static_assert fails
+WprMeta,frtsSize,wprEnd,noticed by the simulator,--ad103:   WRONG (a good card): line 824: fw + imageSize <= boot && !(boot & 0xfff) && boot + blSize <= frts && frts == wprLow && frts + frtsSize == end && end == wprHigh
+WprMeta,wprEnd,fbSize,noticed by the simulator,--ad103:   WRONG (a good card): line 824: fw + imageSize <= boot && !(boot & 0xfff) && boot + blSize <= frts && frts == wprLow && frts + frtsSize == end && end == wprHigh
+WprMeta,fbSize,vgaWorkspace,noticed by the simulator,--ad103:   WRONG (a good card): line 825: q(22) == model.vram && q(23) == vgaAt && q(24) == model.vram - vgaAt && q(25) == 0 && q(31) == 0
+WprMeta,vgaWorkspace,vgaWorkspaceSize,noticed by the simulator,--ad103:   WRONG (a good card): line 825: q(22) == model.vram && q(23) == vgaAt && q(24) == model.vram - vgaAt && q(25) == 0 && q(31) == 0
+WprMeta,vgaWorkspaceSize,bootCount,noticed by the simulator,--ad103:   WRONG (a good card): line 825: q(22) == model.vram && q(23) == vgaAt && q(24) == model.vram - vgaAt && q(25) == 0 && q(31) == 0
+WprMeta,partitions,flags,no effect on the driver,
+FspBoot,transport,type,noticed by the simulator,"--gb202:   WRONG (a good card): line 643: at<uint32_t>(m, 0) == 0xc0000000 && at<uint32_t>(m, 4) == 0x1410de7e && at<uint16_t>(m, 8) == 2 && at<uint16_t>(m, 10) == 860"
+FspBoot,version,size,noticed by the simulator,--ad103: an error from FWSEC                  FWSEC-FRTS: error 0x0042
+FspBoot,program,frtsHost,noticed by the simulator,"--gb202:   WRONG (a good card): line 644: host(at<uint64_t>(m, 12), files_.fmc.size()) == files_.fmc && !(at<uint64_t>(m, 12) & 4095)"
+FspReply,transport,type,noticed by the simulator,"--gb202:   WRONG (a good card): error ""the FSP's answer makes no sense (0x1510de7e 0xc0000000, to 0x14)"", want """""
+FspReply,type,task,noticed by the simulator,"--gb202:   WRONG (a good card): error ""the FSP's answer makes no sense (0xc0000000 0x0, to 0x14)"", want """""
+FspReply,task,command,noticed by the simulator,--ad103: an error from FWSEC                  FWSEC-FRTS: error 0x0042
+FspReply,command,error,noticed by the simulator,"--gb202:   WRONG (a good card): error ""the FSP's answer makes no sense (0xc0000000 0x1510de7e, to 0x0)"", want """""
+FmcArguments,registryKeys,padding0,no effect on the driver,
+FmcArguments,padding0,metaTarget,noticed by the simulator,"--gb202:   WRONG (a good card): line 656: at<uint64_t>(a, 0) == 0 && at<uint32_t>(a, 8) == 1 && at<uint32_t>(a, 12) == 256 && at<uint64_t>(a, 24) == 0 && at<uint32_t>(a, 32) == 0"
+FmcArguments,metaTarget,metaSize,noticed by the simulator,"--gb202:   WRONG (a good card): line 656: at<uint64_t>(a, 0) == 0 && at<uint32_t>(a, 8) == 1 && at<uint32_t>(a, 12) == 256 && at<uint64_t>(a, 24) == 0 && at<uint32_t>(a, 32) == 0"
+FmcArguments,meta,carveout,noticed by the compiler,a static_assert fails
+FmcArguments,libosTarget,padding2,noticed by the simulator,"--gb202:   WRONG (a good card): line 657: at<uint32_t>(a, 36) == 1 && at<uint32_t>(a, 40) == 2 && at<uint32_t>(a, 44) == 0"
+FmcArguments,payloadTarget,padding3,no effect on the driver,
+FmcArguments,payloadSize,padding4,no effect on the driver,
+LibosRegion,id,address,no effect on the driver,
+LibosRegion,address,size,no effect on the driver,
+LibosRegion,kind,location,no effect on the driver,
+QueueHeader,version,size,no effect on the driver,
+QueueHeader,size,messageSize,no effect on the driver,
+QueueHeader,messageSize,messageCount,no effect on the driver,
+QueueHeader,messageCount,writePointer,noticed by the simulator,--ad103:   WRONG (a good card): line 938: word(commands + i * 4) == header[i]
+QueueHeader,writePointer,flags,noticed by the simulator,--ad103:   WRONG (a good card): line 938: word(commands + i * 4) == header[i]
+QueueHeader,flags,readerOffset,no effect on the driver,
+QueueHeader,readerOffset,entryOffset,no effect on the driver,
+RmArguments,pageCount,padding0,noticed by the simulator,"--ad103:   WRONG (a good card): line 932: pages == 129 && a[0x30] == 1 && at<uint32_t>(a, 0x20) == 0 && a[0x28] == 0"
+RmArguments,commandOffset,statusOffset,noticed by the simulator,--ad103:   WRONG (a good card): line 936: commands == shared + 0x1000 && status == commands + 0x40000
+RmArguments,oldLevel,resumeFlags,no effect on the driver,
+Element,checksum,sequence,noticed by the simulator,"--ad103:   WRONG (a good card): line 956: sum == 0 && at<uint32_t>(b, 36) == elements++"
+Element,sequence,count,noticed by the simulator,--ad103:   WRONG (a good card): line 948: count == (0x30 + length + 4095) / 4096 && count < 63
+Element,count,padding,noticed by the simulator,--ad103:   WRONG (a good card): line 948: count == (0x30 + length + 4095) / 4096 && count < 63
+RpcHeader,version,signature,noticed by the simulator,"--ad103:   WRONG (a good card): error ""a message from the firmware makes no sense (signature 0x3000000, length 0x406d)"", want """""
+RpcHeader,signature,length,noticed by the simulator,"--ad103:   WRONG (a good card): error ""a message from the firmware makes no sense (signature 0x406d, length 0x43505256)"", want """""
+RpcHeader,length,function,noticed by the simulator,"--ad103:   WRONG (a good card): error ""a message from the firmware makes no sense (signature 0xc3ebc427, length 0xbf339000)"", want """""
+RpcHeader,function,result,noticed by the simulator,"--ad103:   WRONG (a good card): error ""no answer 0x1001 from the firmware after 20 s"", want """""
+RpcHeader,result,resultPrivate,not noticed,
+RpcHeader,resultPrivate,sequence,no effect on the driver,
+RpcHeader,sequence,spare,no effect on the driver,
+SystemInfo,registers,vram,noticed by the simulator,"--ad103:   WRONG (a good card): line 967: p.size() == 0x3a0 && at<uint64_t>(p, 0) == 0x50000000 && at<uint64_t>(p, 8) == 0x280000000000 && at<uint64_t>(p, 16) == 0x280400000000"
+SystemInfo,vram,instance,noticed by the simulator,"--ad103:   WRONG (a good card): line 967: p.size() == 0x3a0 && at<uint64_t>(p, 0) == 0x50000000 && at<uint64_t>(p, 8) == 0x280000000000 && at<uint64_t>(p, 16) == 0x280400000000"
+SystemInfo,instance,io,noticed by the simulator,"--ad103:   WRONG (a good card): line 967: p.size() == 0x3a0 && at<uint64_t>(p, 0) == 0x50000000 && at<uint64_t>(p, 8) == 0x280000000000 && at<uint64_t>(p, 16) == 0x280400000000"
+SystemInfo,io,busDevFn,noticed by the simulator,"--ad103:   WRONG (a good card): line 968: at<uint64_t>(p, 0x20) == 0x300 && at<uint64_t>(p, 0x48) == 0x7ffffffff000 && at<uint32_t>(p, 0x50) == (gb ? 0x92000 : 0x88000) && at<uint"
+SystemInfo,busDevFn,simulation,noticed by the simulator,"--ad103:   WRONG (a good card): line 968: at<uint64_t>(p, 0x20) == 0x300 && at<uint64_t>(p, 0x48) == 0x7ffffffff000 && at<uint32_t>(p, 0x50) == (gb ? 0x92000 : 0x88000) && at<uint"
+SystemInfo,simulation,notify,no effect on the driver,
+SystemInfo,notify,atomicsMask,no effect on the driver,
+SystemInfo,atomicsMask,consoleSize,no effect on the driver,
+SystemInfo,consoleSize,maxUserAddress,noticed by the compiler,a static_assert fails
+SystemInfo,configMirror,configMirrorSize,noticed by the simulator,"--ad103:   WRONG (a good card): line 968: at<uint64_t>(p, 0x20) == 0x300 && at<uint64_t>(p, 0x48) == 0x7ffffffff000 && at<uint32_t>(p, 0x50) == (gb ? 0x92000 : 0x88000) && at<uint"
+SystemInfo,configMirrorSize,pciId,noticed by the compiler,a static_assert fails
+SystemInfo,pciId,pciSubsystem,noticed by the compiler,a static_assert fails
+SystemInfo,pciSubsystem,pciRevision,noticed by the simulator,"--ad103:   WRONG (a good card): line 969: at<uint32_t>(p, 0x58) == card_id() && at<uint32_t>(p, 0x5c) == 0x12345678 && at<uint32_t>(p, 0x60) == 0xa1"
+SystemInfo,pciRevision,atomicsCaps,noticed by the simulator,"--ad103:   WRONG (a good card): line 969: at<uint32_t>(p, 0x58) == card_id() && at<uint32_t>(p, 0x5c) == 0x12345678 && at<uint32_t>(p, 0x60) == 0xa1"
+RegistryEntry,data,length,no effect on the driver,
+UnloadingDriver,powerTransition,gc6,no effect on the driver,

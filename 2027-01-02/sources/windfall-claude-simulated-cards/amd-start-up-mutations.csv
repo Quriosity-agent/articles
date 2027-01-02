@@ -1,0 +1,453 @@
+kind,gfx11_cpp_line,changed,result,first_message,write_runs_in_simulator,runs_that_changed_the_value
+delete,168,"wr(REG(NBIO, BIF_BX_PF0_RSMU_INDEX), addr)",noticed,a good card: SIM FAIL: a good card,15,15
+delete,175,"wr(REG(NBIO, BIF_BX_PF0_HDP_MEM_COHERENCY_FLUSH_CNTL), 0)",not noticed,,1478,0
+delete,482,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_BASE_ADDR_LO32), uint32_t(pt))",noticed,a power table that is too short: ERROR: AddressSanitizer: global-buffer-overflow,24,24
+delete,483,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_BASE_ADDR_HI32), uint32_t(pt >> 32))",not noticed,,24,0
+delete,484,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_START_ADDR_LO32), 0)",not noticed,,24,0
+delete,485,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_START_ADDR_HI32), 0)",not noticed,,24,0
+delete,486,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_END_ADDR_LO32), uint32_t(end >> 12))",not noticed,,24,24
+delete,487,"(g).wr(REG(IP, P##VM_CONTEXT0_PAGE_TABLE_END_ADDR_HI32), uint32_t(end >> 44))",not noticed,,24,0
+delete,488,"(g).wr(REG(IP, P##MC_VM_AGP_BASE), 0)",not noticed,,24,0
+delete,489,"(g).wr(REG(IP, P##MC_VM_AGP_BOT), 0xffffff)",not noticed,,24,24
+delete,490,"(g).wr(REG(IP, P##MC_VM_AGP_TOP), 0)",not noticed,,24,0
+delete,491,"(g).wr(REG(IP, P##MC_VM_SYSTEM_APERTURE_LOW_ADDR), uint32_t((g).fbMc >> 18))",not noticed,,24,24
+delete,492,"(g).wr(REG(IP, P##MC_VM_SYSTEM_APERTURE_HIGH_ADDR), uint32_t(((g).fbMc + (g).memBytes - 1) >> 18))",not noticed,,24,24
+delete,493,"(g).wr(REG(IP, P##MC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_LSB), uint32_t(fault >> 12))",not noticed,,24,24
+delete,494,"(g).wr(REG(IP, P##MC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_MSB), uint32_t(fault >> 44))",not noticed,,24,0
+delete,495,"(g).wr(REG(IP, P##VM_L2_PROTECTION_FAULT_DEFAULT_ADDR_LO32), uint32_t(fault >> 12))",not noticed,,24,24
+delete,496,"(g).wr(REG(IP, P##VM_L2_PROTECTION_FAULT_DEFAULT_ADDR_HI32), uint32_t(fault >> 44))",not noticed,,24,0
+delete,499,"(g).wr(REG(IP, P##VM_L2_PROTECTION_FAULT_CNTL2), v)",not noticed,,24,24
+delete,507,"(g).wr(REG(IP, P##MC_VM_MX_L1_TLB_CNTL), v)",not noticed,,24,24
+delete,516,"(g).wr(REG(IP, P##VM_L2_CNTL), v)",not noticed,,24,24
+delete,520,"(g).wr(REG(IP, P##VM_L2_CNTL2), v)",not noticed,,24,24
+delete,524,"(g).wr(REG(IP, P##VM_L2_CNTL3), v)",not noticed,,24,24
+delete,528,"(g).wr(REG(IP, P##VM_L2_CNTL4), v)",not noticed,,24,24
+delete,531,"(g).wr(REG(IP, P##VM_L2_CNTL5), v)",not noticed,,24,24
+delete,536,"(g).wr(REG(IP, P##VM_CONTEXT0_CNTL), v)",noticed,a good card: the ring runs before the memory hub (0x0),24,24
+delete,537,"(g).wr(REG(IP, P##VM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_LO32), 0xffffffff)",not noticed,,24,24
+delete,538,"(g).wr(REG(IP, P##VM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_HI32), 0xf)",not noticed,,24,24
+delete,539,"(g).wr(REG(IP, P##VM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_LO32), 0)",not noticed,,24,0
+delete,540,"(g).wr(REG(IP, P##VM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_HI32), 0)",not noticed,,24,0
+delete,541,"(g).wr(REG(IP, P##VM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_LO32), 0)",not noticed,,24,0
+delete,542,"(g).wr(REG(IP, P##VM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_HI32), 0)",not noticed,,24,0
+delete,545,"(g).wr(REG(IP, P##VM_INVALIDATE_ENG0_ADDR_RANGE_LO32) + i * next, 0xffffffff)",not noticed,,432,432
+delete,546,"(g).wr(REG(IP, P##VM_INVALIDATE_ENG0_ADDR_RANGE_HI32) + i * next, 0x1f)",not noticed,,432,432
+delete,560,"(g).wr(REG(IP, P##VM_INVALIDATE_ENG0_REQ) + eng, req)",noticed,a good card: SIM FAIL: a good card,30,24
+delete,574,"g.wr(REG(NBIO, BIF_BX0_BIF_FB_EN), BIF_BX0_BIF_FB_EN__FB_READ_EN_MASK | BIF_BX0_BIF_FB_EN__FB_WRITE_EN_MASK)",not noticed,,16,16
+delete,586,"g.wr(REG(GC, CP_DEBUG), g.rd(REG(GC, CP_DEBUG)) | CP_DEBUG__CPG_UTCL1_ERROR_HALT_DISABLE_MASK)",not noticed,,0,0
+delete,603,"g.wr(REG(GC, GCVM_CONTEXT1_CNTL), v)",noticed,a good card: page fault: no page table here (0x800a01e000),8,8
+delete,604,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_LO32), uint32_t(pt))",noticed,ERROR: AddressSanitizer: global-buffer-overflow,8,8
+delete,605,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_HI32), uint32_t(pt >> 32))",not noticed,,8,0
+delete,606,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_LO32), 0)",not noticed,,8,0
+delete,607,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_HI32), 0)",not noticed,,8,0
+delete,608,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_LO32), uint32_t(end))",noticed,a good card: page fault: no page table here (0x800a01e000),8,8
+delete,609,"g.wr(REG(GC, GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_HI32), uint32_t(end >> 32))",not noticed,,8,0
+delete,636,"g.wr(REG(MP0, MP0_SMN_C2PMSG_36), uint32_t(c2p >> 20))",noticed,a good card: training data is not at the end of VRAM (0x0),16,16
+delete,637,"g.wr(REG(MP0, MP0_SMN_C2PMSG_35), 0x100000)",noticed,a good card: the bootloader got the wrong image (0x1a6e0001),16,16
+delete,656,"g.wr(REG(MP0, MP0_SMN_C2PMSG_36), uint32_t(g.mc(kPspBuf) >> 20))",noticed,a good card: the card was given an address outside its VRAM (0x3fef00000),108,16
+delete,657,"g.wr(REG(MP0, MP0_SMN_C2PMSG_35), i.type)",noticed,a good card: SIM FAIL: a good card,108,108
+delete,675,"g.wr(REG(MP0, MP0_SMN_C2PMSG_69), uint32_t(g.mc(kPspRing)))",noticed,ERROR: AddressSanitizer: global-buffer-overflow,15,15
+delete,676,"g.wr(REG(MP0, MP0_SMN_C2PMSG_70), uint32_t(g.mc(kPspRing) >> 32))",noticed,ERROR: AddressSanitizer: global-buffer-overflow,15,15
+delete,677,"g.wr(REG(MP0, MP0_SMN_C2PMSG_71), kPspRingBytes)",not noticed,,15,15
+delete,678,"g.wr(cmd, 2u << 16)",not noticed,,15,15
+delete,698,"g.wr(wptrReg, (wptr + sizeof frame / 4) % ringDw)",noticed,a good card: SIM FAIL: a good card,445,445
+delete,722,"g.wr(response, 0)",not noticed,,530,514
+delete,723,"g.wr(argument, arg)",noticed,a good card: the card was given an address outside its VRAM (0x3500000035),530,400
+delete,724,"g.wr(message, msg)",noticed,a good card: SIM FAIL: a good card,530,530
+delete,962,"g.wr(REG(GC, GRBM_GFX_CNTL), FIELD(GRBM_GFX_CNTL, MEID, me) | FIELD(GRBM_GFX_CNTL, PIPEID, pipe) | FIELD(GRBM_GFX_CNTL, VMID, vmid))",not noticed,,200,176
+delete,979,"g.wr(REG(GC, CP_PFP_PRGRM_CNTR_START), lo(fw.pfp))",noticed,a good card: a core of the command processor starts at the wrong address (0x0),16,8
+delete,980,"g.wr(REG(GC, CP_PFP_PRGRM_CNTR_START_HI), fw.pfp.hi >> 2)",not noticed,,16,8
+delete,981,"g.wr(REG(GC, CP_ME_PRGRM_CNTR_START), lo(fw.me))",noticed,a good card: a core of the command processor starts at the wrong address (0x0),16,8
+delete,982,"g.wr(REG(GC, CP_ME_PRGRM_CNTR_START_HI), fw.me.hi >> 2)",not noticed,,16,8
+delete,986,"g.wr(REG(GC, CP_MEC_RS64_PRGRM_CNTR_START), lo(fw.mec))",noticed,a good card: a core of the command processor starts at the wrong address (0x0),32,8
+delete,987,"g.wr(REG(GC, CP_MEC_RS64_PRGRM_CNTR_START_HI), fw.mec.hi >> 2)",not noticed,,32,8
+delete,993,"g.wr(reg, v | bits)",noticed,a good card: a core of the command processor starts at the wrong address (0x0),24,24
+delete,994,"g.wr(reg, v & ~bits)",not noticed,,24,24
+delete,1003,"g.wr(REG(GC, TCP_CNTL), g.rd(REG(GC, TCP_CNTL)) | 0x20000000)",not noticed,,8,8
+delete,1005,"g.wr(REG(GC, GRBM_CNTL), SETF(v, GRBM_CNTL, READ_TIMEOUT, 0xff))",not noticed,,8,8
+delete,1008,"g.wr(REG(GC, SH_MEM_CONFIG), // 64-bit addresses, unaligned access allowed FIELD(SH_MEM_CONFIG, ALIGNMENT_MODE, 3) | FIELD(SH_MEM_CONFIG, INITIAL_INST_PREFETCH, 3))",not noticed,,128,8
+delete,1011,"g.wr(REG(GC, SH_MEM_BASES), FIELD(SH_MEM_BASES, PRIVATE_BASE, 0x1000) | FIELD(SH_MEM_BASES, SHARED_BASE, 0x2000))",not noticed,,120,8
+delete,1015,"g.wr(REG(GC, GDS_VMID0_BASE) + 2 * vmid, 0)",not noticed,,120,0
+delete,1016,"g.wr(REG(GC, GDS_VMID0_SIZE) + 2 * vmid, 0)",not noticed,,120,0
+delete,1017,"g.wr(REG(GC, GDS_GWS_VMID0) + vmid, 0)",not noticed,,120,0
+delete,1018,"g.wr(REG(GC, GDS_OA_VMID0) + vmid, 0)",not noticed,,120,0
+delete,1043,"g.wr(REG(GC, CP_RB0_WPTR), g.wptr)",noticed,a good card: SIM FAIL: a good card,46,46
+delete,1044,"g.wr(REG(GC, CP_RB0_WPTR_HI), 0)",not noticed,,46,0
+delete,1051,"g.wr(REG(GC, RLC_CSIB_ADDR_HI), uint32_t(g.mc(kCsb) >> 32))",not noticed,,8,8
+delete,1052,"g.wr(REG(GC, RLC_CSIB_ADDR_LO), uint32_t(g.mc(kCsb)) & ~3u)",not noticed,,8,8
+delete,1053,"g.wr(REG(GC, RLC_CSIB_LENGTH), uint32_t(cs.size()))",not noticed,,8,8
+delete,1054,"g.wr(REG(GC, RLC_SRM_CNTL), g.rd(REG(GC, RLC_SRM_CNTL)) | RLC_SRM_CNTL__AUTO_INCR_ADDR_MASK | RLC_SRM_CNTL__SRM_ENABLE_MASK)",not noticed,,8,8
+delete,1064,"g.wr(REG(GC, CP_MEC_RS64_CNTL), v)",noticed,a good card: SIM FAIL: a good card,8,8
+delete,1071,"g.wr(REG(GC, CP_RB_WPTR_DELAY), 0)",not noticed,,8,0
+delete,1072,"g.wr(REG(GC, CP_RB_VMID), 0)",not noticed,,8,0
+delete,1076,"g.wr(REG(GC, CP_RB0_CNTL), cntl)",not noticed,,8,8
+delete,1078,"g.wr(REG(GC, CP_RB0_WPTR), 0)",not noticed,,8,0
+delete,1079,"g.wr(REG(GC, CP_RB0_WPTR_HI), 0)",not noticed,,8,0
+delete,1081,"g.wr(REG(GC, CP_RB0_RPTR_ADDR), uint32_t(rptr))",not noticed,,8,8
+delete,1082,"g.wr(REG(GC, CP_RB0_RPTR_ADDR_HI), uint32_t(rptr >> 32) & 0xffff)",not noticed,,8,8
+delete,1083,"g.wr(REG(GC, CP_RB_WPTR_POLL_ADDR_LO), uint32_t(poll))",not noticed,,8,8
+delete,1084,"g.wr(REG(GC, CP_RB_WPTR_POLL_ADDR_HI), uint32_t(poll >> 32))",not noticed,,8,8
+delete,1086,"g.wr(REG(GC, CP_RB0_CNTL), cntl)",not noticed,,8,0
+delete,1087,"g.wr(REG(GC, CP_RB0_BASE), uint32_t(ring))",noticed,a good card: the card was given an address outside its VRAM (0x0),8,8
+delete,1088,"g.wr(REG(GC, CP_RB0_BASE_HI), uint32_t(ring >> 32))",not noticed,,8,0
+delete,1089,"g.wr(REG(GC, CP_RB_ACTIVE), 1)",not noticed,,8,8
+delete,1091,"g.wr(REG(GC, CP_RB_DOORBELL_CONTROL), SETF(v, CP_RB_DOORBELL_CONTROL, DOORBELL_EN, 0))",not noticed,,8,0
+delete,1096,"g.wr(REG(GC, CP_GFX_MQD_BASE_ADDR), uint32_t(g.mc(kMqd)))",noticed,a good card: the graphics queue has no empty descriptor (0x8000000000),8,8
+delete,1097,"g.wr(REG(GC, CP_GFX_MQD_BASE_ADDR_HI), uint32_t(g.mc(kMqd) >> 32))",noticed,a good card: the card was given an address outside its VRAM (0xb400000),8,8
+delete,1100,"g.wr(REG(GC, CP_MAX_CONTEXT), 7)",not noticed,,8,8
+delete,1101,"g.wr(REG(GC, CP_DEVICE_ID), 1)",not noticed,,8,8
+delete,1105,"g.wr(REG(GC, CP_ME_CNTL), v)",noticed,a good card: SIM FAIL: a good card,8,8
+delete,1124,"g.wr(SDMA(SEM_WAIT_FAIL_TIMER_CNTL), 0)",not noticed,,14,0
+delete,1128,"g.wr(SDMA(QUEUE0_RB_CNTL), cntl)",not noticed,,14,14
+delete,1129,"g.wr(r, 0)",not noticed,,56,0
+delete,1130,"g.wr(SDMA(QUEUE0_RB_WPTR_POLL_ADDR_LO), uint32_t(wptr))",not noticed,,14,14
+delete,1131,"g.wr(SDMA(QUEUE0_RB_WPTR_POLL_ADDR_HI), uint32_t(wptr >> 32))",not noticed,,14,14
+delete,1132,"g.wr(SDMA(QUEUE0_RB_RPTR_ADDR_HI), uint32_t(rptr >> 32))",not noticed,,14,14
+delete,1133,"g.wr(SDMA(QUEUE0_RB_RPTR_ADDR_LO), uint32_t(rptr))",not noticed,,14,14
+delete,1137,"g.wr(SDMA(QUEUE0_RB_BASE), uint32_t(ring >> 8))",noticed,a good card: the card was given an address outside its VRAM (0x0),14,14
+delete,1138,"g.wr(SDMA(QUEUE0_RB_BASE_HI), uint32_t(ring >> 40))",not noticed,,14,0
+delete,1139,"g.wr(SDMA(QUEUE0_MINOR_PTR_UPDATE), 1)",not noticed,,14,14
+delete,1140,"g.wr(SDMA(QUEUE0_RB_WPTR), 0)",not noticed,,14,0
+delete,1141,"g.wr(SDMA(QUEUE0_RB_WPTR_HI), 0)",not noticed,,14,0
+delete,1143,"g.wr(SDMA(QUEUE0_DOORBELL), SETF(v, SDMA0_QUEUE0_DOORBELL, ENABLE, 0))",not noticed,,14,0
+delete,1144,"g.wr(SDMA(QUEUE0_MINOR_PTR_UPDATE), 0)",not noticed,,14,14
+delete,1146,"g.wr(SDMA(WATCHDOG_CNTL), SETF(v, SDMA0_WATCHDOG_CNTL, QUEUE_HANG_COUNT, 1))",not noticed,,14,14
+delete,1149,"g.wr(SDMA(UTCL1_CNTL), SETF(v, SDMA0_UTCL1_CNTL, REDO_DELAY, 9))",not noticed,,14,14
+delete,1151,"g.wr(SDMA(UTCL1_PAGE), v | 2u << 12 | 3u << 14 | SDMA0_UTCL1_PAGE__LLC_NOALLOC_MASK)",not noticed,,14,14
+delete,1153,"g.wr(f32, v & ~uint32_t(SDMA0_F32_CNTL__HALT_MASK | SDMA0_F32_CNTL__TH1_RESET_MASK))",noticed,a good card: SIM FAIL: a good card,14,14
+delete,1154,"g.wr(SDMA(QUEUE0_RB_CNTL), SETF(cntl, SDMA0_QUEUE0_RB_CNTL, RB_ENABLE, 1))",noticed,a good card: SIM FAIL: a good card,14,14
+delete,1156,"g.wr(SDMA(QUEUE0_IB_CNTL), SETF(v, SDMA0_QUEUE0_IB_CNTL, IB_ENABLE, 1))",not noticed,,14,14
+delete,1157,"g.wr(SDMA(QUEUE0_RB_WPTR), sizeof write)",noticed,a good card: SIM FAIL: a good card,14,14
+delete,1158,"g.wr(SDMA(QUEUE0_RB_WPTR_HI), 0)",not noticed,,14,0
+delete,1168,"g.wr(over, g.rd(over) & ~bits)",noticed,a good card: SIM FAIL: a good card,21,21
+delete,1169,"g.wr(safe, RLC_SAFE_MODE__CMD_MASK | 1u << RLC_SAFE_MODE__MESSAGE__SHIFT)",not noticed,,7,7
+delete,1175,"g.wr(REG(GC, RLC_CGCG_CGLS_CTRL), v | RLC_CGCG_CGLS_CTRL__CGCG_EN_MASK | RLC_CGCG_CGLS_CTRL__CGLS_EN_MASK)",not noticed,,7,7
+delete,1178,"g.wr(REG(GC, CP_RB_WPTR_POLL_CNTL), SETF(v, CP_RB_WPTR_POLL_CNTL, IDLE_POLL_COUNT, 0x90))",not noticed,,7,7
+delete,1181,"g.wr(REG(GC, CP_INT_CNTL), g.rd(REG(GC, CP_INT_CNTL)) | idle)",not noticed,,7,7
+delete,1183,"g.wr(r, g.rd(r) | SDMA0_RLC_CGCG_CTRL__CGCG_INT_ENABLE_MASK)",not noticed,,14,14
+delete,1188,"g.wr(REG(GC, CP_INT_CNTL_RING0), g.rd(REG(GC, CP_INT_CNTL_RING0)) | idle)",not noticed,,7,7
+delete,1189,"g.wr(safe, RLC_SAFE_MODE__CMD_MASK)",not noticed,,7,7
+delete,1235,"g.wr(REG(GC, SQ_IND_INDEX), w | reg << SQ_IND_INDEX__INDEX__SHIFT)",not noticed,,0,0
+delete,1242,"g.wr(REG(GC, GRBM_GFX_INDEX), se << 16 | sa << 8 | inst)",not noticed,,0,0
+delete,1251,"g.wr(REG(GC, GRBM_GFX_INDEX), 0xe0000000)",not noticed,,0,0
+delete,1319,"g.wr(scratch, 0xcafedead)",not noticed,,8,8
+delete,1400,"g.wr(response, 0)",not noticed,,0,0
+delete,1401,"g.wr(REG(MP1, MP1_SMN_C2PMSG_82), 0)",not noticed,,0,0
+delete,1402,"g.wr(REG(MP1, MP1_SMN_C2PMSG_66), PPSMC_MSG_Mode1Reset)",not noticed,,0,0
+delete,1405,"g.wr(response, 0)",not noticed,,5,0
+delete,1406,"g.wr(REG(MP1, MP1_SMN_C2PMSG_53), 0)",not noticed,,5,0
+delete,1407,"g.wr(REG(MP1, MP1_SMN_C2PMSG_75), 2)",noticed,a good card: SIM FAIL: a good card,5,5
+delete,1466,"g.wr(REG(GC, GRBM_GFX_INDEX), 1u << 30 | i / sa << 16 | i % sa << 8)",not noticed,,5,5
+delete,1473,"g.wr(REG(GC, GRBM_GFX_INDEX), 0xe0000000)",not noticed,,1,1
+driver,168,BIF_BX_PF0_RSMU_INDEX,noticed,a good card: SIM FAIL: a good card,,
+driver,175,BIF_BX_PF0_HDP_MEM_COHERENCY_FLUSH_CNTL,not noticed,,,
+driver,482,GCVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_LO32,not noticed,,,
+driver,482,MMVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_LO32,noticed,a power table that is too short: ERROR: AddressSanitizer: global-buffer-overflow,,
+driver,483,GCVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+driver,483,MMVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+driver,484,GCVM_CONTEXT0_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+driver,484,MMVM_CONTEXT0_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+driver,485,GCVM_CONTEXT0_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+driver,485,MMVM_CONTEXT0_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+driver,486,GCVM_CONTEXT0_PAGE_TABLE_END_ADDR_LO32,not noticed,,,
+driver,486,MMVM_CONTEXT0_PAGE_TABLE_END_ADDR_LO32,not noticed,,,
+driver,487,GCVM_CONTEXT0_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+driver,487,MMVM_CONTEXT0_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+driver,488,GCMC_VM_AGP_BASE,not noticed,,,
+driver,488,MMMC_VM_AGP_BASE,not noticed,,,
+driver,489,GCMC_VM_AGP_BOT,not noticed,,,
+driver,489,MMMC_VM_AGP_BOT,not noticed,,,
+driver,490,GCMC_VM_AGP_TOP,not noticed,,,
+driver,490,MMMC_VM_AGP_TOP,not noticed,,,
+driver,491,GCMC_VM_SYSTEM_APERTURE_LOW_ADDR,not noticed,,,
+driver,491,MMMC_VM_SYSTEM_APERTURE_LOW_ADDR,not noticed,,,
+driver,492,GCMC_VM_SYSTEM_APERTURE_HIGH_ADDR,not noticed,,,
+driver,492,MMMC_VM_SYSTEM_APERTURE_HIGH_ADDR,not noticed,,,
+driver,493,GCMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_LSB,not noticed,,,
+driver,493,MMMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_LSB,not noticed,,,
+driver,494,GCMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_MSB,not noticed,,,
+driver,494,MMMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_MSB,not noticed,,,
+driver,495,GCVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_LO32,not noticed,,,
+driver,495,MMVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_LO32,not noticed,,,
+driver,496,GCVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_HI32,not noticed,,,
+driver,496,MMVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_HI32,not noticed,,,
+driver,499,GCVM_L2_PROTECTION_FAULT_CNTL2,not noticed,,,
+driver,499,MMVM_L2_PROTECTION_FAULT_CNTL2,not noticed,,,
+driver,507,GCMC_VM_MX_L1_TLB_CNTL,not noticed,,,
+driver,507,MMMC_VM_MX_L1_TLB_CNTL,not noticed,,,
+driver,516,GCVM_L2_CNTL,not noticed,,,
+driver,516,MMVM_L2_CNTL,not noticed,,,
+driver,520,GCVM_L2_CNTL2,not noticed,,,
+driver,520,MMVM_L2_CNTL2,not noticed,,,
+driver,524,GCVM_L2_CNTL3,not noticed,,,
+driver,524,MMVM_L2_CNTL3,not noticed,,,
+driver,528,GCVM_L2_CNTL4,not noticed,,,
+driver,528,MMVM_L2_CNTL4,not noticed,,,
+driver,531,GCVM_L2_CNTL5,not noticed,,,
+driver,531,MMVM_L2_CNTL5,not noticed,,,
+driver,536,GCVM_CONTEXT0_CNTL,noticed,a good card: the ring runs before the memory hub (0x0),,
+driver,536,MMVM_CONTEXT0_CNTL,not noticed,,,
+driver,537,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_LO32,not noticed,,,
+driver,537,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_LO32,not noticed,,,
+driver,538,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_HI32,not noticed,,,
+driver,538,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_HI32,not noticed,,,
+driver,539,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_LO32,not noticed,,,
+driver,539,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_LO32,not noticed,,,
+driver,540,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_HI32,not noticed,,,
+driver,540,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_HI32,not noticed,,,
+driver,541,GCVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_LO32,not noticed,,,
+driver,541,MMVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_LO32,not noticed,,,
+driver,542,GCVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_HI32,not noticed,,,
+driver,542,MMVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_HI32,not noticed,,,
+driver,545,GCVM_INVALIDATE_ENG0_ADDR_RANGE_LO32,not noticed,,,
+driver,545,MMVM_INVALIDATE_ENG0_ADDR_RANGE_LO32,not noticed,,,
+driver,546,GCVM_INVALIDATE_ENG0_ADDR_RANGE_HI32,not noticed,,,
+driver,546,MMVM_INVALIDATE_ENG0_ADDR_RANGE_HI32,noticed,a power table that is too short: ERROR: AddressSanitizer: global-buffer-overflow,,
+driver,560,GCVM_INVALIDATE_ENG0_REQ,noticed,a good card: SIM FAIL: a good card,,
+driver,560,MMVM_INVALIDATE_ENG0_REQ,noticed,a good card: SIM FAIL: a good card,,
+driver,574,BIF_BX0_BIF_FB_EN,not noticed,,,
+driver,586,CP_DEBUG,not noticed,,,
+driver,603,GCVM_CONTEXT1_CNTL,noticed,a good card: page fault: no page table here (0x800a01e000),,
+driver,604,GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_LO32,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+driver,605,GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+driver,606,GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+driver,607,GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+driver,608,GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_LO32,noticed,a good card: page fault: no page table here (0x800a01e000),,
+driver,609,GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+driver,636,MP0_SMN_C2PMSG_36,noticed,a good card: training data is not at the end of VRAM (0x0),,
+driver,637,MP0_SMN_C2PMSG_35,noticed,a good card: SIM FAIL: a good card,,
+driver,675,MP0_SMN_C2PMSG_69,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+driver,676,MP0_SMN_C2PMSG_70,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+driver,677,MP0_SMN_C2PMSG_71,not noticed,,,
+driver,678,MP0_SMN_C2PMSG_64,noticed,a good card: SIM FAIL: a good card,,
+driver,698,MP0_SMN_C2PMSG_67,noticed,a good card: SIM FAIL: a good card,,
+driver,722,MP1_SMN_C2PMSG_90,noticed,a good card: SIM FAIL: a good card,,
+driver,722,MP1_SMN_C2PMSG_54,noticed,a good card: SIM FAIL: a good card,,
+driver,723,MP1_SMN_C2PMSG_82,noticed,a good card: the card was given an address outside its VRAM (0x3500000035),,
+driver,724,MP1_SMN_C2PMSG_66,noticed,a good card: SIM FAIL: a good card,,
+driver,962,GRBM_GFX_CNTL,not noticed,,,
+driver,979,CP_PFP_PRGRM_CNTR_START,noticed,a good card: a core of the command processor starts at the wrong address (0x0),,
+driver,980,CP_PFP_PRGRM_CNTR_START_HI,not noticed,,,
+driver,981,CP_ME_PRGRM_CNTR_START,noticed,a good card: a core of the command processor starts at the wrong address (0x0),,
+driver,982,CP_ME_PRGRM_CNTR_START_HI,not noticed,,,
+driver,986,CP_MEC_RS64_PRGRM_CNTR_START,noticed,a good card: a core of the command processor starts at the wrong address (0x0),,
+driver,987,CP_MEC_RS64_PRGRM_CNTR_START_HI,not noticed,,,
+driver,993,CP_ME_CNTL,noticed,a good card: SIM FAIL: a good card,,
+driver,993,CP_MEC_RS64_CNTL,noticed,a good card: SIM FAIL: a good card,,
+driver,1003,TCP_CNTL,not noticed,,,
+driver,1005,GRBM_CNTL,not noticed,,,
+driver,1008,SH_MEM_CONFIG,not noticed,,,
+driver,1011,SH_MEM_BASES,not noticed,,,
+driver,1015,GDS_VMID0_BASE,not noticed,,,
+driver,1016,GDS_VMID0_SIZE,not noticed,,,
+driver,1017,GDS_GWS_VMID0,not noticed,,,
+driver,1018,GDS_OA_VMID0,not noticed,,,
+driver,1043,CP_RB0_WPTR,noticed,a good card: SIM FAIL: a good card,,
+driver,1044,CP_RB0_WPTR_HI,not noticed,,,
+driver,1051,RLC_CSIB_ADDR_HI,not noticed,,,
+driver,1052,RLC_CSIB_ADDR_LO,not noticed,,,
+driver,1053,RLC_CSIB_LENGTH,not noticed,,,
+driver,1054,RLC_SRM_CNTL,not noticed,,,
+driver,1071,CP_RB_WPTR_DELAY,not noticed,,,
+driver,1072,CP_RB_VMID,not noticed,,,
+driver,1076,CP_RB0_CNTL,noticed,a good card: SIM FAIL: a good card,,
+driver,1081,CP_RB0_RPTR_ADDR,not noticed,,,
+driver,1082,CP_RB0_RPTR_ADDR_HI,not noticed,,,
+driver,1083,CP_RB_WPTR_POLL_ADDR_LO,not noticed,,,
+driver,1084,CP_RB_WPTR_POLL_ADDR_HI,not noticed,,,
+driver,1087,CP_RB0_BASE,noticed,a good card: the card was given an address outside its VRAM (0x0),,
+driver,1088,CP_RB0_BASE_HI,not noticed,,,
+driver,1089,CP_RB_ACTIVE,not noticed,,,
+driver,1091,CP_RB_DOORBELL_CONTROL,not noticed,,,
+driver,1096,CP_GFX_MQD_BASE_ADDR,noticed,a good card: the graphics queue has no empty descriptor (0x8000000000),,
+driver,1097,CP_GFX_MQD_BASE_ADDR_HI,noticed,a good card: the card was given an address outside its VRAM (0xb400000),,
+driver,1100,CP_MAX_CONTEXT,not noticed,,,
+driver,1101,CP_DEVICE_ID,not noticed,,,
+driver,1124,SDMA0_SEM_WAIT_FAIL_TIMER_CNTL,not noticed,,,
+driver,1128,SDMA0_QUEUE0_RB_CNTL,noticed,a good card: SIM FAIL: a good card,,
+driver,1129,SDMA0_QUEUE0_RB_RPTR,not noticed,,,
+driver,1129,SDMA0_QUEUE0_RB_RPTR_HI,not noticed,,,
+driver,1129,SDMA0_RLC_CGCG_CTRL,not noticed,,,
+driver,1129,SDMA1_RLC_CGCG_CTRL,not noticed,,,
+driver,1130,SDMA0_QUEUE0_RB_WPTR_POLL_ADDR_LO,not noticed,,,
+driver,1131,SDMA0_QUEUE0_RB_WPTR_POLL_ADDR_HI,not noticed,,,
+driver,1132,SDMA0_QUEUE0_RB_RPTR_ADDR_HI,not noticed,,,
+driver,1133,SDMA0_QUEUE0_RB_RPTR_ADDR_LO,not noticed,,,
+driver,1137,SDMA0_QUEUE0_RB_BASE,noticed,a good card: the card was given an address outside its VRAM (0x0),,
+driver,1138,SDMA0_QUEUE0_RB_BASE_HI,not noticed,,,
+driver,1139,SDMA0_QUEUE0_MINOR_PTR_UPDATE,not noticed,,,
+driver,1140,SDMA0_QUEUE0_RB_WPTR,noticed,a good card: SIM FAIL: a good card,,
+driver,1141,SDMA0_QUEUE0_RB_WPTR_HI,not noticed,,,
+driver,1143,SDMA0_QUEUE0_DOORBELL,not noticed,,,
+driver,1146,SDMA0_WATCHDOG_CNTL,not noticed,,,
+driver,1149,SDMA0_UTCL1_CNTL,not noticed,,,
+driver,1151,SDMA0_UTCL1_PAGE,not noticed,,,
+driver,1153,SDMA0_F32_CNTL,noticed,a good card: SIM FAIL: a good card,,
+driver,1156,SDMA0_QUEUE0_IB_CNTL,not noticed,,,
+driver,1168,RLC_CGTT_MGCG_OVERRIDE,noticed,a good card: SIM FAIL: a good card,,
+driver,1169,RLC_SAFE_MODE,not noticed,,,
+driver,1175,RLC_CGCG_CGLS_CTRL,not noticed,,,
+driver,1178,CP_RB_WPTR_POLL_CNTL,not noticed,,,
+driver,1181,CP_INT_CNTL,not noticed,,,
+driver,1188,CP_INT_CNTL_RING0,not noticed,,,
+driver,1235,SQ_IND_INDEX,not noticed,,,
+driver,1242,GRBM_GFX_INDEX,not noticed,,,
+driver,1319,SCRATCH_REG0,not noticed,,,
+driver,1406,MP1_SMN_C2PMSG_53,not noticed,,,
+driver,1407,MP1_SMN_C2PMSG_75,noticed,a good card: SIM FAIL: a good card,,
+both,168,BIF_BX_PF0_RSMU_INDEX,not noticed,,,
+both,175,BIF_BX_PF0_HDP_MEM_COHERENCY_FLUSH_CNTL,not noticed,,,
+both,482,GCVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_LO32,not noticed,,,
+both,482,MMVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_LO32,noticed,a power table that is too short: ERROR: AddressSanitizer: global-buffer-overflow,,
+both,483,GCVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+both,483,MMVM_CONTEXT0_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+both,484,GCVM_CONTEXT0_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+both,484,MMVM_CONTEXT0_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+both,485,GCVM_CONTEXT0_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+both,485,MMVM_CONTEXT0_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+both,486,GCVM_CONTEXT0_PAGE_TABLE_END_ADDR_LO32,not noticed,,,
+both,486,MMVM_CONTEXT0_PAGE_TABLE_END_ADDR_LO32,not noticed,,,
+both,487,GCVM_CONTEXT0_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+both,487,MMVM_CONTEXT0_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+both,488,GCMC_VM_AGP_BASE,not noticed,,,
+both,488,MMMC_VM_AGP_BASE,not noticed,,,
+both,489,GCMC_VM_AGP_BOT,not noticed,,,
+both,489,MMMC_VM_AGP_BOT,not noticed,,,
+both,490,GCMC_VM_AGP_TOP,not noticed,,,
+both,490,MMMC_VM_AGP_TOP,not noticed,,,
+both,491,GCMC_VM_SYSTEM_APERTURE_LOW_ADDR,not noticed,,,
+both,491,MMMC_VM_SYSTEM_APERTURE_LOW_ADDR,not noticed,,,
+both,492,GCMC_VM_SYSTEM_APERTURE_HIGH_ADDR,not noticed,,,
+both,492,MMMC_VM_SYSTEM_APERTURE_HIGH_ADDR,not noticed,,,
+both,493,GCMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_LSB,not noticed,,,
+both,493,MMMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_LSB,not noticed,,,
+both,494,GCMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_MSB,not noticed,,,
+both,494,MMMC_VM_SYSTEM_APERTURE_DEFAULT_ADDR_MSB,not noticed,,,
+both,495,GCVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_LO32,not noticed,,,
+both,495,MMVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_LO32,not noticed,,,
+both,496,GCVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_HI32,not noticed,,,
+both,496,MMVM_L2_PROTECTION_FAULT_DEFAULT_ADDR_HI32,not noticed,,,
+both,499,GCVM_L2_PROTECTION_FAULT_CNTL2,not noticed,,,
+both,499,MMVM_L2_PROTECTION_FAULT_CNTL2,not noticed,,,
+both,507,GCMC_VM_MX_L1_TLB_CNTL,not noticed,,,
+both,507,MMMC_VM_MX_L1_TLB_CNTL,not noticed,,,
+both,516,GCVM_L2_CNTL,not noticed,,,
+both,516,MMVM_L2_CNTL,not noticed,,,
+both,520,GCVM_L2_CNTL2,not noticed,,,
+both,520,MMVM_L2_CNTL2,not noticed,,,
+both,524,GCVM_L2_CNTL3,not noticed,,,
+both,524,MMVM_L2_CNTL3,not noticed,,,
+both,528,GCVM_L2_CNTL4,not noticed,,,
+both,528,MMVM_L2_CNTL4,not noticed,,,
+both,531,GCVM_L2_CNTL5,not noticed,,,
+both,531,MMVM_L2_CNTL5,not noticed,,,
+both,536,GCVM_CONTEXT0_CNTL,not noticed,,,
+both,536,MMVM_CONTEXT0_CNTL,not noticed,,,
+both,537,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_LO32,not noticed,,,
+both,537,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_LO32,not noticed,,,
+both,538,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_HI32,not noticed,,,
+both,538,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_LOW_ADDR_HI32,not noticed,,,
+both,539,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_LO32,not noticed,,,
+both,539,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_LO32,not noticed,,,
+both,540,GCVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_HI32,not noticed,,,
+both,540,MMVM_L2_CONTEXT1_IDENTITY_APERTURE_HIGH_ADDR_HI32,not noticed,,,
+both,541,GCVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_LO32,not noticed,,,
+both,541,MMVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_LO32,not noticed,,,
+both,542,GCVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_HI32,not noticed,,,
+both,542,MMVM_L2_CONTEXT_IDENTITY_PHYSICAL_OFFSET_HI32,not noticed,,,
+both,545,GCVM_INVALIDATE_ENG0_ADDR_RANGE_LO32,not noticed,,,
+both,545,MMVM_INVALIDATE_ENG0_ADDR_RANGE_LO32,not noticed,,,
+both,546,GCVM_INVALIDATE_ENG0_ADDR_RANGE_HI32,not noticed,,,
+both,546,MMVM_INVALIDATE_ENG0_ADDR_RANGE_HI32,noticed,a power table that is too short: ERROR: AddressSanitizer: global-buffer-overflow,,
+both,560,GCVM_INVALIDATE_ENG0_REQ,not noticed,,,
+both,560,MMVM_INVALIDATE_ENG0_REQ,not noticed,,,
+both,574,BIF_BX0_BIF_FB_EN,not noticed,,,
+both,586,CP_DEBUG,not noticed,,,
+both,603,GCVM_CONTEXT1_CNTL,not noticed,,,
+both,604,GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_LO32,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+both,605,GCVM_CONTEXT1_PAGE_TABLE_BASE_ADDR_HI32,not noticed,,,
+both,606,GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_LO32,not noticed,,,
+both,607,GCVM_CONTEXT1_PAGE_TABLE_START_ADDR_HI32,not noticed,,,
+both,608,GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_LO32,noticed,a good card: page fault: no page table here (0x800a01e000),,
+both,609,GCVM_CONTEXT1_PAGE_TABLE_END_ADDR_HI32,not noticed,,,
+both,636,MP0_SMN_C2PMSG_36,not noticed,,,
+both,637,MP0_SMN_C2PMSG_35,noticed,a good card: the card was given an address outside its VRAM (0x3fef00000),,
+both,675,MP0_SMN_C2PMSG_69,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+both,676,MP0_SMN_C2PMSG_70,noticed,ERROR: AddressSanitizer: global-buffer-overflow,,
+both,677,MP0_SMN_C2PMSG_71,not noticed,,,
+both,678,MP0_SMN_C2PMSG_64,not noticed,,,
+both,698,MP0_SMN_C2PMSG_67,not noticed,,,
+both,722,MP1_SMN_C2PMSG_90,not noticed,,,
+both,722,MP1_SMN_C2PMSG_54,not noticed,,,
+both,723,MP1_SMN_C2PMSG_82,not noticed,,,
+both,724,MP1_SMN_C2PMSG_66,not noticed,,,
+both,962,GRBM_GFX_CNTL,not noticed,,,
+both,979,CP_PFP_PRGRM_CNTR_START,noticed,a good card: a core of the command processor starts at the wrong address (0x40001000),,
+both,980,CP_PFP_PRGRM_CNTR_START_HI,not noticed,,,
+both,981,CP_ME_PRGRM_CNTR_START,not noticed,,,
+both,982,CP_ME_PRGRM_CNTR_START_HI,not noticed,,,
+both,986,CP_MEC_RS64_PRGRM_CNTR_START,not noticed,,,
+both,987,CP_MEC_RS64_PRGRM_CNTR_START_HI,not noticed,,,
+both,993,CP_ME_CNTL,not noticed,,,
+both,993,CP_MEC_RS64_CNTL,not noticed,,,
+both,1003,TCP_CNTL,not noticed,,,
+both,1005,GRBM_CNTL,not noticed,,,
+both,1008,SH_MEM_CONFIG,not noticed,,,
+both,1011,SH_MEM_BASES,not noticed,,,
+both,1015,GDS_VMID0_BASE,not noticed,,,
+both,1016,GDS_VMID0_SIZE,not noticed,,,
+both,1017,GDS_GWS_VMID0,not noticed,,,
+both,1018,GDS_OA_VMID0,not noticed,,,
+both,1043,CP_RB0_WPTR,not noticed,,,
+both,1044,CP_RB0_WPTR_HI,not noticed,,,
+both,1051,RLC_CSIB_ADDR_HI,not noticed,,,
+both,1052,RLC_CSIB_ADDR_LO,not noticed,,,
+both,1053,RLC_CSIB_LENGTH,not noticed,,,
+both,1054,RLC_SRM_CNTL,not noticed,,,
+both,1071,CP_RB_WPTR_DELAY,not noticed,,,
+both,1072,CP_RB_VMID,not noticed,,,
+both,1076,CP_RB0_CNTL,not noticed,,,
+both,1081,CP_RB0_RPTR_ADDR,not noticed,,,
+both,1082,CP_RB0_RPTR_ADDR_HI,not noticed,,,
+both,1083,CP_RB_WPTR_POLL_ADDR_LO,not noticed,,,
+both,1084,CP_RB_WPTR_POLL_ADDR_HI,not noticed,,,
+both,1087,CP_RB0_BASE,noticed,a good card: SIM FAIL: a good card,,
+both,1088,CP_RB0_BASE_HI,not noticed,,,
+both,1089,CP_RB_ACTIVE,not noticed,,,
+both,1091,CP_RB_DOORBELL_CONTROL,not noticed,,,
+both,1096,CP_GFX_MQD_BASE_ADDR,noticed,a good card: the graphics queue has no empty descriptor (0x8000000080),,
+both,1097,CP_GFX_MQD_BASE_ADDR_HI,not noticed,,,
+both,1100,CP_MAX_CONTEXT,not noticed,,,
+both,1101,CP_DEVICE_ID,not noticed,,,
+both,1124,SDMA0_SEM_WAIT_FAIL_TIMER_CNTL,not noticed,,,
+both,1128,SDMA0_QUEUE0_RB_CNTL,noticed,a good card: the card was given an address outside its VRAM (0x80101500),,
+both,1129,SDMA0_QUEUE0_RB_RPTR,not noticed,,,
+both,1129,SDMA0_QUEUE0_RB_RPTR_HI,not noticed,,,
+both,1129,SDMA0_RLC_CGCG_CTRL,not noticed,,,
+both,1129,SDMA1_RLC_CGCG_CTRL,not noticed,,,
+both,1130,SDMA0_QUEUE0_RB_WPTR_POLL_ADDR_LO,not noticed,,,
+both,1131,SDMA0_QUEUE0_RB_WPTR_POLL_ADDR_HI,not noticed,,,
+both,1132,SDMA0_QUEUE0_RB_RPTR_ADDR_HI,not noticed,,,
+both,1133,SDMA0_QUEUE0_RB_RPTR_ADDR_LO,not noticed,,,
+both,1137,SDMA0_QUEUE0_RB_BASE,noticed,a good card: the card was given an address outside its VRAM (0x0),,
+both,1138,SDMA0_QUEUE0_RB_BASE_HI,not noticed,,,
+both,1139,SDMA0_QUEUE0_MINOR_PTR_UPDATE,not noticed,,,
+both,1140,SDMA0_QUEUE0_RB_WPTR,not noticed,,,
+both,1141,SDMA0_QUEUE0_RB_WPTR_HI,not noticed,,,
+both,1143,SDMA0_QUEUE0_DOORBELL,not noticed,,,
+both,1146,SDMA0_WATCHDOG_CNTL,not noticed,,,
+both,1149,SDMA0_UTCL1_CNTL,not noticed,,,
+both,1151,SDMA0_UTCL1_PAGE,not noticed,,,
+both,1153,SDMA0_F32_CNTL,not noticed,,,
+both,1156,SDMA0_QUEUE0_IB_CNTL,not noticed,,,
+both,1168,RLC_CGTT_MGCG_OVERRIDE,noticed,a good card: SIM FAIL: a good card,,
+both,1169,RLC_SAFE_MODE,not noticed,,,
+both,1175,RLC_CGCG_CGLS_CTRL,not noticed,,,
+both,1178,CP_RB_WPTR_POLL_CNTL,not noticed,,,
+both,1181,CP_INT_CNTL,not noticed,,,
+both,1188,CP_INT_CNTL_RING0,not noticed,,,
+both,1235,SQ_IND_INDEX,not noticed,,,
+both,1242,GRBM_GFX_INDEX,not noticed,,,
+both,1319,SCRATCH_REG0,not noticed,,,
+both,1406,MP1_SMN_C2PMSG_53,not noticed,,,
+both,1407,MP1_SMN_C2PMSG_75,not noticed,,,

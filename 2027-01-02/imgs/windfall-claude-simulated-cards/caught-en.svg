@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="478" viewBox="0 0 1120 478" role="img" aria-labelledby="title desc">
+<title id="title">Break one thing at a time: how often is it noticed?</title><desc id="desc">One register write left out: 32/140; Address one off, driver only: 35/156; Same wrong address in both: 13/156; Two fields swapped in the header: 94/97</desc><rect width="1120" height="478" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" fill="#191919" font-size="21">
+<text x="40" y="56" font-size="31" font-weight="700">Break one thing at a time: how often is it noticed?</text><text x="40" y="94" font-size="20" fill="#666666">Run on the project’s own simulated cards. Blue: the share noticed. Nvidia’s includes 10 that the compiler stopped.</text>
+<text x="40" y="154" font-size="19" font-weight="600" fill="#666666">AMD: card and driver read the same Linux headers</text>
+<text x="40" y="200">One register write left out</text><rect x="420" y="182" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 182h112.6q4 0 4 4v14q0 4 -4 4h-112.6z" fill="#257de0"/>
+<text x="952" y="200" font-weight="700" font-size="24">23%</text><text x="1022" y="200" font-size="18" fill="#666666">32 / 140</text>
+<text x="40" y="256">Address one off, driver only</text><rect x="420" y="238" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 238h110.4q4 0 4 4v14q0 4 -4 4h-110.4z" fill="#257de0"/>
+<text x="952" y="256" font-weight="700" font-size="24">22%</text><text x="1022" y="256" font-size="18" fill="#666666">35 / 156</text>
+<text x="40" y="312">Same wrong address in both</text><rect x="420" y="294" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 294h38.5q4 0 4 4v14q0 4 -4 4h-38.5z" fill="#257de0"/>
+<text x="952" y="312" font-weight="700" font-size="24">8%</text><text x="1022" y="312" font-size="18" fill="#666666">13 / 156</text>
+<text x="40" y="394" font-size="19" font-weight="600" fill="#666666">Nvidia: the card has its own copy of the offsets</text>
+<text x="40" y="440">Two fields swapped in the header</text><rect x="420" y="422" width="510" height="22" rx="4" fill="#cce3fd"/><path d="M420 422h490.2q4 0 4 4v14q0 4 -4 4h-490.2z" fill="#257de0"/>
+<text x="952" y="440" font-weight="700" font-size="24">97%</text><text x="1022" y="440" font-size="18" fill="#666666">94 / 97</text>
+</g></svg>
