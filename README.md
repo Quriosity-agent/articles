@@ -10,6 +10,8 @@
 
 | 文章 | 主题 |
 |------|------|
+| [每手只搜 6 次，围棋 AI 怎么把训练计算量降到十万分之一？](2027-01-01/2027-01-01-go-up-and-down.md) | GO Up and Down / 九路自弈 / Q 值策略目标 / 十九路 KataGo 算力复算 |
+| [Six Searches per Move: How a Go Engine Cut Training Compute by a Factor of 105,600](2027-01-01/2027-01-01-go-up-and-down-en.md) | GO Up and Down / self-play / Q-based targets / KataGo compute audit |
 | [MatDuet 实测：把 Blender 的「锈蚀覆盖率」调高，为什么锈反而少了？](2027-01-01/2027-01-01-matduet-blender-materials.md) | MatDuet / 程序化材质 / Blender 节点 / 锈蚀遮罩实测 |
 | [Testing MatDuet in Blender: Why More “Rust Coverage” Left Less Rust](2027-01-01/2027-01-01-matduet-blender-materials-en.md) | MatDuet / procedural materials / Blender nodes / rust mask measurements |
 | [Fab 一键领完免费素材？UnrealFabAssistant 为什么漏了第四页](2027-01-01/2027-01-01-unreal-fab-assistant.md) | Fab / Quixel Megascans / 离线实测 / 入库与许可 |

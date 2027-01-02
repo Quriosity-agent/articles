@@ -1,5 +1,10 @@
 # 📚 文章导航 (Map of Content)
 
+## GO Up and Down：围棋自弈、搜索预算与训练效率
+
+- [[2027-01-01/2027-01-01-go-up-and-down|每手只搜 6 次，围棋 AI 怎么把训练计算量降到十万分之一？]]
+- [[2027-01-01/2027-01-01-go-up-and-down-en|Six Searches per Move: How a Go Engine Cut Training Compute by a Factor of 105,600]]
+
 ## MatDuet：Blender 程序化材质与可微渲染
 
 - [[2027-01-01/2027-01-01-matduet-blender-materials|MatDuet 实测：把 Blender 的「锈蚀覆盖率」调高，为什么锈反而少了？]]
